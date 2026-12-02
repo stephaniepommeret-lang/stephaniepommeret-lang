@@ -72,6 +72,8 @@ schema:
     {% include image.html path="/images/huisclos_4.avif" alt="Blue projection on a wall above two figures" %}
     {% include image.html path="/images/huisclos_5.avif" alt="Dark garment hanging in a pool of light" %}
     {% include image.html path="/images/huisclos_8.avif" alt="Dresses hanging in a darkened exhibition hall" %}
+    {% include image.html path="/images/huisclos_6.avif" alt="Small red and white objects scattered on a dark floor" %}
+    {% include image.html path="/images/huisclos_7.avif" alt="Illuminated photographs along a wall at night" %}
 </div>
 <div class="text-block">
     <p>
@@ -85,10 +87,6 @@ schema:
     <p>
         Sylvie Le Quéré, choreographer and dancer of the company <a class="highlight-link" href="https://www.ciegregoireandco.fr/" target="_blank" rel="noopener noreferrer">Grégoire and Co</a>, invites these women to set themselves in motion together, in dance to share, to reclaim through the body the transformation of pain becoming sweetness.
     </p>
-</div>
-<div class="gallery">
-    {% include image.html path="/images/huisclos_6.avif" alt="Small red and white objects scattered on a dark floor" %}
-    {% include image.html path="/images/huisclos_7.avif" alt="Illuminated photographs along a wall at night" %}
 </div>
 <div style="text-align: center; margin: 3rem 0;">
     <a href="https://soundcloud.com/limage-qui-parle/podcat-huis-clos?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing" target="_blank" rel="noopener noreferrer" class="podcast-cta">Listen to the podcast</a>

@@ -149,6 +149,12 @@ function initGalleries(galleryContainers) {
             },
         });
 
+        // Les images chargées en différé ajustent la hauteur du carrousel à leur arrivée,
+        // pour qu'aucune galerie ne reste à hauteur nulle.
+        images.forEach(img => {
+            if (!img.complete) img.addEventListener('load', () => swiper.updateAutoHeight(0), { once: true });
+        });
+
         // Le carrousel est une région nommée, atteignable au clavier :
         // flèches gauche/droite, Début et Fin quand il a le focus.
         container.setAttribute('role', 'region');

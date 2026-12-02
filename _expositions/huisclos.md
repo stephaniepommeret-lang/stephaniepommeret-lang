@@ -81,6 +81,8 @@ schema:
     {% include image.html path="/images/huisclos_4.avif" alt="Projection bleue sur un mur, au-dessus de deux silhouettes" %}
     {% include image.html path="/images/huisclos_5.avif" alt="Vêtement sombre suspendu dans un halo de lumière" %}
     {% include image.html path="/images/huisclos_8.avif" alt="Robes suspendues dans une salle d’exposition plongée dans la pénombre" %}
+    {% include image.html path="/images/huisclos_6.avif" alt="Petits objets rouges et blancs éparpillés sur un sol sombre" %}
+    {% include image.html path="/images/huisclos_7.avif" alt="Photographies éclairées le long d’un mur, de nuit" %}
 </div>
 <div class="text-block">
     <p>
@@ -96,10 +98,6 @@ schema:
         mettre en mouvement ensemble, en danse pour partager, reconquérir par le corps la transformation de
         la douleur qui devient douceur.
     </p>
-</div>
-<div class="gallery">
-    {% include image.html path="/images/huisclos_6.avif" alt="Petits objets rouges et blancs éparpillés sur un sol sombre" %}
-    {% include image.html path="/images/huisclos_7.avif" alt="Photographies éclairées le long d’un mur, de nuit" %}
 </div>
 <div style="text-align: center; margin: 3rem 0;">
     <a href="https://soundcloud.com/limage-qui-parle/podcat-huis-clos?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing" target="_blank" rel="noopener noreferrer" class="podcast-cta">Écouter le podcast sonore</a>
