@@ -53,9 +53,9 @@ schema:
 </div>
 <div class="text-block">
     <p>
-        Ces <a class="highlight-link" href="https://www.facebook.com/watch/?v=1789957678298634" target="_blank" rel="noopener noreferrer">créations</a> sont nées de la nécessité de rendre la parole des femmes
+        Ces créations sont nées de la nécessité de rendre la parole des femmes
         visible dans l’espace commun.
-        Ces <a class="highlight-link" href="https://www.facebook.com/watch/?v=1789957678298634" target="_blank" rel="noopener noreferrer">créations</a> sont les moyens utilisés pour rendre compte des violences
+        Ces créations sont les moyens utilisés pour rendre compte des violences
         subies par les femmes au
         quotidien ainsi que dans leur intime, en leur offrant un lieu d’écoute et de visibilité.
     </p>
