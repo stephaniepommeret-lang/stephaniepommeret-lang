@@ -89,6 +89,10 @@
   width: 716
   height: 479
   srcset: /images/huisclos_7-480.avif 480w, /images/huisclos_7.avif 716w
+/images/huisclos_8.avif:
+  width: 1280
+  height: 762
+  srcset: /images/huisclos_8-480.avif 480w, /images/huisclos_8.avif 1280w
 /images/huisclos_affiche.webp:
   width: 483
   height: 720

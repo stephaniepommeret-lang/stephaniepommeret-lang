@@ -80,6 +80,7 @@ schema:
     {% include image.html path="/images/huisclos_3.avif" alt="Des passants devant les photographies de Huis Clos en extérieur" %}
     {% include image.html path="/images/huisclos_4.avif" alt="Projection bleue sur un mur, au-dessus de deux silhouettes" %}
     {% include image.html path="/images/huisclos_5.avif" alt="Vêtement sombre suspendu dans un halo de lumière" %}
+    {% include image.html path="/images/huisclos_8.avif" alt="Robes suspendues dans une salle d’exposition plongée dans la pénombre" %}
 </div>
 <div class="text-block">
     <p>

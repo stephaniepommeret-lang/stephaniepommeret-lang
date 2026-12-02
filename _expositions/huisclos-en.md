@@ -71,6 +71,7 @@ schema:
     {% include image.html path="/images/huisclos_3.avif" alt="Passers-by in front of the outdoor Huis Clos display" %}
     {% include image.html path="/images/huisclos_4.avif" alt="Blue projection on a wall above two figures" %}
     {% include image.html path="/images/huisclos_5.avif" alt="Dark garment hanging in a pool of light" %}
+    {% include image.html path="/images/huisclos_8.avif" alt="Dresses hanging in a darkened exhibition hall" %}
 </div>
 <div class="text-block">
     <p>
