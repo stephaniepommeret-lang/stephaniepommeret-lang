@@ -43,6 +43,7 @@ image:
             <li><strong>2026</strong> Le Fil, Zico House, Beirut (Lebanon)</li>
             <li><strong>2026</strong> No Way Out, with Patricia Le Calvez — Town of Vincennes</li>
             <li><strong>2026</strong> No Way Out, Le Marque Page bookshop, Quintin</li>
+            <li><strong>2026</strong> Le Goût de l’eau, Town Hall of Binic-Étables-sur-Mer</li>
             <li><strong>2025</strong> Se nourrir des liens du vivant, Ploumagoar</li>
             <li><strong>2025</strong> All Migrants, Town Hall of Hillion</li>
             <li><strong>2024</strong> No Way Out, Prefecture and temporary exhibition pavilion of Saint-Brieuc</li>

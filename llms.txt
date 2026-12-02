@@ -49,11 +49,12 @@ Voir les [expositions personnelles]({{ '/cv/#expositions-personnelles' | absolut
 - *Le Fil*, Zico House, Beyrouth (Liban).
 - [Huis Clos]({{ '/expositions/huisclos' | absolute_url }}), avec Patricia Le Calvez, Ville de Vincennes.
 - *Huis Clos*, Librairie Le Marque Page, Quintin.
+- *Le Goût de l’eau*, mairie de Binic-Étables-sur-Mer.
 - Résidence à la Zico House, Beyrouth, avec le soutien d’Artemed.
 
 ## Court-métrage et publications en 2026
 
-- [La Tapisserie Bleue]({{ '/cv/#court-metrage' | absolute_url }}) — court-métrage projeté au Festival Bobines de Femmes à Lanloup, au Département des Côtes-d’Armor et à la Zico House à Beyrouth.
+- [La Tapisserie Bleue]({{ '/cv/#court-metrage' | absolute_url }}) — court-métrage projeté au Festival Bobines de Femmes à Lanloup, au Département des Côtes-d’Armor, à la Maison des Femmes Simone de Beauvoir à Nantes et à la Zico House à Beyrouth.
 - *Le Goût de l’eau*, article dans TK21 en août 2026, et *Huis Clos*, article dans TK21 en novembre 2026. Voir les [publications dans le CV]({{ '/cv/#publications' | absolute_url }}).
 
 ## Séries photographiques

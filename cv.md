@@ -41,6 +41,7 @@ image:
 <li><strong>2026</strong> Le Fil, Zico House, Beyrouth (Liban)</li>
 <li><strong>2026</strong> Huis Clos, avec Patricia Le Calvez — Ville de Vincennes</li>
 <li><strong>2026</strong> Huis Clos, Librairie Le Marque Page, Quintin</li>
+<li><strong>2026</strong> Le Goût de l’eau, mairie de Binic-Étables-sur-Mer</li>
 <li><strong>2025</strong> Se nourrir des liens du vivant, Ploumagoar</li>
 <li><strong>2025</strong> All Migrants, mairie d'Hillion</li>
 <li><strong>2024</strong> Huis Clos, Préfecture et pavillon des expositions temporaires de
