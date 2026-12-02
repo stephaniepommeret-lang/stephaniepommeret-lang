@@ -162,8 +162,8 @@ image:
     <div class="cv-section">
         <h2>Public Collections</h2>
         <ul class="cv-list">
-            <li><strong>2026</strong> Town of Vincennes — Risograph from the No Way Out (Huis Clos) series (donated on the occasion of the exhibition)</li>
-            <li><strong>2024</strong> Town of Ploumagoar — Se nourrir des liens du vivant (donated at the end of the creative residency)</li>
+            <li><strong>2026</strong> Town of Vincennes — Risograph from the No Way Out series</li>
+            <li><strong>2024</strong> Town of Ploumagoar — Se nourrir des liens du vivant</li>
             <li><strong>2026</strong> Zico House, Beirut, Lebanon</li>
         </ul>
     </div>

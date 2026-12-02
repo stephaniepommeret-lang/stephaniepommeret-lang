@@ -170,8 +170,8 @@ image:
 <div class="cv-section">
 <h2>Collections publiques</h2>
 <ul class="cv-list">
-<li><strong>2026</strong> Ville de Vincennes — Risographie issue de la série Huis Clos (don à l’occasion de l’exposition)</li>
-<li><strong>2024</strong> Ville de Ploumagoar — Se nourrir des liens du vivant (donation à l’issue de la résidence de création)</li>
+<li><strong>2026</strong> Ville de Vincennes — Risographie issue de la série Huis Clos</li>
+<li><strong>2024</strong> Ville de Ploumagoar — Se nourrir des liens du vivant</li>
 <li><strong>2026</strong> Zico House, Beyrouth, Liban</li>
 </ul>
 </div>
