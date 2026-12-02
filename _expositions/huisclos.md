@@ -42,7 +42,7 @@ schema:
 
 <div class="text-block">
     <p>
-        Ce projet a vu le jour grâce à l’<a class="highlight-link" href="https://www.limagequiparleblog.org/huis-clos" target="_blank" rel="noopener noreferrer">Association l’Image qui parle</a>, association
+        Ce projet a vu le jour grâce à l’<a class="highlight-link" href="https://limagequiparle.org/" target="_blank" rel="noopener noreferrer">Association l’Image qui parle</a>, association
         culturelle, portée par Patricia Le Calvez. Cette association est ancrée sur le territoire de
         Paimpol, soutenue par des institutions telles que la DRAC Bretagne, le CIAS de Guingamp-Paimpol
         Agglomération, le Conseil Départemental des Côtes d'Armor, la CAF des Côtes d'Armor et la ville de
@@ -105,7 +105,7 @@ schema:
 </div>
 <div class="credits">
     <p><strong>Crédits :</strong></p>
-    <p>Projet initié et accompagné par Patricia Le Calvez de <a class="highlight-link" href="https://www.limagequiparleblog.org/huis-clos" target="_blank" rel="noopener noreferrer">L’image qui Parle</a>.</p>
+    <p>Projet initié et accompagné par Patricia Le Calvez de <a class="highlight-link" href="https://limagequiparle.org/" target="_blank" rel="noopener noreferrer">L’image qui Parle</a>.</p>
     <p>Écoute sonore réalisée par Patricia Le Calvez à partir de témoignages.</p>
     <p>Crédits photos : Samantha, Christian Lameul, <a class="highlight-link" href="https://hanslucas.com/epays/photo/82089" target="_blank" rel="noopener noreferrer">Emmanuelle Pays</a>.</p>
 </div>
