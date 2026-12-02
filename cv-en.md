@@ -167,6 +167,7 @@ image:
             <li><strong>2026</strong> Town of Vincennes — Risograph from the No Way Out series</li>
             <li><strong>2024</strong> Town of Ploumagoar — Se nourrir des liens du vivant</li>
             <li><strong>2026</strong> Zico House, Beirut, Lebanon</li>
+            <li><strong>2023</strong> Bibliothèque nationale de France (National Library of France) — legal deposit of Huis Clos, suivi de La Tapisserie Bleue, Goater editions</li>
         </ul>
     </div>
 
