@@ -155,7 +155,7 @@ image:
 <div class="cv-section">
 <h2 id="court-metrage">Court-métrage</h2>
 <ul class="cv-list">
-<li><strong>2026</strong> La Tapisserie Bleue — projections : Festival Bobines de Femmes à Lanloup ; Département des Côtes-d’Armor ; Zico House, Beyrouth (Liban)</li>
+<li><strong>2026</strong> <span><em>La Tapisserie Bleue</em>, projections :<br>– Festival Bobines de Femmes, Lanloup<br>– Département des Côtes-d’Armor<br>– Zico House, Beyrouth (Liban)<br>– Maison des Femmes Simone de Beauvoir, Nantes</span></li>
 </ul>
 </div>
 <div class="cv-section">
