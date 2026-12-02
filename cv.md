@@ -170,15 +170,15 @@ image:
 <div class="cv-section">
 <h2>Collections publiques</h2>
 <ul class="cv-list">
-<li>Ville de Vincennes — Risographie issue de la série Huis Clos (don à l’occasion de l’exposition, 2026)</li>
-<li>Ville de Ploumagoar — Se nourrir des liens du vivant (donation à l’issue de la résidence de création, 2024)</li>
-<li>Zico House, Beyrouth, Liban — 2026</li>
+<li><strong>2026</strong> Ville de Vincennes — Risographie issue de la série Huis Clos (don à l’occasion de l’exposition)</li>
+<li><strong>2024</strong> Ville de Ploumagoar — Se nourrir des liens du vivant (donation à l’issue de la résidence de création)</li>
+<li><strong>2026</strong> Zico House, Beyrouth, Liban</li>
 </ul>
 </div>
 <div class="cv-section">
 <h2>Commandes publiques</h2>
 <ul class="cv-list">
-<li>Préfecture des Côtes-d’Armor — Portraits de femmes, 2026</li>
+<li><strong>2026</strong> Préfecture des Côtes-d’Armor — Portraits de femmes</li>
 </ul>
 </div>
 <div class="cv-section">

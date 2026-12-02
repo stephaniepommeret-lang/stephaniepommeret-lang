@@ -162,16 +162,16 @@ image:
     <div class="cv-section">
         <h2>Public Collections</h2>
         <ul class="cv-list">
-            <li>Town of Vincennes — Risograph from the No Way Out (Huis Clos) series (donated on the occasion of the exhibition, 2026)</li>
-            <li>Town of Ploumagoar — Se nourrir des liens du vivant (donated at the end of the creative residency, 2024)</li>
-            <li>Zico House, Beirut, Lebanon — 2026</li>
+            <li><strong>2026</strong> Town of Vincennes — Risograph from the No Way Out (Huis Clos) series (donated on the occasion of the exhibition)</li>
+            <li><strong>2024</strong> Town of Ploumagoar — Se nourrir des liens du vivant (donated at the end of the creative residency)</li>
+            <li><strong>2026</strong> Zico House, Beirut, Lebanon</li>
         </ul>
     </div>
 
     <div class="cv-section">
         <h2>Public Commissions</h2>
         <ul class="cv-list">
-            <li>Prefecture of Côtes-d’Armor — Portraits of Women, 2026</li>
+            <li><strong>2026</strong> Prefecture of Côtes-d’Armor — Portraits of Women</li>
         </ul>
     </div>
 
