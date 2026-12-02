@@ -160,7 +160,23 @@ image:
     </div>
 
     <div class="cv-section">
-        <h2>Public Collections & Support</h2>
+        <h2>Public Collections</h2>
+        <ul class="cv-list">
+            <li>Town of Vincennes — Risograph from the No Way Out (Huis Clos) series (donated on the occasion of the exhibition, 2026)</li>
+            <li>Town of Ploumagoar — Se nourrir des liens du vivant (donated at the end of the creative residency, 2024)</li>
+            <li>Zico House, Beirut, Lebanon — 2026</li>
+        </ul>
+    </div>
+
+    <div class="cv-section">
+        <h2>Public Commissions</h2>
+        <ul class="cv-list">
+            <li>Prefecture of Côtes-d’Armor — Portraits of Women, 2026</li>
+        </ul>
+    </div>
+
+    <div class="cv-section">
+        <h2>Support</h2>
         <p>Ministry of Culture and Communication, CNAP, DRAC Brittany, ADAGP, Academy of Fine Arts, Brittany Region, Departmental Council of Côtes d'Armor, French Embassies (India, Gabon, Sao Tome), Alliances Françaises, French Institutes, Foundation of France.</p>
     </div>
 </section>

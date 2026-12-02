@@ -168,7 +168,21 @@ image:
 </ul>
 </div>
 <div class="cv-section">
-<h2>Collections Publiques &amp; Soutiens</h2>
+<h2>Collections publiques</h2>
+<ul class="cv-list">
+<li>Ville de Vincennes — Risographie issue de la série Huis Clos (don à l’occasion de l’exposition, 2026)</li>
+<li>Ville de Ploumagoar — Se nourrir des liens du vivant (donation à l’issue de la résidence de création, 2024)</li>
+<li>Zico House, Beyrouth, Liban — 2026</li>
+</ul>
+</div>
+<div class="cv-section">
+<h2>Commandes publiques</h2>
+<ul class="cv-list">
+<li>Préfecture des Côtes-d’Armor — Portraits de femmes, 2026</li>
+</ul>
+</div>
+<div class="cv-section">
+<h2>Soutiens</h2>
 <p>Ministère de la culture et de la communication, CNAP, DRAC de Bretagne, ADAGP, Académie des
                     Beaux-Arts, Région Bretagne, Conseil Départemental des Côtes d'Armor, Ambassades de France (Inde,
                     Gabon, Sao Tomé), Alliances Françaises, Instituts Français, Fondation de France.</p>
