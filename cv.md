@@ -178,7 +178,7 @@ image:
 <div class="cv-section">
 <h2>Commandes publiques</h2>
 <ul class="cv-list">
-<li><strong>2026</strong> Préfecture des Côtes-d’Armor — Portraits de femmes</li>
+<li><strong>2026</strong> Préfecture des Côtes-d’Armor — Portraits de femmes du département</li>
 </ul>
 </div>
 <div class="cv-section">

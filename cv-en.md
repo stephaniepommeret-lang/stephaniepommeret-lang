@@ -171,7 +171,7 @@ image:
     <div class="cv-section">
         <h2>Public Commissions</h2>
         <ul class="cv-list">
-            <li><strong>2026</strong> Prefecture of Côtes-d’Armor — Portraits of Women</li>
+            <li><strong>2026</strong> Prefecture of Côtes-d’Armor — Portraits of Women from the Department</li>
         </ul>
     </div>
 
