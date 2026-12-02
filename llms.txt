@@ -18,7 +18,7 @@ sitemap: false
 ## Faits essentiels sur le travail
 
 - Le geste textile — coudre, broder — est appliqué à la carte du monde, à la robe et à la cicatrice. C'est le fil conducteur de l'œuvre.
-- *Le Goût de l'eau* est une série de doubles expositions photographiques réalisées dans les mares de rochers de la côte bretonne. Elle relie le corps féminin, le vivant non humain et l'écoféminisme.
+- *Le Goût de l'Eau* est une série de doubles expositions photographiques réalisées dans les mares de rochers de la côte bretonne. Elle relie le corps féminin, le vivant non humain et l'écoféminisme.
 - *Materia Prima* porte sur le corps maternel, les cicatrices de césarienne et les marques de grossesse. Les photographies sont brodées au fil doré puis rephotographiées, en écho au Kintsugi japonais.
 - *Tout.e.s migrant.e.s* met en relation migrations humaines et migrations d'oiseaux, en collaboration avec la Réserve naturelle de la baie de Saint-Brieuc.
 - *Confinement* est une série sur l'intimité, le camouflage et le rapport au temps et à l'espace pendant le confinement.
@@ -56,12 +56,12 @@ Voir les [expositions personnelles]({{ '/cv/#expositions-personnelles' | absolut
 ## Court-métrage et publications en 2026
 
 - [La Tapisserie Bleue]({{ '/cv/#court-metrage' | absolute_url }}) — court-métrage projeté au Festival Bobines de Femmes à Lanloup, au Département des Côtes-d’Armor, à la Maison des Femmes Simone de Beauvoir à Nantes et à la Zico House à Beyrouth.
-- *Le Goût de l’eau*, article dans TK21 en août 2026, et *Huis Clos*, article dans TK21 en novembre 2026. Voir les [publications dans le CV]({{ '/cv/#publications' | absolute_url }}).
+- *Le Goût de l’Eau*, article dans TK21 en août 2026, et *Huis Clos*, article dans TK21 en novembre 2026. Voir les [publications dans le CV]({{ '/cv/#publications' | absolute_url }}).
 
 ## Séries photographiques
 
-- [Le Goût de l'eau]({{ '/photos/goutdeleau' | absolute_url }}) — doubles expositions, corps féminin, écoféminisme
-- [Le Goût de l'eau (English)]({{ '/photos/goutdeleau-en' | absolute_url }})
+- [Le Goût de l'Eau]({{ '/photos/goutdeleau' | absolute_url }}) — doubles expositions, corps féminin, écoféminisme
+- [Le Goût de l'Eau (English)]({{ '/photos/goutdeleau-en' | absolute_url }})
 - [Materia Prima]({{ '/photos/materiaprima' | absolute_url }}) — corps maternel, cicatrices, broderie de fil doré
 - [Materia Prima (English)]({{ '/photos/materiaprima-en' | absolute_url }})
 - [Tout.e.s migrant.e.s]({{ '/photos/toutesmigrantes' | absolute_url }}) — migrations humaines, oiseaux, écologie

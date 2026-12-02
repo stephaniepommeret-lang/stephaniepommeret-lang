@@ -135,7 +135,7 @@ image:
         <h2>Publications</h2>
         <ul class="cv-list">
             <li><strong>2026</strong> Huis Clos (article), TK21 (November)</li>
-            <li><strong>2026</strong> Le Goût de l'eau (article), TK21 (August)</li>
+            <li><strong>2026</strong> Le Goût de l'Eau (article), TK21 (August)</li>
             <li><strong>2023</strong> Huis clos followed by Tapisserie bleue, Goater editions</li>
             <li><strong>2023</strong> Bienalsur (South America)</li>
             <li><strong>2022</strong> LA Art Show, Los Angeles (USA)</li>

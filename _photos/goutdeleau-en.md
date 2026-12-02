@@ -1,11 +1,11 @@
 ---
 layout: project
-title: "Le Goût de l'eau (The Taste of Water)"
+title: "Le Goût de l'Eau (The Taste of Water)"
 subtitle: "Photographic series"
 main_image: /images/goutdeleau_main.avif
 lang: en
 translation_key: goutdeleau
-description: "Le Goût de l'eau, a double-exposure photographic series by Stéphanie Pommeret, connects the female body, non-human life and ecofeminism."
+description: "Le Goût de l'Eau, a double-exposure photographic series by Stéphanie Pommeret, connects the female body, non-human life and ecofeminism."
 locale: en_GB
 main_image_alt: "Double exposure of a reclining female body and red seaweed in a rock pool"
 image:
@@ -34,7 +34,7 @@ schema:
         metaphor, but as a political and sensitive assertion: there is no border.
     </p>
     <p>
-        <em>Le Goût de l'eau</em> is built from photographic double exposures made in the rock pools of the
+        <em>Le Goût de l'Eau</em> is built from photographic double exposures made in the rock pools of the
         Breton coast. The chromatic stripping-away is not an aesthetic gesture — it is a theoretical one. It
         pulls the image out of the picturesque and places it in the register of self-evidence and resistance.
     </p>
@@ -51,7 +51,7 @@ schema:
         where the flesh ends and the stone begins — is precisely what dominant thought needs not to see in
         order to keep functioning.
     </p>
-    <p><strong><em>Le Goût de l'eau</em> is a work of resistance.</strong></p>
+    <p><strong><em>Le Goût de l'Eau</em> is a work of resistance.</strong></p>
 </div>
 <div class="project-image-full">
     {% include image.html path="/images/goutdeleau_1.avif" alt="Torso and aquatic vegetation superimposed in a double exposure" %}
