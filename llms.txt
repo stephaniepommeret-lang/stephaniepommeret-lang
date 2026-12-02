@@ -49,8 +49,9 @@ Voir les [expositions personnelles]({{ '/cv/#expositions-personnelles' | absolut
 - *Le Fil*, Zico House, Beyrouth (Liban).
 - [Huis Clos]({{ '/expositions/huisclos' | absolute_url }}), avec Patricia Le Calvez, Ville de Vincennes.
 - *Huis Clos*, Librairie Le Marque Page, Quintin.
-- *Le Goût de l’eau*, mairie de Binic-Étables-sur-Mer.
+- *Le Goût de l’Eau*, mairie de Binic-Étables-sur-Mer.
 - Résidence à la Zico House, Beyrouth, avec le soutien d’Artemed.
+- Résidence *Le Goût de l’Eau*, mairie de Binic-Étables-sur-Mer.
 
 ## Court-métrage et publications en 2026
 

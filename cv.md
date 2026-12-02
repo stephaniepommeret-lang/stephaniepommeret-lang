@@ -41,7 +41,7 @@ image:
 <li><strong>2026</strong> Le Fil, Zico House, Beyrouth (Liban)</li>
 <li><strong>2026</strong> Huis Clos, avec Patricia Le Calvez — Ville de Vincennes</li>
 <li><strong>2026</strong> Huis Clos, Librairie Le Marque Page, Quintin</li>
-<li><strong>2026</strong> Le Goût de l’eau, mairie de Binic-Étables-sur-Mer</li>
+<li><strong>2026</strong> Le Goût de l’Eau, mairie de Binic-Étables-sur-Mer</li>
 <li><strong>2025</strong> Se nourrir des liens du vivant, Ploumagoar</li>
 <li><strong>2025</strong> All Migrants, mairie d'Hillion</li>
 <li><strong>2024</strong> Huis Clos, Préfecture et pavillon des expositions temporaires de
@@ -103,6 +103,7 @@ image:
 <h2 id="residences">Résidences</h2>
 <ul class="cv-list">
 <li><strong>2026</strong> Zico House, Beyrouth (Liban), avec le soutien d’Artemed</li>
+<li><strong>2026</strong> Le Goût de l’Eau, mairie de Binic-Étables-sur-Mer</li>
 <li><strong>2025</strong> Ploumexpo, Ploumagoar</li>
 <li><strong>2024</strong> Le Petit Écho de la Mode, archives, Châtelaudren-Plouagat</li>
 <li><strong>2023</strong> Raconte-moi ton monde, projet avec le Résia, soutenue par la Fondation de

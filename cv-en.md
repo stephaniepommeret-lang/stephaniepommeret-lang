@@ -43,7 +43,7 @@ image:
             <li><strong>2026</strong> Le Fil, Zico House, Beirut (Lebanon)</li>
             <li><strong>2026</strong> No Way Out, with Patricia Le Calvez — Town of Vincennes</li>
             <li><strong>2026</strong> No Way Out, Le Marque Page bookshop, Quintin</li>
-            <li><strong>2026</strong> Le Goût de l’eau, Town Hall of Binic-Étables-sur-Mer</li>
+            <li><strong>2026</strong> Le Goût de l’Eau, Town Hall of Binic-Étables-sur-Mer</li>
             <li><strong>2025</strong> Se nourrir des liens du vivant, Ploumagoar</li>
             <li><strong>2025</strong> All Migrants, Town Hall of Hillion</li>
             <li><strong>2024</strong> No Way Out, Prefecture and temporary exhibition pavilion of Saint-Brieuc</li>
@@ -98,6 +98,7 @@ image:
         <h2>Residencies</h2>
         <ul class="cv-list">
             <li><strong>2026</strong> Zico House, Beirut (Lebanon), supported by Artemed</li>
+            <li><strong>2026</strong> Le Goût de l’Eau, Town Hall of Binic-Étables-sur-Mer</li>
             <li><strong>2025</strong> Ploumexpo, Ploumagoar</li>
             <li><strong>2024</strong> Le Petit Écho de la Mode, archives, Châtelaudren-Plouagat</li>
             <li><strong>2023</strong> Tell me your world, project with Le Résia, supported by the Foundation of France</li>
