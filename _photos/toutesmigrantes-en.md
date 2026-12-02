@@ -122,7 +122,3 @@ schema:
         <p style="margin-top: 1rem;"><strong>Stéphanie Pommeret</strong></p>
     </div>
 </div>
-
-<div class="project-image-full">
-    {% include image.html path="/images/toutesmigrantes_photo2.avif" alt="Embroidered fabric hanging against a cloudy sky" %}
-</div>
