@@ -42,7 +42,7 @@ schema:
 </div>
 <div class="exhibition-list" style="margin-bottom: 3rem;">
 <p><strong>Exposition présentée à :</strong></p>
-<p><strong><a class="highlight-link" href="https://bienalsur.org/index.php/es/artistas/597" target="_blank" rel="noopener noreferrer">BIENALSUR</a></strong>, Biennale d’art contemporain en Amérique
+<p><strong><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">BIENALSUR</a></strong>, Biennale d’art contemporain en Amérique
                         du Sud, 2019, Août 2023, et Mai 2024</p>
 <ul>
 <li><a class="highlight-link" href="https://bienalsur.org/en/single_agenda/486" target="_blank" rel="noopener noreferrer">Centro Cultural El Parque de España</a>, à Rosario</li>

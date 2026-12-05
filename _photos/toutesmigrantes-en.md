@@ -43,7 +43,7 @@ schema:
 
     <div class="exhibition-list" style="margin-bottom: 3rem;">
         <p><strong>Exhibition presented at :</strong></p>
-        <p><strong><a class="highlight-link" href="https://bienalsur.org/index.php/es/artistas/597" target="_blank" rel="noopener noreferrer">BIENALSUR</a></strong>, Contemporary Art Biennial in South America, 2019, August 2023, and May 2024</p>
+        <p><strong><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">BIENALSUR</a></strong>, Contemporary Art Biennial in South America, 2019, August 2023, and May 2024</p>
         <ul>
             <li><a class="highlight-link" href="https://bienalsur.org/en/single_agenda/486" target="_blank" rel="noopener noreferrer">Centro Cultural El Parque de España</a>, in Rosario</li>
             <li><a class="highlight-link" href="https://bienalsur.org/en/single_agenda/545" target="_blank" rel="noopener noreferrer">Centro Cultural Banco do Brasil in Brasilia</a>, <a class="highlight-link" href="https://bienalsur.org/es/single_agenda/545" target="_blank" rel="noopener noreferrer">São Paulo</a> and <a class="highlight-link" href="https://bienalsur.org/es/single_agenda/557" target="_blank" rel="noopener noreferrer">Rio de Janeiro</a></li>

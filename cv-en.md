@@ -78,15 +78,15 @@ image:
     <div class="cv-section">
         <h2>Collective Exhibitions</h2>
         <ul class="cv-list">
-            <li><strong>2024</strong> Bienalsur, Señas en el Paisaje, Centro Cultural do Banco do São Paulo (Brazil)</li>
-            <li><strong>2024</strong> Bienalsur, Señas en el Paisaje, Centro Cultural do Banco do Rio de Janeiro (Brazil)</li>
-            <li><strong>2023</strong> Bienalsur, Cuando la casa se cama, Santa Fé, Rosario (Argentina)</li>
-            <li><strong>2023</strong> Bienalsur, Señas en el Paisaje, Centro Cultural do Banco do Brasil, Brasília (Brazil)</li>
+            <li><strong>2024</strong> <a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Señas en el Paisaje, Centro Cultural do Banco do São Paulo (Brazil)</li>
+            <li><strong>2024</strong> <a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Señas en el Paisaje, Centro Cultural do Banco do Rio de Janeiro (Brazil)</li>
+            <li><strong>2023</strong> <a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Cuando la casa se cama, Santa Fé, Rosario (Argentina)</li>
+            <li><strong>2023</strong> <a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Señas en el Paisaje, Centro Cultural do Banco do Brasil, Brasília (Brazil)</li>
             <li><strong>2022</strong> LA Art Show - ecopoetic of generic world, Torrance Art Museum, Los Angeles (USA)</li>
             <li><strong>2021</strong> Photo Festival, Et après, Saint-Brieuc</li>
-            <li><strong>2019</strong> Bienalsur, Out Door Digital Art Museum, Lima (Peru)</li>
-            <li><strong>2019</strong> Bienalsur, Out Door Digital Art Museum, Medellin (Colombia)</li>
-            <li><strong>2019</strong> Bienalsur, Heroinas, Timoteo Navarro Museum of Fine Arts, San Miguel de Tucumán (Argentina)</li>
+            <li><strong>2019</strong> <a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Out Door Digital Art Museum, Lima (Peru)</li>
+            <li><strong>2019</strong> <a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Out Door Digital Art Museum, Medellin (Colombia)</li>
+            <li><strong>2019</strong> <a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Heroinas, Timoteo Navarro Museum of Fine Arts, San Miguel de Tucumán (Argentina)</li>
             <li><strong>2016</strong> Garden Biennale, Bastille, Paris 11th</li>
             <li><strong>2015</strong> Rue Française Gallery, Paris 1st</li>
             <li><strong>2010</strong> Festival 360°, La Passerelle national stage, Saint-Brieuc</li>
@@ -137,9 +137,9 @@ image:
             <li><strong>2026</strong> Huis Clos (article), TK21 (November)</li>
             <li><strong>2026</strong> Le Goût de l'Eau (article), TK21 (August)</li>
             <li><strong>2023</strong> Huis clos followed by Tapisserie bleue, Goater editions</li>
-            <li><strong>2023</strong> Bienalsur (South America)</li>
+            <li><strong>2023</strong> <a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a> (South America)</li>
             <li><strong>2022</strong> LA Art Show, Los Angeles (USA)</li>
-            <li><strong>2019</strong> Bienalsur (South America)</li>
+            <li><strong>2019</strong> <a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a> (South America)</li>
             <li><strong>2010</strong> Navy Museum, Paris</li>
             <li><strong>2009</strong> The Gaze of Others, 4th Contemporary Art Biennale, St-Brieuc</li>
         </ul>

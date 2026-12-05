@@ -79,19 +79,19 @@ image:
 <div class="cv-section">
 <h2>Expositions collectives</h2>
 <ul class="cv-list">
-<li><strong>2024</strong> Bienalsur, Señas en el Paisaje, Centro Cultural do Banco do São Paulo
+<li><strong>2024</strong> <a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Señas en el Paisaje, Centro Cultural do Banco do São Paulo
                         (Brésil)</li>
-<li><strong>2024</strong> Bienalsur, Señas en el Paisaje, Centro Cultural do Banco do Rio de Janeiro
+<li><strong>2024</strong> <a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Señas en el Paisaje, Centro Cultural do Banco do Rio de Janeiro
                         (Brésil)</li>
-<li><strong>2023</strong> Bienalsur, Cuando la casa se cama, Santa Fé, Rosario (Argentine)</li>
-<li><strong>2023</strong> Bienalsur, Señas en el Paisaje, Centro Cultural do Banco do Brasil,
+<li><strong>2023</strong> <a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Cuando la casa se cama, Santa Fé, Rosario (Argentine)</li>
+<li><strong>2023</strong> <a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Señas en el Paisaje, Centro Cultural do Banco do Brasil,
                         Brasília (Brésil)</li>
 <li><strong>2022</strong> LA Art Show - ecopoetic of generic world, Torrance Art Museum, Los Angeles
                         (USA)</li>
 <li><strong>2021</strong> Photo Festival, Et après, Saint-Brieuc</li>
-<li><strong>2019</strong> Bienalsur, Out Door Digital Art Museum, Lima (Pérou)</li>
-<li><strong>2019</strong> Bienalsur, Out Door Digital Art Museum, Medellin (Colombie)</li>
-<li><strong>2019</strong> Bienalsur, Heroinas, Musée des beaux-arts Timoteo Navarro, San Miguel de
+<li><strong>2019</strong> <a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Out Door Digital Art Museum, Lima (Pérou)</li>
+<li><strong>2019</strong> <a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Out Door Digital Art Museum, Medellin (Colombie)</li>
+<li><strong>2019</strong> <a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Heroinas, Musée des beaux-arts Timoteo Navarro, San Miguel de
                         Tucumán (Argentine)</li>
 <li><strong>2016</strong> Biennale des Jardins, Bastille, Paris 11e</li>
 <li><strong>2015</strong> Galerie Rue Française, Paris 1er</li>
@@ -147,9 +147,9 @@ image:
 <li><strong>2026</strong> Huis Clos (article), TK21 (novembre)</li>
 <li><strong>2026</strong> Le Goût de l'Eau (article), TK21 (août)</li>
 <li><strong>2023</strong> Huis clos suivi de Tapisserie bleue, aux éditions Goater</li>
-<li><strong>2023</strong> Bienalsur (South America)</li>
+<li><strong>2023</strong> <a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a> (South America)</li>
 <li><strong>2022</strong> LA Art Show, Los Angeles (USA)</li>
-<li><strong>2019</strong> Bienalsur (South America)</li>
+<li><strong>2019</strong> <a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a> (South America)</li>
 <li><strong>2010</strong> Musée de la Marine, Paris</li>
 <li><strong>2009</strong> Le regard des autres, 4e Biennale d'Art Contemporain, St-Brieuc</li>
 </ul>
