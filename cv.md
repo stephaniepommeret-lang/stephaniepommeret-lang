@@ -102,7 +102,7 @@ image:
 <div class="cv-section">
 <h2 id="residences">Résidences</h2>
 <ul class="cv-list">
-<li><strong>2026</strong> Zico House, Beyrouth (Liban), avec le soutien d’Artemed</li>
+<li><strong>2026</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Zico House</a>, Beyrouth (Liban), avec le soutien d’Artemed</span></li>
 <li><strong>2026</strong> Le Goût de l’Eau, mairie de Binic-Étables-sur-Mer</li>
 <li><strong>2025</strong> Ploumexpo, Ploumagoar</li>
 <li><strong>2024</strong> Le Petit Écho de la Mode, archives, Châtelaudren-Plouagat</li>
