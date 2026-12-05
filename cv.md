@@ -38,7 +38,7 @@ image:
 <div class="cv-section">
 <h2 id="expositions-personnelles">Expositions personnelles</h2>
 <ul class="cv-list">
-<li><strong>2026</strong> Le Fil, Zico House, Beyrouth (Liban)</li>
+<li><strong>2026</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Le Fil</a>, Zico House, Beyrouth (Liban)</span></li>
 <li><strong>2026</strong> Huis Clos, avec Patricia Le Calvez — Ville de Vincennes</li>
 <li><strong>2026</strong> Huis Clos, Librairie Le Marque Page, Quintin</li>
 <li><strong>2026</strong> Le Goût de l’Eau, mairie de Binic-Étables-sur-Mer</li>

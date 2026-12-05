@@ -40,7 +40,7 @@ image:
     <div class="cv-section">
         <h2>Solo Exhibitions</h2>
         <ul class="cv-list">
-            <li><strong>2026</strong> Le Fil, Zico House, Beirut (Lebanon)</li>
+            <li><strong>2026</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Le Fil</a>, Zico House, Beirut (Lebanon)</span></li>
             <li><strong>2026</strong> No Way Out, with Patricia Le Calvez — Town of Vincennes</li>
             <li><strong>2026</strong> No Way Out, Le Marque Page bookshop, Quintin</li>
             <li><strong>2026</strong> Le Goût de l’Eau, Town Hall of Binic-Étables-sur-Mer</li>
