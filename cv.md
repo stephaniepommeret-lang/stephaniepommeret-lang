@@ -175,7 +175,6 @@ image:
 <li><strong>2026</strong> Ville de Vincennes — Risographie issue de la série Huis Clos</li>
 <li><strong>2024</strong> Ville de Ploumagoar — Se nourrir des liens du vivant</li>
 <li><strong>2026</strong> Zico House, Beyrouth, Liban</li>
-<li><strong>2023</strong> Bibliothèque nationale de France — dépôt légal de Huis Clos, suivi de La Tapisserie Bleue, éditions Goater</li>
 </ul>
 </div>
 <div class="cv-section">
