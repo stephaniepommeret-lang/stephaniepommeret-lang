@@ -1,12 +1,12 @@
 ---
 layout: page
 title: Visual artist, photographer and poet in Saint-Brieuc
-seo_title: "Visual artist in Saint-Brieuc — installation, embroidery and textile, photography, poetry"
+seo_title: "Visual artist in Saint-Brieuc — ecopoetry, installation, embroidery and textile, photography"
 hero_image: /images/home-hero.avif
 lang: en
 translation_key: home
 permalink: /en/
-description: "Stéphanie Pommeret is a visual artist, photographer and poet based in Saint-Brieuc whose poetic practice addresses social issues."
+description: "Stéphanie Pommeret is a visual artist, photographer and poet based in Saint-Brieuc whose ecopoetic practice addresses social issues and the living world."
 locale: en_GB
 hero_alt: "Embroidered world map on white fabric held against a blue, cloudy sky"
 image:

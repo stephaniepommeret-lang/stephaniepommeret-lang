@@ -1,11 +1,11 @@
 ---
 layout: project
 title: "Le Goût de l'Eau"
-subtitle: "Série photographique"
+subtitle: "Série photographique — écopoésie"
 main_image: /images/goutdeleau_main.avif
 lang: fr
 translation_key: goutdeleau
-description: "Le Goût de l'Eau, série de doubles expositions photographiques de Stéphanie Pommeret, relie corps féminin, vivant non humain et écoféminisme."
+description: "Le Goût de l'Eau, série de doubles expositions photographiques de Stéphanie Pommeret, relie corps féminin, vivant non humain et écoféminisme, dans une démarche d’écopoésie."
 locale: fr_FR
 main_image_alt: "Double exposition d'un corps féminin allongé et d'algues rouges dans une mare de rochers"
 image:

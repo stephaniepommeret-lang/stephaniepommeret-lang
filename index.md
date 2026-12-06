@@ -1,12 +1,12 @@
 ---
 layout: page
 title: Artiste plasticienne, photographe et poétesse à Saint-Brieuc
-seo_title: "Artiste plasticienne à Saint-Brieuc — installation, broderie et textile, photographie, poésie"
+seo_title: "Artiste plasticienne à Saint-Brieuc — écopoésie, installation, broderie et textile, photographie"
 hero_image: /images/home-hero.avif
 lang: fr
 translation_key: home
 permalink: /
-description: "Stéphanie Pommeret, artiste plasticienne, photographe et poétesse à Saint-Brieuc, développe une pratique poétique attentive aux questions sociales."
+description: "Stéphanie Pommeret, artiste plasticienne, photographe et poétesse à Saint-Brieuc, développe une écopoésie attentive aux questions sociales et au vivant."
 locale: fr_FR
 hero_alt: "Carte du monde brodée sur tissu blanc, tenue en contre-plongée dans un ciel bleu nuageux"
 image:

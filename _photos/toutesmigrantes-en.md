@@ -1,7 +1,7 @@
 ---
 layout: project
 title: "Tout.e.s migrant.e.s (All Migrants)"
-subtitle: "Photographic series"
+subtitle: "Photographic series — ecopoetry"
 main_image: /images/toutesmigrantes_ali1.avif
 lang: en
 translation_key: toutesmigrantes
@@ -21,6 +21,7 @@ schema:
     - "Human migration"
     - "Migrating birds"
     - "Ecology"
+    - "Ecopoetry"
     - "Bay of Saint-Brieuc"
   events:
     - type: ExhibitionEvent

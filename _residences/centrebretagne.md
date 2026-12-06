@@ -2,7 +2,7 @@
 layout: project
 title: "Centre Bretagne"
 title_en: "Brittany Center"
-subtitle: "Résidence"
+subtitle: "Résidence — écopoésie"
 main_image: /images/centrebretagne_main.avif
 lang: fr
 translation_key: centrebretagne
