@@ -115,7 +115,7 @@ image:
             <li><strong>2019</strong> French Institute Delhi and Alliance Française, Lucknow (India)</li>
             <li><strong>2018</strong> French Institute, Dar Benjelloun Residency, Tetouan (Morocco)</li>
             <li><strong>2017-18</strong> Bon Sauveur Foundation, Mental Health Hospital Center, Bégard</li>
-            <li><strong>2015</strong> Villa Rohannec'h, Departmental Council of Côtes d'Armor, St-Brieuc</li>
+            <li><strong>2015</strong> <span><a class="highlight-link" href="https://villarohannech.fr/" target="_blank" rel="noopener noreferrer">Villa Rohannec'h</a>, Departmental Council of Côtes d'Armor, St-Brieuc</span></li>
         </ul>
     </div>
 
