@@ -5,6 +5,8 @@ lang: en
 translation_key: actualites
 permalink: /actualites-en/
 description: "News from Stéphanie Pommeret, visual artist in Saint-Brieuc: recent exhibitions, residencies, screenings and publications, with a downloadable artist portfolio."
+image:
+  path: /images/collection_zico_carte.avif
 locale: en_GB
 ---
 
@@ -14,6 +16,9 @@ locale: en_GB
 <p><a class="highlight-link" href="/documents/dossier-artiste-stephanie-pommeret-en.pdf" download>Download the artist portfolio (PDF)</a></p>
 </div>
 </section>
+<div class="project-image-full" style="margin: 0 0 2rem;">
+{% include image.html path="/images/collection_zico_carte.avif" alt="World map made of rubble from Beirut, installation at Zico House (2026)" %}
+</div>
 <section class="cv-content">
 <div class="cv-section">
 <h2>2026</h2>

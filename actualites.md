@@ -5,6 +5,8 @@ lang: fr
 translation_key: actualites
 permalink: /actualites/
 description: "Actualités de Stéphanie Pommeret, artiste plasticienne à Saint-Brieuc : expositions, résidences, projections et publications récentes, dossier d'artiste à télécharger."
+image:
+  path: /images/collection_zico_carte.avif
 locale: fr_FR
 ---
 
@@ -14,6 +16,9 @@ locale: fr_FR
 <p><a class="highlight-link" href="/documents/dossier-artiste-stephanie-pommeret.pdf" download>Télécharger le dossier d’artiste (PDF)</a></p>
 </div>
 </section>
+<div class="project-image-full" style="margin: 0 0 2rem;">
+{% include image.html path="/images/collection_zico_carte.avif" alt="Carte du monde formée de gravats de Beyrouth, installation à la Zico House (2026)" %}
+</div>
 <section class="cv-content">
 <div class="cv-section">
 <h2>2026</h2>
