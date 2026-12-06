@@ -38,6 +38,18 @@
   width: 600
   height: 450
   srcset: /images/collection_detail_2-480.avif 480w, /images/collection_detail_2.avif 600w
+/images/collection_zico_1.avif:
+  width: 960
+  height: 1280
+  srcset: /images/collection_zico_1-480.avif 480w, /images/collection_zico_1.avif 960w
+/images/collection_zico_2.avif:
+  width: 960
+  height: 1280
+  srcset: /images/collection_zico_2-480.avif 480w, /images/collection_zico_2.avif 960w
+/images/collection_zico_carte.avif:
+  width: 1280
+  height: 720
+  srcset: /images/collection_zico_carte-480.avif 480w, /images/collection_zico_carte.avif 1280w
 /images/collection_inde.avif:
   width: 600
   height: 800

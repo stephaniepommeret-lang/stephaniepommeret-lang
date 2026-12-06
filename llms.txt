@@ -77,7 +77,7 @@ Voir les [expositions personnelles]({{ '/cv/#expositions-personnelles' | absolut
 - [Le Petit Écho de la Mode (English)]({{ '/expositions/lepetitechodelamode-en' | absolute_url }})
 - [The paradise (to be) regained]({{ '/expositions/paradise' | absolute_url }}) — vivant, environnement, producteurs biologiques
 - [The paradise (to be) regained (English)]({{ '/expositions/paradise-en' | absolute_url }})
-- [Collection de cartes]({{ '/expositions/collectioncartedumonde' | absolute_url }}) — cartographie sensible, savoir-faire artisanaux
+- [Collection de cartes]({{ '/expositions/collectioncartedumonde' | absolute_url }}) — cartographie sensible, savoir-faire artisanaux ; carte du monde en gravats (projection de Gall-Peters) exposée à la Zico House, Beyrouth
 - [Map Collection (English)]({{ '/expositions/collectioncartedumonde-en' | absolute_url }})
 
 ## Résidences
