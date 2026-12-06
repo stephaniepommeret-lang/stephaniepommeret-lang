@@ -98,7 +98,6 @@ Voir les [expositions personnelles]({{ '/cv/#expositions-personnelles' | absolut
 - ADAGP : https://www.adagp.fr/fr/identities/stephanie-pommeret-1152583
 - BIENALSUR : https://bienalsur.org/es/artistas/597
 - Instagram : https://www.instagram.com/stephaniepommeret/
-- Facebook : https://www.facebook.com/stephaniepommeret
 
 ## Fichiers techniques
 

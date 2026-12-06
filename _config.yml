@@ -186,10 +186,8 @@ navigation:
 # Le compte SoundCloud renvoie une 404 : il a été retiré du footer et des sameAs.
 social:
   name: "Stéphanie Pommeret"
-  facebook: stephaniepommeret
   instagram: stephaniepommeret
   links:
-    - "https://www.facebook.com/stephaniepommeret"
     - "https://www.instagram.com/stephaniepommeret/"
     - "https://www.adagp.fr/fr/identities/stephanie-pommeret-1152583"
     - "https://bienalsur.org/en/artistas/597"
