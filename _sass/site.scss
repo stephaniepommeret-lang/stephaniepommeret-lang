@@ -751,6 +751,26 @@ footer {
     border-bottom: 1px dotted #888;
 }
 
+.contact-email-copy {
+    margin-left: 0.75rem;
+    padding: 0.2rem 0.6rem;
+    border: 1px solid var(--line-color);
+    border-radius: 3px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
+.contact-email-copy:is(:hover, :focus-visible) {
+    border-color: var(--accent-color);
+    color: var(--accent-color);
+}
+
+.contact-email-status {
+    margin-left: 0.5rem;
+}
+
 /* ------------------------------------------------------- Sélecteur langue */
 
 .lang-switch {

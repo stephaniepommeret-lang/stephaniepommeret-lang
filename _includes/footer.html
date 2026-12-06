@@ -7,6 +7,15 @@
     </a>
 </div>
 <div class="contact-info">
-    <p>Contact : <a href="mailto:stephaniepommeret@hotmail.fr">stephaniepommeret@hotmail.fr</a></p>
+    {%- assign footer_lang = page.lang | default: "fr" -%}
+    {%- comment -%} Adresse reconstituée en JavaScript, absente du HTML (protection contre les robots collecteurs). {%- endcomment -%}
+    <p class="contact-email" data-u="{{ 'stephaniepommeret' | split: '' | reverse | join: '' }}" data-d="{{ 'hotmail.fr' | split: '' | reverse | join: '' }}"
+       data-copied="{% if footer_lang == 'en' %}Address copied{% else %}Adresse copiée{% endif %}">
+        Contact :
+        <a class="contact-email-link" href="#" hidden>{% if footer_lang == 'en' %}Send an email{% else %}Écrire un e-mail{% endif %}</a>
+        <button type="button" class="contact-email-copy" hidden>{% if footer_lang == 'en' %}Copy the email address{% else %}Copier l’adresse e-mail{% endif %}</button>
+        <noscript>stephaniepommeret [{% if footer_lang == 'en' %}at{% else %}arobase{% endif %}] hotmail [{% if footer_lang == 'en' %}dot{% else %}point{% endif %}] fr</noscript>
+        <span class="contact-email-status" aria-live="polite"></span>
+    </p>
     <p>&copy; {{ site.time | date: "%Y" }} Stéphanie Pommeret.</p>
 </div>

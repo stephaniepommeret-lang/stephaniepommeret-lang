@@ -115,3 +115,24 @@ document.addEventListener("DOMContentLoaded", function () {
         embeds.forEach(loadEmbed);
     }
 });
+
+// Adresse de contact : assemblée à l'affichage pour ne pas figurer en clair dans le HTML.
+document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll('.contact-email').forEach(box => {
+        const rev = t => (t || '').split('').reverse().join('');
+        const address = rev(box.dataset.u) + '@' + rev(box.dataset.d);
+        const link = box.querySelector('.contact-email-link');
+        const copy = box.querySelector('.contact-email-copy');
+        const status = box.querySelector('.contact-email-status');
+        link.href = 'mailto:' + address;
+        link.hidden = false;
+        if (!navigator.clipboard) return;
+        copy.hidden = false;
+        copy.addEventListener('click', () => {
+            navigator.clipboard.writeText(address).then(() => {
+                status.textContent = box.dataset.copied;
+                setTimeout(() => { status.textContent = ''; }, 2500);
+            });
+        });
+    });
+});
