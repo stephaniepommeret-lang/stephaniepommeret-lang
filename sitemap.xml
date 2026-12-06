@@ -5,7 +5,8 @@ sitemap: false
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 {%- assign entries = site.html_pages -%}
 {%- assign collections = site.collections | where: "output", true -%}
 {%- for collection in collections -%}
@@ -29,6 +30,30 @@ sitemap: false
                 {%- endif -%}
             {%- endfor -%}
         {%- endif %}
+        {%- comment -%}
+          Images de la page (sitemap image Google) : image principale, image de
+          partage et toutes les images de /images/ citées dans le contenu,
+          sans les variantes réduites (-480, -800).
+        {%- endcomment -%}
+        {%- assign page_images = "" | split: "" -%}
+        {%- if entry.main_image %}{% assign page_images = page_images | push: entry.main_image %}{% endif -%}
+        {%- if entry.hero_image %}{% assign page_images = page_images | push: entry.hero_image %}{% endif -%}
+        {%- assign chunks = entry.content | split: '/images/' -%}
+        {%- for chunk in chunks offset: 1 -%}
+            {%- assign name = chunk | split: '"' | first | split: ' ' | first | split: "'" | first -%}
+            {%- assign ext = name | split: "." | last | downcase -%}
+            {%- unless ext == "avif" or ext == "jpg" or ext == "jpeg" or ext == "webp" or ext == "png" %}{% continue %}{% endunless -%}
+            {%- if name contains "-480." or name contains "-800." or name contains "facebook." or name contains "instagram." %}{% continue %}{% endif -%}
+            {%- assign page_images = page_images | push: name -%}
+        {%- endfor -%}
+        {%- if entry.image.path %}{% assign page_images = page_images | push: entry.image.path %}{% endif -%}
+        {%- assign seen = "" | split: "" -%}
+        {%- for img in page_images -%}
+            {%- assign img_path = img | remove_first: "/images/" | prepend: "/images/" -%}
+            {%- if seen contains img_path %}{% continue %}{% endif -%}
+            {%- assign seen = seen | push: img_path %}
+        <image:image><image:loc>{{ img_path | absolute_url | xml_escape }}</image:loc></image:image>
+        {%- endfor %}
     </url>
 {%- endfor %}
 </urlset>
