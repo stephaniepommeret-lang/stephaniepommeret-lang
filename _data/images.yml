@@ -50,6 +50,10 @@
   width: 1280
   height: 720
   srcset: /images/collection_zico_carte-480.avif 480w, /images/collection_zico_carte.avif 1280w
+/images/tapisseriebleue_mains.avif:
+  width: 638
+  height: 358
+  srcset: /images/tapisseriebleue_mains-480.avif 480w, /images/tapisseriebleue_mains.avif 638w
 /images/collection_inde.avif:
   width: 600
   height: 800

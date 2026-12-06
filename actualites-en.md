@@ -28,7 +28,8 @@ locale: en_GB
 <li><strong>Exhibition</strong> <span><a class="highlight-link" href="/expositions/huisclos-en">No Way Out</a>, with Patricia Le Calvez — Town of Vincennes</span></li>
 <li><strong>Exhibition</strong> <span><a class="highlight-link" href="/expositions/huisclos-en">No Way Out</a>, Le Marque Page bookshop, Quintin</span></li>
 <li><strong>Exhibition</strong> <span><a class="highlight-link" href="/photos/goutdeleau-en">Le Goût de l’Eau</a>, Town Hall of Binic-Étables-sur-Mer</span></li>
-<li><strong>Screenings</strong> <span><em>La Tapisserie Bleue</em> (The Blue Tapestry): Bobines de Femmes festival, Lanloup; Côtes-d’Armor department; Zico House, Beirut (Lebanon); Maison des Femmes Simone de Beauvoir, Nantes</span></li>
+<li><strong>Screenings</strong> <span><em>La Tapisserie Bleue</em> (The Blue Tapestry): Bobines de Femmes festival, Lanloup; Côtes-d’Armor department; Zico House, Beirut (Lebanon); Maison des Femmes Simone de Beauvoir, Nantes
+<span class="news-thumb">{% include image.html path="/images/tapisseriebleue_mains.avif" alt="Two hands joined by a black thread, still from the short film La Tapisserie Bleue" %}</span></span></li>
 <li><strong>Press</strong> <span><a class="highlight-link" href="https://www.tk-21.com/Huis-Clos" target="_blank" rel="noopener noreferrer">Huis Clos</a> (article), TK21 (November)</span></li>
 <li><strong>Press</strong> <span><a class="highlight-link" href="https://www.tk-21.com/Le-Gout-de-l-eau" target="_blank" rel="noopener noreferrer">Le Goût de l’Eau</a> (article), TK21 (August)</span></li>
 <li><strong>Commission</strong> <span>Prefecture of Côtes-d’Armor — Portraits of Women from the Department</span></li>
