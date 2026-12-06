@@ -149,7 +149,7 @@ image:
     <div class="cv-section">
         <h2>Short Film</h2>
         <ul class="cv-list">
-            <li><strong>2026</strong> <span><em>La Tapisserie Bleue</em> (The Blue Tapestry), screenings:<br>– Bobines de Femmes festival, Lanloup<br>– Côtes-d’Armor department<br>– Zico House, Beirut (Lebanon)<br>– <a class="highlight-link" href="https://www.maisondesfemmes-simonedebeauvoir.com/" target="_blank" rel="noopener noreferrer">Maison des Femmes Simone de Beauvoir</a>, Nantes</span></li>
+            <li><strong>2026</strong> <span><em>La Tapisserie Bleue</em> (The Blue Tapestry), screenings:<br>– <a class="highlight-link" href="https://www.bobinesdefemme.com/" target="_blank" rel="noopener noreferrer">Bobines de Femmes festival</a>, Lanloup<br>– Côtes-d’Armor department<br>– Zico House, Beirut (Lebanon)<br>– <a class="highlight-link" href="https://www.maisondesfemmes-simonedebeauvoir.com/" target="_blank" rel="noopener noreferrer">Maison des Femmes Simone de Beauvoir</a>, Nantes</span></li>
         </ul>
     </div>
 
