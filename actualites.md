@@ -28,7 +28,7 @@ locale: fr_FR
 <li><strong>Exposition</strong> <span><a class="highlight-link" href="/expositions/huisclos">Huis Clos</a>, avec Patricia Le Calvez — Ville de Vincennes</span></li>
 <li><strong>Exposition</strong> <span><a class="highlight-link" href="/expositions/huisclos">Huis Clos</a>, Librairie Le Marque Page, Quintin</span></li>
 <li><strong>Exposition</strong> <span><a class="highlight-link" href="/photos/goutdeleau">Le Goût de l’Eau</a>, mairie de Binic-Étables-sur-Mer</span></li>
-<li><strong>Projections</strong> <span><em>La Tapisserie Bleue</em> : Festival Bobines de Femmes, Lanloup ; Département des Côtes-d’Armor ; Zico House, Beyrouth (Liban) ; Maison des Femmes Simone de Beauvoir, Nantes
+<li><strong>Projections</strong> <span><em>La Tapisserie Bleue</em> : Festival Bobines de Femmes, Lanloup ; Département des Côtes-d’Armor ; Zico House, Beyrouth (Liban) ; <a class="highlight-link" href="https://www.maisondesfemmes-simonedebeauvoir.com/" target="_blank" rel="noopener noreferrer">Maison des Femmes Simone de Beauvoir</a>, Nantes
 <span class="news-thumb">{% include image.html path="/images/tapisseriebleue_mains.avif" alt="Deux mains reliées par un fil noir, image du court-métrage La Tapisserie Bleue" %}</span></span></li>
 <li><strong>Presse</strong> <span><a class="highlight-link" href="https://www.tk-21.com/Huis-Clos" target="_blank" rel="noopener noreferrer">Huis Clos</a> (article), TK21 (novembre)</span></li>
 <li><strong>Presse</strong> <span><a class="highlight-link" href="https://www.tk-21.com/Le-Gout-de-l-eau" target="_blank" rel="noopener noreferrer">Le Goût de l’Eau</a> (article), TK21 (août)</span></li>
