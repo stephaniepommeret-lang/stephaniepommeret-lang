@@ -83,9 +83,9 @@ exclude:
   - README.md
   - GUIDE_EDITION.md
   - assets/fonts/LISEZMOI.md
-  # Les deux PDF sont actuellement vides (0 octet) : ne pas les publier ni les
-  # soumettre au sitemap tant qu'ils n'ont pas été restaurés.
-  - documents
+  # Ces deux PDF sont vides (0 octet) : ne pas les publier tant qu'ils n'ont pas été restaurés.
+  - documents/CAMOUFLAGE_INTERIEUR.pdf
+  - documents/tous_migrants_anglais.pdf
 
 # Collections (pour organiser les projets)
 collections:
@@ -133,6 +133,9 @@ navigation:
   - title: CV
     title_en: CV
     url: /cv/
+  - title: Actualités
+    title_en: News
+    url: /actualites/
   - title: Expositions
     title_en: Exhibitions
     dropdown:

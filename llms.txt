@@ -35,6 +35,9 @@ sitemap: false
 - [Homepage (English)]({{ '/en/' | absolute_url }})
 - [Biographie et CV]({{ '/cv/' | absolute_url }}) — expositions, résidences, collaborations, publications, prix et soutiens
 - [Biography and CV (English)]({{ '/cv-en/' | absolute_url }})
+- [Actualités]({{ '/actualites/' | absolute_url }}) — expositions, résidences, projections et publications récentes
+- [News (English)]({{ '/actualites-en/' | absolute_url }})
+- [Dossier d’artiste (PDF)]({{ '/documents/dossier-artiste-stephanie-pommeret.pdf' | absolute_url }}) — [English version]({{ '/documents/dossier-artiste-stephanie-pommeret-en.pdf' | absolute_url }})
 
 ## Diplômes
 

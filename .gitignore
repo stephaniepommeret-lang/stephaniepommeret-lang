@@ -13,6 +13,7 @@ vendor/
 *.py
 !_scripts/verify_assets.py
 !_scripts/og_images.py
+!_scripts/dossier_artiste.py
 *.pyc
 __pycache__/
 
@@ -22,8 +23,10 @@ __pycache__/
 !_layouts/*.html
 !404.html
 
-# Documents
-documents/
+# Documents : seuls les dossiers d'artiste générés sont publiés.
+documents/*
+!documents/dossier-artiste-stephanie-pommeret.pdf
+!documents/dossier-artiste-stephanie-pommeret-en.pdf
 
 # Backup files
 *_original.*

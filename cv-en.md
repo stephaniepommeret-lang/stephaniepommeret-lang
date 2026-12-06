@@ -19,6 +19,7 @@ image:
 
     <div class="bio-text">
         <p>Stéphanie Pommeret, visual artist, Saint-Brieuc, Côtes d'Armor, Brittany.</p>
+        <p><a class="highlight-link" href="/documents/dossier-artiste-stephanie-pommeret-en.pdf" download>Download the artist portfolio (PDF)</a></p>
         <p>"Though coming from a poetic approach, Stéphanie Pommeret’s work is based on social issues that are
         crucial to the choice of the techniques and material being used."</p>
     </div>

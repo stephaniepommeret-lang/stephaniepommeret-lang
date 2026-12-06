@@ -682,6 +682,11 @@ main {
     break-inside: avoid;
 }
 
+/* Page Actualités : la première colonne porte une catégorie, plus longue qu'une année. */
+.cv-list.news-list li {
+    grid-template-columns: 7.5rem minmax(0, 1fr);
+}
+
 .cv-list li>strong:first-child {
     font-variant-numeric: lining-nums tabular-nums;
     font-feature-settings: "lnum" 1, "tnum" 1;

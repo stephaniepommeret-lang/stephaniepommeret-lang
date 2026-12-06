@@ -18,6 +18,7 @@ image:
 
 <div class="bio-text">
 <p>Stéphanie Pommeret, artiste plasticienne, Saint-Brieuc, Côtes d'Armor, Bretagne.</p>
+<p><a class="highlight-link" href="/documents/dossier-artiste-stephanie-pommeret.pdf" download>Télécharger le dossier d’artiste (PDF)</a></p>
 <p>Bien qu’issu d’une démarche poétique, le travail de Stéphanie Pommeret se construit autour de
                     questions sociales déterminantes.</p>
 </div>

@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Visual artist, photographer and poet in Saint-Brieuc
+seo_title: "Visual artist in Saint-Brieuc — installation, embroidery and textile, photography, poetry"
 hero_image: /images/home-hero.avif
 lang: en
 translation_key: home

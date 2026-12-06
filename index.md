@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Artiste plasticienne, photographe et poétesse à Saint-Brieuc
+seo_title: "Artiste plasticienne à Saint-Brieuc — installation, broderie et textile, photographie, poésie"
 hero_image: /images/home-hero.avif
 lang: fr
 translation_key: home
