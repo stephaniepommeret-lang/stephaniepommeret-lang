@@ -158,7 +158,7 @@ image:
 <div class="cv-section">
 <h2 id="court-metrage">Court-métrage</h2>
 <ul class="cv-list">
-<li><strong>2026</strong> <span><em>La Tapisserie Bleue</em>, projections :<br>– <a class="highlight-link" href="https://www.bobinesdefemme.com/" target="_blank" rel="noopener noreferrer">Festival Bobines de Femmes</a>, Lanloup<br>– Département des Côtes-d’Armor<br>– Zico House, Beyrouth (Liban)<br>– <a class="highlight-link" href="https://www.maisondesfemmes-simonedebeauvoir.com/" target="_blank" rel="noopener noreferrer">Maison des Femmes Simone de Beauvoir</a>, Nantes</span></li>
+<li><strong>2026</strong> <span><em>La Tapisserie Bleue</em>, projections :<br>– <a class="highlight-link" href="https://www.bobinesdefemme.com/" target="_blank" rel="noopener noreferrer">Festival Bobines de Femme</a>, Lanloup<br>– Département des Côtes-d’Armor<br>– Zico House, Beyrouth (Liban)<br>– <a class="highlight-link" href="https://www.maisondesfemmes-simonedebeauvoir.com/" target="_blank" rel="noopener noreferrer">Maison des Femmes Simone de Beauvoir</a>, Nantes</span></li>
 </ul>
 </div>
 <div class="cv-section">

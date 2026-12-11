@@ -58,7 +58,7 @@ Voir les [expositions personnelles]({{ '/cv/#expositions-personnelles' | absolut
 
 ## Court-métrage et publications en 2026
 
-- [La Tapisserie Bleue]({{ '/cv/#court-metrage' | absolute_url }}) — court-métrage projeté au Festival Bobines de Femmes à Lanloup, au Département des Côtes-d’Armor, à la Maison des Femmes Simone de Beauvoir à Nantes et à la Zico House à Beyrouth.
+- [La Tapisserie Bleue]({{ '/cv/#court-metrage' | absolute_url }}) — court-métrage projeté au Festival Bobines de Femme à Lanloup, au Département des Côtes-d’Armor, à la Maison des Femmes Simone de Beauvoir à Nantes et à la Zico House à Beyrouth.
 - *Le Goût de l’Eau*, article dans TK21 en août 2026, et *Huis Clos*, article dans TK21 en novembre 2026. Voir les [publications dans le CV]({{ '/cv/#publications' | absolute_url }}).
 
 ## Séries photographiques
