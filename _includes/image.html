@@ -1,5 +1,17 @@
 {%- assign asset = site.data.images[include.path] -%}
-<img src="{{ include.path | relative_url }}" alt="{{ include.alt | escape }}"
+{%- comment -%}
+  Pour la recherche d'images au nom de l'artiste : sur les pages de projet, le
+  texte alternatif se termine par le titre du projet et le nom de l'artiste,
+  sauf s'il le contient déjà ou s'il s'agit d'un logo de partenaire.
+{%- endcomment -%}
+{%- assign full_alt = include.alt -%}
+{%- assign alt_lower = include.alt | downcase -%}
+{%- if page.collection and include.alt != "" -%}
+  {%- unless include.alt contains "Pommeret" or alt_lower contains "logo" -%}
+    {%- assign full_alt = include.alt | append: " — " | append: page.title | append: ", Stéphanie Pommeret" -%}
+  {%- endunless -%}
+{%- endif -%}
+<img src="{{ include.path | relative_url }}" alt="{{ full_alt | escape }}"
     {%- if asset %} width="{{ asset.width }}" height="{{ asset.height }}"{% endif %}
     {%- if asset.srcset %}
     {%- assign image_width = asset.width | at_most: 800 -%}
