@@ -173,6 +173,7 @@ image:
 <div class="cv-section">
 <h2>Collections publiques</h2>
 <ul class="cv-list">
+<li><strong>2027</strong> Archives départementales des Côtes-d’Armor, Saint-Brieuc — Série Huis Clos (entrée début 2027)</li>
 <li><strong>2026</strong> Ville de Vincennes — Risographie issue de la série Huis Clos</li>
 <li><strong>2024</strong> Ville de Ploumagoar — Se nourrir des liens du vivant</li>
 <li><strong>2026</strong> Zico House, Beyrouth, Liban</li>
