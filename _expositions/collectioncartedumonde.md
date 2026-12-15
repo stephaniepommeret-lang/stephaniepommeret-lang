@@ -1,17 +1,17 @@
 ---
 layout: project
 title: "Collection de cartes"
-main_image: /images/inde.avif
+main_image: /images/collection_zico_carte.avif
 lang: fr
 translation_key: collectioncartedumonde
 description: "Collection de cartes de Stéphanie Pommeret : cartographies sensibles sans frontières, créées avec des artisans et des savoir-faire traditionnels."
 locale: fr_FR
-main_image_alt: "Carte du monde composée de lampes à huile allumées, réalisée collectivement à Lucknow"
+main_image_alt: "Carte du monde formée de gravats posés sur un carrelage, à la Zico House de Beyrouth"
 image:
-  path: /images/inde.jpg
-  width: 1200
-  height: 799
-  alt: "Carte du monde composée de lampes à huile allumées, réalisée collectivement à Lucknow"
+  path: /images/collection_zico_carte.jpg
+  width: 1280
+  height: 720
+  alt: "Carte du monde formée de gravats posés sur un carrelage, à la Zico House de Beyrouth"
 schema:
   type: VisualArtwork
   artform: "Collection de cartes"
@@ -26,6 +26,20 @@ schema:
       location: "Galerie de Binic-Étables-sur-Mer"
       start_date: "2024"
 ---
+
+<div class="text-block">
+<h2>Exposition à la Zico House, Centre culturel à Beyrouth</h2>
+<p>
+                    Ce qui se passe ici fait basculer le monde.
+                </p>
+<p>
+                    Faite des gravats de la dernière explosion à Beyrouth — un immeuble effondré sous une frappe de drone israélien —, cette installation réorganise les débris pour tracer une carte du monde selon la projection de Gall-Peters. À l’inverse de la cartographie Mercator, cette projection rétablit la taille réelle de chaque continent et remet le Sud à sa juste place.
+                </p>
+</div>
+<div class="gallery">
+{% include image.html path="/images/collection_zico_1.avif" alt="Gravats, bois et papiers au sol, avec l’ombre de l’artiste" %}
+{% include image.html path="/images/collection_zico_2.avif" alt="Immeuble effondré à Beyrouth au-dessus d’un amas de gravats" %}
+</div>
 
 <div class="text-block">
 <h2>Ma démarche artistique</h2>
@@ -77,20 +91,4 @@ schema:
                     Les abeilles brodées symbolisent l'organisation harmonieuse et font écho à la crise écologique
                     actuelle : leur disparition menacerait l'humanité entière.
                 </p>
-</div>
-<div class="text-block project-section">
-<h2>Exposition à la Zico House, Centre culturel à Beyrouth</h2>
-<div class="project-image-full" style="margin: 2rem 0;">
-{% include image.html path="/images/collection_zico_carte.avif" alt="Carte du monde formée de gravats posés sur un carrelage, à la Zico House de Beyrouth" %}
-</div>
-<p>
-                    Ce qui se passe ici fait basculer le monde.
-                </p>
-<p>
-                    Faite des gravats de la dernière explosion à Beyrouth — un immeuble effondré sous une frappe de drone israélien —, cette installation réorganise les débris pour tracer une carte du monde selon la projection de Gall-Peters. À l’inverse de la cartographie Mercator, cette projection rétablit la taille réelle de chaque continent et remet le Sud à sa juste place.
-                </p>
-</div>
-<div class="gallery">
-{% include image.html path="/images/collection_zico_1.avif" alt="Gravats, bois et papiers au sol, avec l’ombre de l’artiste" %}
-{% include image.html path="/images/collection_zico_2.avif" alt="Immeuble effondré à Beyrouth au-dessus d’un amas de gravats" %}
 </div>
