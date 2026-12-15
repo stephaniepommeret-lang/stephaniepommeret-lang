@@ -74,8 +74,6 @@ Voir les [expositions personnelles]({{ '/cv/#expositions-personnelles' | absolut
 
 ## Expositions
 
-- [Le Fil]({{ '/expositions/lefil' | absolute_url }}) — exposition à la Zico House, Beyrouth, septembre 2026 (résidence soutenue par Artemed) : photographie, installation, broderie ; Les larmes de l’âme, poème en français et en arabe
-- [Le Fil (English)]({{ '/expositions/lefil-en' | absolute_url }})
 - [Huis Clos]({{ '/expositions/huisclos' | absolute_url }}) — témoignages de femmes, poésie, photographie, installation, son, danse
 - [Huis Clos (English)]({{ '/expositions/huisclos-en' | absolute_url }})
 - [Archives du Petit Écho de la Mode]({{ '/expositions/lepetitechodelamode' | absolute_url }}) — robes, couture, archives, mémoire des femmes

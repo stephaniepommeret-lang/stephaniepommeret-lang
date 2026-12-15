@@ -23,7 +23,7 @@ locale: fr_FR
 <div class="cv-section">
 <h2>2026</h2>
 <ul class="cv-list news-list">
-<li><strong>Exposition</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Le Fil</a>, Zico House, Beyrouth (Liban) — <a class="highlight-link" href="/expositions/lefil">voir l’exposition</a></span></li>
+<li><strong>Exposition</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Le Fil</a>, Zico House, Beyrouth (Liban) — <a class="highlight-link" href="/expositions/collectioncartedumonde">voir l’installation</a></span></li>
 <li><strong>Résidence</strong> <span>Zico House, Beyrouth (Liban), avec le soutien d’Artemed</span></li>
 <li><strong>Exposition</strong> <span><a class="highlight-link" href="/expositions/huisclos">Huis Clos</a>, avec Patricia Le Calvez — Ville de Vincennes</span></li>
 <li><strong>Exposition</strong> <span><a class="highlight-link" href="/expositions/huisclos">Huis Clos</a>, Librairie Le Marque Page, Quintin</span></li>
