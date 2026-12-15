@@ -54,6 +54,10 @@
   width: 638
   height: 358
   srcset: /images/tapisseriebleue_mains-480.avif 480w, /images/tapisseriebleue_mains.avif 638w
+/images/lefil_affiche.avif:
+  width: 720
+  height: 1280
+  srcset: /images/lefil_affiche-480.avif 480w, /images/lefil_affiche.avif 720w
 /images/collection_inde.avif:
   width: 600
   height: 800

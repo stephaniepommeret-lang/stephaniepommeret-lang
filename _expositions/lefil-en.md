@@ -1,17 +1,17 @@
 ---
 layout: project
 title: "Le Fil (The Thread)"
-main_image: /images/collection_zico_carte.avif
+main_image: /images/lefil_affiche.avif
 lang: en
 translation_key: lefil
 description: "Le Fil (The Thread), an exhibition by Stéphanie Pommeret at Zico House, Beirut, in September 2026, following a residency supported by Artemed: photography, installation and embroidery."
 locale: en_GB
-main_image_alt: "World map made of rubble laid on a tiled floor at Zico House, Beirut"
+main_image_alt: "Poster for the exhibition Le Fil: world map in rubble on the tiled floor of Zico House"
 image:
-  path: /images/lefil.jpg
-  width: 1280
-  height: 720
-  alt: "World map made of rubble laid on a tiled floor at Zico House, Beirut"
+  path: /images/lefil_affiche.jpg
+  width: 720
+  height: 1280
+  alt: "Poster for the exhibition Le Fil: world map in rubble on the tiled floor of Zico House"
 schema:
   type: VisualArtwork
   artform: "Multidisciplinary exhibition"
@@ -70,4 +70,9 @@ schema:
         Made from the rubble of a collapsed building in Beirut, this installation draws a world map using the Gall-Peters projection.
         <a class="highlight-link" href="/expositions/collectioncartedumonde-en">See the installation in the Map Collection</a>.
     </p>
+</div>
+<div class="gallery">
+{% include image.html path="/images/collection_zico_carte.avif" alt="World map made of rubble laid on a tiled floor at Zico House, Beirut" %}
+{% include image.html path="/images/collection_zico_2.avif" alt="Collapsed building in Beirut above a pile of rubble" %}
+{% include image.html path="/images/collection_zico_1.avif" alt="Rubble, wood and papers on the ground, with the artist’s shadow" %}
 </div>
