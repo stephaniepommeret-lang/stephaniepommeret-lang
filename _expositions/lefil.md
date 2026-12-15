@@ -35,6 +35,9 @@ schema:
         Photographie, installation, broderie : les œuvres de l’exposition sont nées sur place, des rencontres et des récits de Beyrouth.
         <a class="highlight-link" href="https://agendaculturel.com/events/le-fil-stephanie-pommeret" target="_blank" rel="noopener noreferrer">Présentation de l’exposition dans l’Agenda Culturel</a>.
     </p>
+    <p>
+        <a class="highlight-link" href="https://www.instagram.com/reel/DeHIq6Iuddn/" target="_blank" rel="noopener noreferrer">Voir la vidéo de l’exposition sur Instagram</a>
+    </p>
 </div>
 <div class="text-block">
     <h2 style="margin-top: 3rem;">Les larmes de l’âme</h2>

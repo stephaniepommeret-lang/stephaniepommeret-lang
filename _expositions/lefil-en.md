@@ -35,6 +35,9 @@ schema:
         Photography, installation, embroidery: the works in the exhibition were made on site, from the encounters and stories of Beirut.
         <a class="highlight-link" href="https://agendaculturel.com/events/le-fil-stephanie-pommeret" target="_blank" rel="noopener noreferrer">Exhibition listing in the Agenda Culturel</a> (in French).
     </p>
+    <p>
+        <a class="highlight-link" href="https://www.instagram.com/reel/DeHIq6Iuddn/" target="_blank" rel="noopener noreferrer">Watch the exhibition video on Instagram</a>
+    </p>
 </div>
 <div class="text-block">
     <h2 style="margin-top: 3rem;">Les larmes de l’âme (Tears of the Soul)</h2>
