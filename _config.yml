@@ -141,6 +141,9 @@ navigation:
   - title: Expositions
     title_en: Exhibitions
     dropdown:
+      - title: Le Fil
+        title_en: Le Fil (The Thread)
+        url: /expositions/lefil
       - title: Huis Clos
         title_en: Huis Clos (No Way Out)
         url: /expositions/huisclos
