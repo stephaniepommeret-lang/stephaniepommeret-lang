@@ -183,9 +183,6 @@ navigation:
       - title: Materia Prima
         title_en: Materia Prima
         url: /photos/materiaprima
-      - title: Confinement
-        title_en: Confinement (Lockdown)
-        url: /photos/confinement
 
 # SEO et réseaux sociaux
 # Le compte SoundCloud renvoie une 404 : il a été retiré du footer et des sameAs.
