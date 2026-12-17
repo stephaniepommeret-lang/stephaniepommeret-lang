@@ -183,6 +183,9 @@ navigation:
       - title: Materia Prima
         title_en: Materia Prima
         url: /photos/materiaprima
+      - title: Habiter la forêt
+        title_en: Habiter la forêt (Inhabiting the Forest)
+        url: /photos/habiterlaforet
 
 # SEO et réseaux sociaux
 # Le compte SoundCloud renvoie une 404 : il a été retiré du footer et des sameAs.

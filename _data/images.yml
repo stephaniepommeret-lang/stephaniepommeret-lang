@@ -158,6 +158,10 @@
   width: 1600
   height: 1200
   srcset: /images/maroc_main-480.avif 480w, /images/maroc_main-800.avif 800w, /images/maroc_main-1200.avif 1200w, /images/maroc_main.avif 1600w
+/images/habiterlaforet_1.avif:
+  width: 1280
+  height: 848
+  srcset: /images/habiterlaforet_1-480.avif 480w, /images/habiterlaforet_1-800.avif 800w, /images/habiterlaforet_1.avif 1280w
 /images/materiaprima_1.avif:
   width: 1280
   height: 854
