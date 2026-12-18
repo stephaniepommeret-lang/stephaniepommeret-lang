@@ -77,6 +77,24 @@ schema:
 <div class="project-image-full">
 {% include image.html path="/images/habiterlaforet_11.avif" alt="Corps allongé et recroquevillé, couvert de feuillages violets" %}
 </div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_12.avif" alt="Visage de femme renversé, cheveux soulevés parmi des branches et des feuilles" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_13.avif" alt="Corps lové sur lui-même, emmêlé de branchages et de feuilles sombres" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_14.avif" alt="Profil de femme aux yeux clos devant des troncs, à côté d’une silhouette blanche" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_15.avif" alt="Profil de femme à la boucle d’oreille, peau veinée comme une écorce" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_16.avif" alt="Femme aux longs cheveux face à la silhouette blanche d’une autre femme, dans les branches" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_17.avif" alt="Corps allongé, transparent, traversé de fleurs et d’herbes roses" %}
+</div>
 <div class="text-block spaced">
 <p><a class="highlight-link" href="/documents/portfolio-habiter-la-foret-stephanie-pommeret.pdf" download>Télécharger le portfolio <em>Habiter la forêt</em> (PDF)</a></p>
 </div>

@@ -202,6 +202,30 @@
   width: 1279
   height: 854
   srcset: /images/habiterlaforet_11-480.avif 480w, /images/habiterlaforet_11-800.avif 800w, /images/habiterlaforet_11.avif 1279w
+/images/habiterlaforet_12.avif:
+  width: 1279
+  height: 854
+  srcset: /images/habiterlaforet_12-480.avif 480w, /images/habiterlaforet_12-800.avif 800w, /images/habiterlaforet_12.avif 1279w
+/images/habiterlaforet_13.avif:
+  width: 1279
+  height: 854
+  srcset: /images/habiterlaforet_13-480.avif 480w, /images/habiterlaforet_13-800.avif 800w, /images/habiterlaforet_13.avif 1279w
+/images/habiterlaforet_14.avif:
+  width: 1279
+  height: 854
+  srcset: /images/habiterlaforet_14-480.avif 480w, /images/habiterlaforet_14-800.avif 800w, /images/habiterlaforet_14.avif 1279w
+/images/habiterlaforet_15.avif:
+  width: 854
+  height: 1279
+  srcset: /images/habiterlaforet_15-480.avif 480w, /images/habiterlaforet_15-800.avif 800w, /images/habiterlaforet_15.avif 854w
+/images/habiterlaforet_16.avif:
+  width: 1279
+  height: 854
+  srcset: /images/habiterlaforet_16-480.avif 480w, /images/habiterlaforet_16-800.avif 800w, /images/habiterlaforet_16.avif 1279w
+/images/habiterlaforet_17.avif:
+  width: 1279
+  height: 854
+  srcset: /images/habiterlaforet_17-480.avif 480w, /images/habiterlaforet_17-800.avif 800w, /images/habiterlaforet_17.avif 1279w
 /images/materiaprima_1.avif:
   width: 1280
   height: 854

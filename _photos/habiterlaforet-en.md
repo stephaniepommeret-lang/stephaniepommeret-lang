@@ -76,6 +76,24 @@ schema:
 <div class="project-image-full">
 {% include image.html path="/images/habiterlaforet_11.avif" alt="Body lying curled up, covered in purple foliage" %}
 </div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_12.avif" alt="Woman’s face tilted back, hair lifted among branches and leaves" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_13.avif" alt="Body curled up, entangled with branches and dark leaves" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_14.avif" alt="Profile of a woman with closed eyes before tree trunks, beside a white silhouette" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_15.avif" alt="Profile of a woman wearing an earring, skin veined like bark" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_16.avif" alt="Long-haired woman facing the white silhouette of another woman, among branches" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_17.avif" alt="Transparent reclining body, traversed by pink flowers and grasses" %}
+</div>
 <div class="text-block spaced">
 <p><a class="highlight-link" href="/documents/portfolio-habiter-la-foret-stephanie-pommeret-en.pdf" download>Download the <em>Habiter la forêt</em> portfolio (PDF)</a></p>
 </div>
