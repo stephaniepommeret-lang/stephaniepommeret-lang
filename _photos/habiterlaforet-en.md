@@ -46,3 +46,36 @@ schema:
         supported by Erasmus+ and the Côtes-d’Armor Department.</em>
     </p>
 </div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_2.avif" alt="Profile of a woman with flying hair, merged with purple ferns" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_3.avif" alt="Woman’s bust, head raised, skin mottled with foliage, hair in the wind" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_4.avif" alt="Women’s hands joined in a circle above the forest" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_5.avif" alt="Woman’s face crossed by pine branches, purple tones" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_6.avif" alt="Face turned to the sky, hair spread over the forest" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_7.avif" alt="Woman curled up in an embroidered dress, lying among ferns" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_8.avif" alt="Portrait of a fair-haired woman before tall ferns" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_9.avif" alt="Bare feet hanging above the branches" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_10.avif" alt="Crouching body dissolving into branches and earth" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_11.avif" alt="Body lying curled up, covered in purple foliage" %}
+</div>
+<div class="text-block spaced">
+<p><a class="highlight-link" href="/documents/portfolio-habiter-la-foret-stephanie-pommeret-en.pdf" download>Download the <em>Habiter la forêt</em> portfolio (PDF)</a></p>
+</div>

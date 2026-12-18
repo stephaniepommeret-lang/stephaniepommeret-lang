@@ -14,6 +14,7 @@ vendor/
 !_scripts/verify_assets.py
 !_scripts/og_images.py
 !_scripts/dossier_artiste.py
+!_scripts/portfolio_serie.py
 *.pyc
 __pycache__/
 
@@ -27,6 +28,8 @@ __pycache__/
 documents/*
 !documents/dossier-artiste-stephanie-pommeret.pdf
 !documents/dossier-artiste-stephanie-pommeret-en.pdf
+!documents/portfolio-habiter-la-foret-stephanie-pommeret.pdf
+!documents/portfolio-habiter-la-foret-stephanie-pommeret-en.pdf
 
 # Backup files
 *_original.*

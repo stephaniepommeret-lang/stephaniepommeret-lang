@@ -47,3 +47,36 @@ schema:
                     par Erasmus+ et le Département des Côtes-d’Armor.</em>
                 </p>
 </div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_2.avif" alt="Profil de femme aux cheveux soulevés, fondu dans des fougères violettes" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_3.avif" alt="Buste de femme levant la tête, la peau marbrée de feuillages, cheveux dans le vent" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_4.avif" alt="Mains de femmes réunies en cercle au-dessus de la forêt" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_5.avif" alt="Visage de femme traversé par des branches de pin, tons violets" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_6.avif" alt="Visage tourné vers le ciel, cheveux déployés sur la forêt" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_7.avif" alt="Femme recroquevillée en robe brodée, couchée dans les fougères" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_8.avif" alt="Portrait de femme aux cheveux clairs devant de grandes fougères" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_9.avif" alt="Pieds nus suspendus au-dessus des branchages" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_10.avif" alt="Corps accroupi qui se fond dans les branches et la terre" %}
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/habiterlaforet_11.avif" alt="Corps allongé et recroquevillé, couvert de feuillages violets" %}
+</div>
+<div class="text-block spaced">
+<p><a class="highlight-link" href="/documents/portfolio-habiter-la-foret-stephanie-pommeret.pdf" download>Télécharger le portfolio <em>Habiter la forêt</em> (PDF)</a></p>
+</div>
