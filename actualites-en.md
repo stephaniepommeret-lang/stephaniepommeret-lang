@@ -18,7 +18,7 @@ locale: en_GB
 <div class="cv-section">
 <h2>2026</h2>
 <ul class="cv-list news-list">
-<li><strong>Exhibition</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Le Fil</a>, <a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Zico House</a>, Beirut (Lebanon) — <a class="highlight-link" href="/expositions/collectioncartedumonde-en">see the installation</a></span></li>
+<li><strong>Exhibition</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Le Fil</a>, Zico House, Beirut (Lebanon) — <a class="highlight-link" href="/expositions/collectioncartedumonde-en">see the installation</a></span></li>
 <li><strong>Residency</strong> <span>Zico House, Beirut (Lebanon), supported by Artemed</span></li>
 <li><strong>Exhibition</strong> <span><a class="highlight-link" href="/expositions/huisclos-en">No Way Out</a>, with Patricia Le Calvez — Town of Vincennes</span></li>
 <li><strong>Exhibition</strong> <span><a class="highlight-link" href="/expositions/huisclos-en">No Way Out</a>, Le Marque Page bookshop, Quintin</span></li>
