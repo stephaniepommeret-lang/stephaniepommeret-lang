@@ -84,6 +84,7 @@ Voir les [expositions personnelles]({{ '/cv/#expositions-personnelles' | absolut
 
 ## Résidences
 
+- [Beyrouth]({{ '/residences/beyrouth' | absolute_url }}) — exposition *Le Fil* à la Zico House, septembre 2026
 - [São Tomé-et-Principe]({{ '/residences/saotome' | absolute_url }}) — carte textile en wax et bazin, 2020
 - [São Tomé and Príncipe (English)]({{ '/residences/saotome-en' | absolute_url }})
 - [Casablanca]({{ '/residences/casablanca' | absolute_url }}) — performance dégustative, conférence et exposition à l'espace H2

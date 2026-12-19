@@ -238,6 +238,14 @@
   width: 1279
   height: 854
   srcset: /images/habiterlaforet_17-480.avif 480w, /images/habiterlaforet_17-800.avif 800w, /images/habiterlaforet_17.avif 1279w
+/images/beyrouth_lefil_salle.avif:
+  width: 960
+  height: 1280
+  srcset: /images/beyrouth_lefil_salle-480.avif 480w, /images/beyrouth_lefil_salle-800.avif 800w, /images/beyrouth_lefil_salle.avif 960w
+/images/beyrouth_lefil_carte.avif:
+  width: 960
+  height: 1280
+  srcset: /images/beyrouth_lefil_carte-480.avif 480w, /images/beyrouth_lefil_carte-800.avif 800w, /images/beyrouth_lefil_carte.avif 960w
 /images/materiaprima_1.avif:
   width: 1280
   height: 854

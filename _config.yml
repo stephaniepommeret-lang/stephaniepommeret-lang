@@ -156,6 +156,9 @@ navigation:
   - title: Résidences
     title_en: Residencies
     dropdown:
+      - title: Beyrouth
+        title_en: Beirut
+        url: /residences/beyrouth
       - title: São Tomé
         title_en: São Tomé
         url: /residences/saotome
