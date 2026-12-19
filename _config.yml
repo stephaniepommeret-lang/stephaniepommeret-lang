@@ -174,18 +174,18 @@ navigation:
   - title: Séries photographiques
     title_en: Photography Series
     dropdown:
-      - title: Tout.e.s migrant.e.s
-        title_en: Tout.e.s migrant.e.s (All Migrants)
-        url: /photos/toutesmigrantes
-      - title: Le Goût de l'Eau
-        title_en: Le Goût de l'Eau (The Taste of Water)
-        url: /photos/goutdeleau
-      - title: Materia Prima
-        title_en: Materia Prima
-        url: /photos/materiaprima
       - title: Habiter la forêt
         title_en: Habiter la forêt (Inhabiting the Forest)
         url: /photos/habiterlaforet
+      - title: Materia Prima
+        title_en: Materia Prima
+        url: /photos/materiaprima
+      - title: Le Goût de l'Eau
+        title_en: Le Goût de l'Eau (The Taste of Water)
+        url: /photos/goutdeleau
+      - title: Tout.e.s migrant.e.s
+        title_en: Tout.e.s migrant.e.s (All Migrants)
+        url: /photos/toutesmigrantes
 
 # SEO et réseaux sociaux
 # Le compte SoundCloud renvoie une 404 : il a été retiré du footer et des sameAs.
