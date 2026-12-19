@@ -72,8 +72,8 @@ schema:
                     but bound by the same matter, the same energy, the same belonging to the world.
                 </p>
 <p>
-                    <em>Project supported by Erasmus+, the Côtes-d’Armor Department and the Franco-
-                    Polish Centre.</em>
+                    <em>Project supported by Erasmus+, the Côtes-d’Armor Department and the
+                    Franco-Polish Centre.</em>
                 </p>
 </div>
 <div class="project-image-full">
