@@ -49,6 +49,13 @@ schema:
     </p>
     <p><em>Le Fil: weaving bonds.</em></p>
 </div>
+<div class="poeme-video" style="display:flex;flex-wrap:wrap;gap:2rem;align-items:center;justify-content:center;margin:3rem auto;max-width:900px;">
+<video src="/videos/beyrouth_lefil_portraits.mp4" poster="/images/beyrouth_lefil_portraits_affiche.jpg" controls muted loop playsinline preload="none" width="464" height="848" style="width:min(300px,100%);height:auto;" aria-label="Video: black-and-white portraits hung on the wall, with threads hanging down"></video>
+<div style="flex:0 1 280px;">
+<p class="quote" style="margin:0 0 1.5rem;">Nos douleurs coulent<br>Sur nos joues<br>Nos larmes<br>Dans le sol<br>Nourrissent les racines</p>
+<p lang="ar" dir="rtl" style="text-align:right;font-size:1.2rem;line-height:1.9;margin:0;">آلامنا تسيل<br>على خدودنا<br>دموعنا<br>في الأرض<br>تغذّي الجذور</p>
+</div>
+</div>
 <div class="project-image-full">
 {% include image.html path="/images/beyrouth_lefil_carte.avif" alt="Visitors leaning over a world map made of seeds and nuts, laid on an embroidered tablecloth" %}
 </div>
