@@ -41,7 +41,7 @@ image:
     <div class="cv-section">
         <h2>Solo Exhibitions</h2>
         <ul class="cv-list">
-            <li><strong>2026</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Le Fil</a>, Zico House, Beirut (Lebanon)</span></li>
+            <li><strong>2026</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Le Fil</a>, <a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Zico House</a>, Beirut (Lebanon)</span></li>
             <li><strong>2026</strong> No Way Out, with Patricia Le Calvez — Town of Vincennes</li>
             <li><strong>2026</strong> No Way Out, Le Marque Page bookshop, Quintin</li>
             <li><strong>2026</strong> Le Goût de l’Eau, Town Hall of Binic-Étables-sur-Mer</li>
@@ -149,7 +149,7 @@ image:
     <div class="cv-section">
         <h2>Short Film</h2>
         <ul class="cv-list">
-            <li><strong>2026</strong> <span><a class="highlight-link" href="/courtmetrage/latapisseriebleue-en"><em>La Tapisserie Bleue</em></a> (The Blue Tapestry), screenings:<br>– <a class="highlight-link" href="https://www.bobinesdefemme.com/" target="_blank" rel="noopener noreferrer">Bobines de Femme festival</a>, Lanloup<br>– Côtes-d’Armor department<br>– Zico House, Beirut (Lebanon)<br>– <a class="highlight-link" href="https://www.maisondesfemmes-simonedebeauvoir.com/" target="_blank" rel="noopener noreferrer">Maison des Femmes Simone de Beauvoir</a>, Nantes</span></li>
+            <li><strong>2026</strong> <span><a class="highlight-link" href="/courtmetrage/latapisseriebleue-en"><em>La Tapisserie Bleue</em></a> (The Blue Tapestry), screenings:<br>– <a class="highlight-link" href="https://www.bobinesdefemme.com/" target="_blank" rel="noopener noreferrer">Bobines de Femme festival</a>, Lanloup<br>– Côtes-d’Armor department<br>– <a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Zico House</a>, Beirut (Lebanon)<br>– <a class="highlight-link" href="https://www.maisondesfemmes-simonedebeauvoir.com/" target="_blank" rel="noopener noreferrer">Maison des Femmes Simone de Beauvoir</a>, Nantes</span></li>
         </ul>
     </div>
 
@@ -167,7 +167,7 @@ image:
         <ul class="cv-list">
             <li><strong>2027</strong> Côtes-d’Armor Departmental Archives, Saint-Brieuc — No Way Out series (entering early 2027)</li>
             <li><strong>2026</strong> Town of Vincennes — Risograph from the No Way Out series</li>
-            <li><strong>2026</strong> Zico House, Beirut, Lebanon</li>
+            <li><strong>2026</strong> <a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Zico House</a>, Beirut, Lebanon</li>
             <li><strong>2024</strong> Town of Ploumagoar — Se nourrir des liens du vivant</li>
         </ul>
     </div>

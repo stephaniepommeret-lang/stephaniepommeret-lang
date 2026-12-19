@@ -48,7 +48,7 @@ schema:
 <p>
                     <a class="highlight-link" href="https://www.bobinesdefemme.com/" target="_blank" rel="noopener noreferrer">Festival Bobines de Femme</a>, Lanloup<br>
                     Département des Côtes-d’Armor<br>
-                    Zico House, Beyrouth (Liban)<br>
+                    <a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Zico House</a>, Beyrouth (Liban)<br>
                     <a class="highlight-link" href="https://www.maisondesfemmes-simonedebeauvoir.com/" target="_blank" rel="noopener noreferrer">Maison des Femmes Simone de Beauvoir</a>, Nantes
                 </p>
 </div>

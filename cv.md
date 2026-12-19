@@ -39,7 +39,7 @@ image:
 <div class="cv-section">
 <h2 id="expositions-personnelles">Expositions personnelles</h2>
 <ul class="cv-list">
-<li><strong>2026</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Le Fil</a>, Zico House, Beyrouth (Liban)</span></li>
+<li><strong>2026</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Le Fil</a>, <a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Zico House</a>, Beyrouth (Liban)</span></li>
 <li><strong>2026</strong> Huis Clos, avec Patricia Le Calvez — Ville de Vincennes</li>
 <li><strong>2026</strong> Huis Clos, Librairie Le Marque Page, Quintin</li>
 <li><strong>2026</strong> Le Goût de l’Eau, mairie de Binic-Étables-sur-Mer</li>
@@ -158,7 +158,7 @@ image:
 <div class="cv-section">
 <h2 id="court-metrage">Court-métrage</h2>
 <ul class="cv-list">
-<li><strong>2026</strong> <span><a class="highlight-link" href="/courtmetrage/latapisseriebleue"><em>La Tapisserie Bleue</em></a>, projections :<br>– <a class="highlight-link" href="https://www.bobinesdefemme.com/" target="_blank" rel="noopener noreferrer">Festival Bobines de Femme</a>, Lanloup<br>– Département des Côtes-d’Armor<br>– Zico House, Beyrouth (Liban)<br>– <a class="highlight-link" href="https://www.maisondesfemmes-simonedebeauvoir.com/" target="_blank" rel="noopener noreferrer">Maison des Femmes Simone de Beauvoir</a>, Nantes</span></li>
+<li><strong>2026</strong> <span><a class="highlight-link" href="/courtmetrage/latapisseriebleue"><em>La Tapisserie Bleue</em></a>, projections :<br>– <a class="highlight-link" href="https://www.bobinesdefemme.com/" target="_blank" rel="noopener noreferrer">Festival Bobines de Femme</a>, Lanloup<br>– Département des Côtes-d’Armor<br>– <a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Zico House</a>, Beyrouth (Liban)<br>– <a class="highlight-link" href="https://www.maisondesfemmes-simonedebeauvoir.com/" target="_blank" rel="noopener noreferrer">Maison des Femmes Simone de Beauvoir</a>, Nantes</span></li>
 </ul>
 </div>
 <div class="cv-section">
@@ -175,7 +175,7 @@ image:
 <ul class="cv-list">
 <li><strong>2027</strong> Archives départementales des Côtes-d’Armor, Saint-Brieuc — Série Huis Clos (entrée début 2027)</li>
 <li><strong>2026</strong> Ville de Vincennes — Risographie issue de la série Huis Clos</li>
-<li><strong>2026</strong> Zico House, Beyrouth, Liban</li>
+<li><strong>2026</strong> <a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Zico House</a>, Beyrouth, Liban</li>
 <li><strong>2024</strong> Ville de Ploumagoar — Se nourrir des liens du vivant</li>
 </ul>
 </div>
