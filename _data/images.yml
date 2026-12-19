@@ -50,6 +50,18 @@
   width: 1280
   height: 720
   srcset: /images/collection_zico_carte-480.avif 480w, /images/collection_zico_carte.avif 1280w
+/images/tapisseriebleue_titre.avif:
+  width: 1280
+  height: 719
+  srcset: /images/tapisseriebleue_titre-480.avif 480w, /images/tapisseriebleue_titre-800.avif 800w, /images/tapisseriebleue_titre.avif 1280w
+/images/tapisseriebleue_fil.avif:
+  width: 1280
+  height: 719
+  srcset: /images/tapisseriebleue_fil-480.avif 480w, /images/tapisseriebleue_fil-800.avif 800w, /images/tapisseriebleue_fil.avif 1280w
+/images/tapisseriebleue_visage.avif:
+  width: 1280
+  height: 716
+  srcset: /images/tapisseriebleue_visage-480.avif 480w, /images/tapisseriebleue_visage-800.avif 800w, /images/tapisseriebleue_visage.avif 1280w
 /images/tapisseriebleue_mains.avif:
   width: 638
   height: 358

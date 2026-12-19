@@ -186,6 +186,12 @@ navigation:
       - title: Tout.e.s migrant.e.s
         title_en: Tout.e.s migrant.e.s (All Migrants)
         url: /photos/toutesmigrantes
+  - title: Court-métrage
+    title_en: Short Film
+    dropdown:
+      - title: La Tapisserie Bleue
+        title_en: La Tapisserie Bleue (The Blue Tapestry)
+        url: /courtmetrage/latapisseriebleue
 
 # SEO et réseaux sociaux
 # Le compte SoundCloud renvoie une 404 : il a été retiré du footer et des sameAs.
