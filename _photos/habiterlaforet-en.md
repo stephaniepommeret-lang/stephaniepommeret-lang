@@ -27,24 +27,54 @@ schema:
 ---
 
 <div class="text-block spaced">
-    <p>
-        In Stare Jabłonki, Poland, I met women bound together like the trees of a forest. Away from capitalist
-        and patriarchal logics, they grow, make, care for one another and keep a solidarity library alive —
-        inventing other ways of inhabiting the world and of connecting with the living.
-    </p>
-    <p>
-        Through photography, I sought to merge their bodies with the Polish forests: a poetic and political
-        hybridisation that blurs the boundaries between the human, the landscape and the subconscious, echoing
-        Hopi thought.
-    </p>
-    <p>
-        Extending the series, the inversion of colours acts as an afterimage: camouflage slides from the surface
-        towards the intimate, revealing an inner, matrical landscape where body and forest share the same matter.
-    </p>
-    <p>
-        <em>A project initiated by Małgorzata Czaplarska of the Dom Europy Centre of Warmia-Masuria in Olsztyn,
-        supported by Erasmus+ and the Côtes-d’Armor Department.</em>
-    </p>
+<p>
+                    In Stare Jabłonki, Poland, I met women bound together like the trees of a single
+                    forest. They live on the edge and, away from capitalist and patriarchal logics,
+                    they grow food, make preserves, craft, care for one another and keep a
+                    solidarity library alive. Day after day, they invent other ways of inhabiting
+                    the world, founded on sharing, mutual aid and a bond with the living.
+                </p>
+<p>
+                    Deeply inspired by their energy, I try, through photography, to merge their
+                    presence with the Polish woods. I imagine bodies dissolving into the landscape,
+                    women becoming boughs, foliage or fragments of undergrowth. This hybridisation,
+                    both poetic and metaphorical, seeks to blur the boundaries between the human and
+                    its environment, between body and territory. It opens a space where the image
+                    meets the subconscious, weaving together natural, cultural and political
+                    dimensions.
+                </p>
+<p>
+                    To camouflage oneself is perhaps to disappear a little, to slip away from the
+                    gaze, to merge with what surrounds us. To project oneself as a landscape, to
+                    become tree or leaf, would also be to give outward form to an inner state, to
+                    embody a thought through places and atmospheres — a way of inhabiting the world
+                    from within that echoes Hopi thought.
+                </p>
+<p>
+                    Extending this research, I experimented with inverting the colours of these
+                    camouflaged images. This reversal reminds me of watching the setting sun: after
+                    gazing for a long time at its glowing red light, one only has to close one’s
+                    eyes for an afterimage to appear, in its complementary colour. The landscape
+                    then lingers behind the eyelids, transformed. What vanishes from the outer world
+                    lives on inside us, in another form.
+                </p>
+<p>
+                    Colour inversion shifts camouflage from the surface towards the intimate. It no
+                    longer seeks only to hide bodies in the landscape, but to reveal what might lie
+                    within, in their invisible part — as if, to approach the essence of a thing, one
+                    had to pass through its image, perceive its negative, find its complementary
+                    colour.
+                </p>
+<p>
+                    I thus imagine a counter-reality, a space beyond appearances, where the front
+                    and the reverse of the visible answer each other. An inner landscape, original
+                    and matrical, where bodies, trees and living beings would no longer be separate,
+                    but bound by the same matter, the same energy, the same belonging to the world.
+                </p>
+<p>
+                    <em>Project supported by Erasmus+, the Côtes-d’Armor Department and the Franco-
+                    Polish Centre.</em>
+                </p>
 </div>
 <div class="project-image-full">
 {% include image.html path="/images/habiterlaforet_2.avif" alt="Profile of a woman with flying hair, merged with purple ferns" %}

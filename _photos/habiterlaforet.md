@@ -27,24 +27,55 @@ schema:
 
 <div class="text-block spaced">
 <p>
-                    À Stare Jabłonki, en Pologne, j’ai rencontré des femmes unies comme les arbres d’une forêt. À l’écart
-                    des logiques capitalistes et patriarcales, elles cultivent, fabriquent, prennent soin les unes des
-                    autres et font vivre une bibliothèque solidaire — inventant d’autres manières d’habiter le monde et de
-                    faire lien avec le vivant.
+                    À Stare Jabłonki, en Pologne, j’ai rencontré des femmes unies comme les arbres
+                    d’une même forêt. Elles vivent à la lisière et, à l’écart des logiques
+                    capitalistes et patriarcales, elles cultivent, font des bocaux, fabriquent,
+                    prennent soin les unes des autres et font vivre une bibliothèque solidaire.
+                    Elles inventent, au quotidien, d’autres manières d’habiter le monde, fondées sur
+                    le partage, l’entraide et le lien au vivant.
                 </p>
 <p>
-                    Par la photographie, j’ai cherché à faire fusionner leurs corps avec les forêts polonaises : une
-                    hybridation poétique et politique qui brouille les frontières entre l’humain, le paysage et le
-                    subconscient, en écho à la pensée hopi.
+                    Profondément inspirée par leur énergie, je tente, par la photographie, de faire
+                    fusionner leur présence avec les bois polonais. J’imagine des corps qui se
+                    fondent dans le paysage, des femmes qui deviennent ramures, feuillages ou
+                    fragments de sous-bois. Cette hybridation, à la fois poétique et métaphorique,
+                    cherche à troubler les frontières entre l’humain et son environnement, entre le
+                    corps et le territoire. Elle ouvre un espace où l’image vient rencontrer le
+                    subconscient, mêlant des dimensions naturelles, culturelles et politiques.
                 </p>
 <p>
-                    Dans le prolongement de la série, l’inversion des couleurs agit comme une image rémanente : le
-                    camouflage glisse de la surface vers l’intime, révélant un paysage intérieur et matriciel où corps et
-                    forêt partagent une même matière.
+                    Se camoufler, c’est peut-être disparaître un peu, se soustraire au regard, se
+                    fondre dans ce qui nous entoure. Se projeter comme un paysage, devenir arbre ou
+                    feuille, serait aussi donner une forme extérieure à un état intérieur,
+                    matérialiser une pensée à travers des lieux et des atmosphères — une manière
+                    d’habiter le monde de l’intérieur qui fait écho à la pensée hopi.
                 </p>
 <p>
-                    <em>Projet initié par Małgorzata Czaplarska du Centre Dom Europy de Warmie-Mazurie à Olsztyn, soutenu
-                    par Erasmus+ et le Département des Côtes-d’Armor.</em>
+                    Dans le prolongement de cette recherche, j’ai expérimenté l’inversion des
+                    couleurs de ces images camouflées. Ce renversement m’évoque l’expérience du
+                    soleil couchant : après avoir longuement contemplé sa lumière rougeoyante, il
+                    suffit de fermer les yeux pour qu’apparaisse une image rémanente, dans sa
+                    couleur complémentaire. Le paysage persiste alors derrière les paupières,
+                    transformé. Ce qui disparaît du monde extérieur se prolonge à l’intérieur de
+                    nous, sous une autre forme.
+                </p>
+<p>
+                    L’inversion des couleurs déplace le camouflage de la surface vers l’intime. Elle
+                    ne cherche plus seulement à dissimuler les corps dans le paysage, mais à révéler
+                    ce qui pourrait se trouver au-dedans, dans leur part invisible — comme si, pour
+                    approcher l’essence d’une chose, il fallait en traverser l’image, en percevoir
+                    le négatif, en trouver la couleur complémentaire.
+                </p>
+<p>
+                    J’imagine ainsi une contre-réalité, un espace situé au-delà des apparences, où
+                    l’endroit et l’envers du visible se répondent. Un paysage intérieur, originel et
+                    matriciel, où les corps, les arbres et les êtres vivants ne seraient plus
+                    séparés, mais reliés par une même matière, une même énergie, une même
+                    appartenance au monde.
+                </p>
+<p>
+                    <em>Projet soutenu par Erasmus+, le Département des Côtes-d’Armor et le Centre
+                    franco-polonais.</em>
                 </p>
 </div>
 <div class="project-image-full">
