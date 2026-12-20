@@ -197,6 +197,7 @@ image:
 <li><strong>DRAC</strong> Direction régionale des Affaires culturelles</li>
 <li><strong>DNSEP</strong> Diplôme National Supérieur d’Expression Plastique</li>
 <li><strong>UCO</strong> Université Catholique de l’Ouest</li>
+<li><strong>ADAGP</strong> Société des auteurs dans les arts graphiques et plastiques</li>
 </ul>
 </div>
 </section>
