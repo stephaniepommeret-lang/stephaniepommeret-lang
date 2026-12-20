@@ -37,6 +37,9 @@ schema:
     <p><strong>Genre:</strong> short film, cinematic essay, drama<br><strong>Running time:</strong> 10:30</p>
 </div>
 <div class="project-image-full">
+<video src="/videos/latapisseriebleue_bande_annonce.mp4" poster="/images/tapisseriebleue_titre.jpg" controls playsinline preload="none" width="848" height="464" style="width:100%;height:auto;" aria-label="Trailer of La Tapisserie Bleue"></video>
+</div>
+<div class="project-image-full">
 {% include image.html path="/images/tapisseriebleue_fil.avif" alt="Two hands, one a child’s, linked by a black thread stitched into a sheet" %}
 </div>
 <div class="project-image-full">
