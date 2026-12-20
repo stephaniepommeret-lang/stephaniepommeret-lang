@@ -73,7 +73,7 @@ schema:
 </div>
 
 <div class="text-block project-section">
-<h2>Performance : soirée puzzle à la Villa Dar Benjelloun, Tétouan, à l’Institut français</h2>
+<h2>Performance : soirée puzzle à la Villa Dar Benjelloun, Tétouan, à l’Institut français du Maroc</h2>
 </div>
 <div class="gallery">
 {% include image.html path="/images/collection_detail_1.avif" alt="Carte du monde formée de petits éléments multicolores" %}

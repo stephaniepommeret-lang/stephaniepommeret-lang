@@ -72,7 +72,7 @@ schema:
 </div>
 
 <div class="text-block project-section">
-<h2>Performance: puzzle evening at Villa Dar Benjelloun, Tétouan, at the Institut français</h2>
+<h2>Performance: puzzle evening at Villa Dar Benjelloun, Tétouan, at the Institut français du Maroc</h2>
 </div>
 <div class="gallery">
     {% include image.html path="/images/collection_detail_1.avif" alt="World map made from small multicoloured objects" %}
