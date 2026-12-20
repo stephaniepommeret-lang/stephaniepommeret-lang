@@ -44,6 +44,22 @@ schema:
 </div>
 <div class="text-block spaced">
     <p><em>This film is a work of fiction inspired by real situations.</em></p>
+    <p>
+        This film is part of the artistic project <a class="highlight-link" href="/expositions/huisclos-en">Huis Clos</a>, made up of photographs,
+        texts, an installation, a sound piece and a dance performance.
+    </p>
+    <p>
+        The project is supported by L’Image qui Parle, with funding from DRAC Bretagne, the CIAS of Guingamp-Paimpol
+        Agglomération, the Côtes-d’Armor Departmental Council, the Caisse d’Allocations Familiales and the
+        Departmental Delegation for Women’s Rights and Equality of the Côtes-d’Armor Prefecture.
+    </p>
+    <p>
+        The project is carried out in partnership with the gendarmerie social workers of Guingamp-Paimpol
+        Agglomération and the association Avec Elles - La Maison de l’Argoat.
+    </p>
+    <p>
+        The dance performance is created in partnership with Grégoire &amp; Co - LE LIEU, in Guingamp.
+    </p>
     <h2>Screenings</h2>
     <p>
         <a class="highlight-link" href="https://www.bobinesdefemme.com/" target="_blank" rel="noopener noreferrer">Bobines de Femme Festival</a>, Lanloup<br>
