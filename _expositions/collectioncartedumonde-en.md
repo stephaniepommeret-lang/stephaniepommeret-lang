@@ -28,23 +28,7 @@ schema:
 ---
 
 <div class="text-block">
-    <h2>Exhibition at Zico House, Cultural Centre in Beirut</h2>
-
-    <p>
-        What happens here tips the world over.
-    </p>
-    <p>
-        Made from the rubble of the latest explosion in Beirut — a building that collapsed under an Israeli drone strike —, this installation rearranges the debris to draw a world map using the Gall-Peters projection. Unlike the Mercator map, this projection restores the true size of each continent and puts the South back in its rightful place.
-    </p>
-</div>
-
-<div class="gallery">
-    {% include image.html path="/images/collection_zico_1.avif" alt="Rubble, wood and paper on the ground, with the artist’s shadow" %}
-    {% include image.html path="/images/collection_zico_2.avif" alt="Collapsed building in Beirut above a pile of rubble" %}
-</div>
-
-<div class="text-block">
-    <h2>My artistic approach</h2>
+    <h2>My approach</h2>
     <p>
         For the cartographers of the past, producing a map was the work of a lifetime. Today, I consider
         each map to be a work of art.
@@ -69,6 +53,23 @@ schema:
         to new sensitive cartographies.
     </p>
 </div>
+
+<div class="text-block">
+    <h2>Exhibition at Zico House, Cultural Centre in Beirut</h2>
+
+    <p>
+        What happens here tips the world over.
+    </p>
+    <p>
+        Made from the rubble of the latest explosion in Beirut — a building that collapsed under an Israeli drone strike —, this installation rearranges the debris to draw a world map using the Gall-Peters projection. Unlike the Mercator map, this projection restores the true size of each continent and puts the South back in its rightful place.
+    </p>
+</div>
+
+<div class="gallery">
+    {% include image.html path="/images/collection_zico_1.avif" alt="Rubble, wood and paper on the ground, with the artist’s shadow" %}
+    {% include image.html path="/images/collection_zico_2.avif" alt="Collapsed building in Beirut above a pile of rubble" %}
+</div>
+
 
 <div class="gallery">
     {% include image.html path="/images/collection_detail_1.avif" alt="World map made from small multicoloured objects" %}

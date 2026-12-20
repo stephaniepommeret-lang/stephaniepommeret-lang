@@ -28,21 +28,7 @@ schema:
 ---
 
 <div class="text-block">
-<h2>Exposition à la Zico House, Centre culturel à Beyrouth</h2>
-<p>
-                    Ce qui se passe ici fait basculer le monde.
-                </p>
-<p>
-                    Faite des gravats de la dernière explosion à Beyrouth — un immeuble effondré sous une frappe de drone israélien —, cette installation réorganise les débris pour tracer une carte du monde selon la projection de Gall-Peters. À l’inverse de la cartographie Mercator, cette projection rétablit la taille réelle de chaque continent et remet le Sud à sa juste place.
-                </p>
-</div>
-<div class="gallery">
-{% include image.html path="/images/collection_zico_1.avif" alt="Gravats, bois et papiers au sol, avec l’ombre de l’artiste" %}
-{% include image.html path="/images/collection_zico_2.avif" alt="Immeuble effondré à Beyrouth au-dessus d’un amas de gravats" %}
-</div>
-
-<div class="text-block">
-<h2>Ma démarche artistique</h2>
+<h2>Ma démarche</h2>
 <p>
                     Pour les anciens cartographes, la production d'une carte était l'œuvre d'une vie. Aujourd'hui, je
                     considère chaque carte comme une œuvre d'art.
@@ -59,6 +45,21 @@ schema:
                         l'imaginaire dans les principes théoriques et fait de la carte une représentation. »
                     </p>
 </div>
+
+<div class="text-block">
+<h2>Exposition à la Zico House, Centre culturel à Beyrouth</h2>
+<p>
+                    Ce qui se passe ici fait basculer le monde.
+                </p>
+<p>
+                    Faite des gravats de la dernière explosion à Beyrouth — un immeuble effondré sous une frappe de drone israélien —, cette installation réorganise les débris pour tracer une carte du monde selon la projection de Gall-Peters. À l’inverse de la cartographie Mercator, cette projection rétablit la taille réelle de chaque continent et remet le Sud à sa juste place.
+                </p>
+</div>
+<div class="gallery">
+{% include image.html path="/images/collection_zico_1.avif" alt="Gravats, bois et papiers au sol, avec l’ombre de l’artiste" %}
+{% include image.html path="/images/collection_zico_2.avif" alt="Immeuble effondré à Beyrouth au-dessus d’un amas de gravats" %}
+</div>
+
 <p>
                     Mon approche consiste à réutiliser des projections scientifiques du monde pour proposer une vision
                     globale, sans frontières, comme un tout unifié. À travers mes résidences d'artistes, je collabore
