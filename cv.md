@@ -32,8 +32,8 @@ image:
 <div class="cv-section">
 <h2 id="diplomes">Diplômes</h2>
 <ul class="cv-list">
-<li id="dnsep"><strong>2019</strong> DNSEP option art, grade Master, EESAB Lorient</li>
-<li id="licence-arts-plastiques"><strong>2017</strong> Licence Arts Plastiques, Université de Rennes</li>
+<li id="dnsep"><strong>2019</strong> DNSEP option art, grade Master, EESAB Lorient, obtenu par VAE (validation des acquis de l’expérience), en autodidacte</li>
+<li id="licence-arts-plastiques"><strong>2017</strong> Licence Arts Plastiques, Université de Rennes, obtenue par VAE (validation des acquis de l’expérience), en autodidacte</li>
 </ul>
 </div>
 <div class="cv-section">
