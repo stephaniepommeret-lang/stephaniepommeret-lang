@@ -64,7 +64,7 @@ image:
             <li><strong>2021</strong> Deconfinement, Bonjour Minuit, contemporary music stage, Saint-Brieuc</li>
             <li><strong>2021</strong> Interior Camouflage, Franco-Polish Center, Olsztyn (Poland)</li>
             <li><strong>2019</strong> Ferme de Kergonan, Champ d'expression, with the association la Fourmi-e, Trémargat</li>
-            <li><strong>2019</strong> H2 contemporary art space, Maps, Casablanca (Morocco)</li>
+            <li><strong>2019</strong> <span><a class="highlight-link" href="https://h2-art.com" target="_blank" rel="noopener noreferrer">H2 contemporary art space</a>, Maps, Casablanca (Morocco)</span></li>
             <li><strong>2019</strong> Espace Solidaire, Nantes</li>
             <li><strong>2019</strong> Sanatkada Lucknow Festival, supported by the French Institute of Delhi (India)</li>
             <li><strong>2018</strong> Saint-Brieuc Prison</li>
@@ -79,15 +79,15 @@ image:
     <div class="cv-section">
         <h2>Collective Exhibitions</h2>
         <ul class="cv-list">
-            <li><strong>2024</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Señas en el Paisaje, Centro Cultural do Banco do São Paulo (Brazil)</span></li>
-            <li><strong>2024</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Señas en el Paisaje, Centro Cultural do Banco do Rio de Janeiro (Brazil)</span></li>
-            <li><strong>2023</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Cuando la casa se cama, Santa Fé, Rosario (Argentina)</span></li>
-            <li><strong>2023</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Señas en el Paisaje, Centro Cultural do Banco do Brasil, Brasília (Brazil)</span></li>
-            <li><strong>2022</strong> <span>LA Art Show - ecopoetic of generic world, Torrance Art Museum, Los Angeles (USA), curated by <a class="highlight-link" href="https://www.magazine.artconnect.com/curators/kisito-assangni" target="_blank" rel="noopener noreferrer">Kisito Assangni</a></span></li>
+            <li><strong>2024</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Señas en el Paisaje, <a class="highlight-link" href="https://ccbb.com.br/sao-paulo/" target="_blank" rel="noopener noreferrer">Centro Cultural do Banco do São Paulo</a> (Brazil)</span></li>
+            <li><strong>2024</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Señas en el Paisaje, <a class="highlight-link" href="https://ccbb.com.br" target="_blank" rel="noopener noreferrer">Centro Cultural do Banco do Rio de Janeiro</a> (Brazil)</span></li>
+            <li><strong>2023</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Cuando la casa se quema, <a class="highlight-link" href="https://ccpe.org.ar/web/actividades/4571/" target="_blank" rel="noopener noreferrer">Centro Cultural Parque de España</a>, Santa Fé, Rosario (Argentina)</span></li>
+            <li><strong>2023</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Señas en el Paisaje, <a class="highlight-link" href="https://ccbb.com.br/brasilia/" target="_blank" rel="noopener noreferrer">Centro Cultural do Banco do Brasil</a>, Brasília (Brazil)</span></li>
+            <li><strong>2022</strong> <span>LA Art Show - ecopoetic of generic world, <a class="highlight-link" href="https://www.torranceartmuseum.com" target="_blank" rel="noopener noreferrer">Torrance Art Museum</a>, Los Angeles (USA), curated by <a class="highlight-link" href="https://www.magazine.artconnect.com/curators/kisito-assangni" target="_blank" rel="noopener noreferrer">Kisito Assangni</a></span></li>
             <li><strong>2021</strong> Photo Festival, Et après, Saint-Brieuc</li>
             <li><strong>2019</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Out Door Digital Art Museum, Lima (Peru)</span></li>
             <li><strong>2019</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Out Door Digital Art Museum, Medellin (Colombia)</span></li>
-            <li><strong>2019</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Heroinas, Timoteo Navarro Museum of Fine Arts, San Miguel de Tucumán (Argentina)</span></li>
+            <li><strong>2019</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Heroinas, <a class="highlight-link" href="https://en.wikipedia.org/wiki/Timoteo_Navarro_Museum_of_Art" target="_blank" rel="noopener noreferrer">Timoteo Navarro Museum of Fine Arts</a>, San Miguel de Tucumán (Argentina)</span></li>
             <li><strong>2016</strong> Garden Biennale, Bastille, Paris 11th</li>
             <li><strong>2015</strong> Rue Française Gallery, Paris 1st</li>
             <li><strong>2010</strong> Festival 360°, La Passerelle national stage, Saint-Brieuc</li>
@@ -98,10 +98,10 @@ image:
     <div class="cv-section">
         <h2>Residencies</h2>
         <ul class="cv-list">
-            <li><strong>2026</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Zico House</a>, Beirut (Lebanon), supported by Artemed</span></li>
+            <li><strong>2026</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Zico House</a>, Beirut (Lebanon), supported by <a class="highlight-link" href="https://www.artemed.net/fr/" target="_blank" rel="noopener noreferrer">Artemed</a></span></li>
             <li><strong>2026</strong> Le Goût de l’Eau, Town Hall of Binic-Étables-sur-Mer</li>
             <li><strong>2025</strong> Ploumexpo, Ploumagoar</li>
-            <li><strong>2024</strong> Le Petit Écho de la Mode, archives, Châtelaudren-Plouagat</li>
+            <li><strong>2024</strong> <span><a class="highlight-link" href="https://www.petit-echo-mode.fr" target="_blank" rel="noopener noreferrer">Le Petit Écho de la Mode</a>, archives, Châtelaudren-Plouagat</span></li>
             <li><strong>2023</strong> Tell me your world, project with Le Résia, supported by the Foundation of France</li>
             <li><strong>2023</strong> Voyages à la Carte, at the hotel high school Y. Bourges, Dinard</li>
             <li><strong>2022</strong> <span>No Way Out, with the association <a class="highlight-link" href="https://limagequiparle.org" target="_blank" rel="noopener noreferrer">L'image qui parle</a>, supported by DRAC Brittany</span></li>
@@ -182,5 +182,13 @@ image:
     <div class="cv-section">
         <h2>Support</h2>
         <p>Ministry of Culture and Communication, CNAP, DRAC Brittany, ADAGP, Academy of Fine Arts, Brittany Region, Departmental Council of Côtes d'Armor, French Embassies (India, Gabon, Sao Tome), Alliances Françaises, French Institutes, Foundation of France.</p>
+    </div>
+    <div class="cv-section">
+        <h2 id="abbreviations">Abbreviations</h2>
+        <ul class="cv-list">
+            <li><strong>DRAC</strong> Direction régionale des Affaires culturelles (Regional Directorate of Cultural Affairs)</li>
+            <li><strong>DNSEP</strong> Diplôme National Supérieur d’Expression Plastique (National Higher Diploma in Fine Arts)</li>
+            <li><strong>UCO</strong> Université Catholique de l’Ouest (Catholic University of the West)</li>
+        </ul>
     </div>
 </section>

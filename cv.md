@@ -65,7 +65,7 @@ image:
 <li><strong>2021</strong> Camouflage intérieur, Centre Franco-Polonais, Olsztyn (Pologne)</li>
 <li><strong>2019</strong> Ferme de Kergonan, Champ d'expression, avec l'association la Fourmi-e,
                         Trémargat</li>
-<li><strong>2019</strong> H2 espace d'art contemporain, Cartes, Casablanca (Maroc)</li>
+<li><strong>2019</strong> <span><a class="highlight-link" href="https://h2-art.com" target="_blank" rel="noopener noreferrer">H2 espace d'art contemporain</a>, Cartes, Casablanca (Maroc)</span></li>
 <li><strong>2019</strong> Espace Solidaire, Nantes</li>
 <li><strong>2019</strong> Festival Sanatkada Lucknow, soutenue par l'Institut Français de Delhi
                         (Inde)</li>
@@ -80,19 +80,19 @@ image:
 <div class="cv-section">
 <h2>Expositions collectives</h2>
 <ul class="cv-list">
-<li><strong>2024</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Señas en el Paisaje, Centro Cultural do Banco do São Paulo
+<li><strong>2024</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Señas en el Paisaje, <a class="highlight-link" href="https://ccbb.com.br/sao-paulo/" target="_blank" rel="noopener noreferrer">Centro Cultural do Banco do São Paulo</a>
                         (Brésil)</span></li>
-<li><strong>2024</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Señas en el Paisaje, Centro Cultural do Banco do Rio de Janeiro
+<li><strong>2024</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Señas en el Paisaje, <a class="highlight-link" href="https://ccbb.com.br" target="_blank" rel="noopener noreferrer">Centro Cultural do Banco do Rio de Janeiro</a>
                         (Brésil)</span></li>
-<li><strong>2023</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Cuando la casa se cama, Santa Fé, Rosario (Argentine)</span></li>
-<li><strong>2023</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Señas en el Paisaje, Centro Cultural do Banco do Brasil,
+<li><strong>2023</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Cuando la casa se quema, <a class="highlight-link" href="https://ccpe.org.ar/web/actividades/4571/" target="_blank" rel="noopener noreferrer">Centro Cultural Parque de España</a>, Santa Fé, Rosario (Argentine)</span></li>
+<li><strong>2023</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Señas en el Paisaje, <a class="highlight-link" href="https://ccbb.com.br/brasilia/" target="_blank" rel="noopener noreferrer">Centro Cultural do Banco do Brasil</a>,
                         Brasília (Brésil)</span></li>
-<li><strong>2022</strong> <span>LA Art Show - ecopoetic of generic world, Torrance Art Museum, Los Angeles
+<li><strong>2022</strong> <span>LA Art Show - ecopoetic of generic world, <a class="highlight-link" href="https://www.torranceartmuseum.com" target="_blank" rel="noopener noreferrer">Torrance Art Museum</a>, Los Angeles
                         (USA), curaté par <a class="highlight-link" href="https://www.magazine.artconnect.com/curators/kisito-assangni" target="_blank" rel="noopener noreferrer">Kisito Assangni</a></span></li>
 <li><strong>2021</strong> Photo Festival, Et après, Saint-Brieuc</li>
 <li><strong>2019</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Out Door Digital Art Museum, Lima (Pérou)</span></li>
 <li><strong>2019</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Out Door Digital Art Museum, Medellin (Colombie)</span></li>
-<li><strong>2019</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Heroinas, Musée des beaux-arts Timoteo Navarro, San Miguel de
+<li><strong>2019</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Heroinas, <a class="highlight-link" href="https://en.wikipedia.org/wiki/Timoteo_Navarro_Museum_of_Art" target="_blank" rel="noopener noreferrer">Musée des beaux-arts Timoteo Navarro</a>, San Miguel de
                         Tucumán (Argentine)</span></li>
 <li><strong>2016</strong> Biennale des Jardins, Bastille, Paris 11e</li>
 <li><strong>2015</strong> Galerie Rue Française, Paris 1er</li>
@@ -103,10 +103,10 @@ image:
 <div class="cv-section">
 <h2 id="residences">Résidences</h2>
 <ul class="cv-list">
-<li><strong>2026</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Zico House</a>, Beyrouth (Liban), avec le soutien d’Artemed</span></li>
+<li><strong>2026</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Zico House</a>, Beyrouth (Liban), avec le soutien d’<a class="highlight-link" href="https://www.artemed.net/fr/" target="_blank" rel="noopener noreferrer">Artemed</a></span></li>
 <li><strong>2026</strong> Le Goût de l’Eau, mairie de Binic-Étables-sur-Mer</li>
 <li><strong>2025</strong> Ploumexpo, Ploumagoar</li>
-<li><strong>2024</strong> Le Petit Écho de la Mode, archives, Châtelaudren-Plouagat</li>
+<li><strong>2024</strong> <span><a class="highlight-link" href="https://www.petit-echo-mode.fr" target="_blank" rel="noopener noreferrer">Le Petit Écho de la Mode</a>, archives, Châtelaudren-Plouagat</span></li>
 <li><strong>2023</strong> Raconte-moi ton monde, projet avec le Résia, soutenue par la Fondation de
                         France</li>
 <li><strong>2023</strong> Voyages à la Carte, au lycée hôtelier Y. Bourges, Dinard</li>
@@ -190,5 +190,13 @@ image:
 <p>Ministère de la culture et de la communication, CNAP, DRAC de Bretagne, ADAGP, Académie des
                     Beaux-Arts, Région Bretagne, Conseil Départemental des Côtes d'Armor, Ambassades de France (Inde,
                     Gabon, Sao Tomé), Alliances Françaises, Instituts Français, Fondation de France.</p>
+</div>
+<div class="cv-section">
+<h2 id="sigles">Sigles</h2>
+<ul class="cv-list">
+<li><strong>DRAC</strong> Direction régionale des Affaires culturelles</li>
+<li><strong>DNSEP</strong> Diplôme National Supérieur d’Expression Plastique</li>
+<li><strong>UCO</strong> Université Catholique de l’Ouest</li>
+</ul>
 </div>
 </section>
