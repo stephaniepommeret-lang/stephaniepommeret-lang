@@ -46,3 +46,5 @@ h1, h2, blockquote { font-family: 'Playfair Display', serif; font-weight: 400; }
 .contact { padding-top: 90mm; text-align: center; font-size: 12pt; }
 .contact h2 { font-size: 20pt; margin-bottom: 8mm; }
 .contact p + p { margin-top: 2mm; }
+
+.cv .cv-sigles { font-size: 7.5pt; color: #777; margin-top: 2mm; }

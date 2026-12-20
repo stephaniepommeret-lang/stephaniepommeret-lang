@@ -183,13 +183,5 @@ image:
         <h2>Support</h2>
         <p>Ministry of Culture and Communication, CNAP, DRAC Brittany, ADAGP, Academy of Fine Arts, Brittany Region, Departmental Council of Côtes d'Armor, French Embassies (India, Gabon, Sao Tome), Alliances Françaises, French Institutes, Foundation of France.</p>
     </div>
-    <div class="cv-section">
-        <h2 id="abbreviations">Abbreviations</h2>
-        <ul class="cv-list">
-            <li><strong>DRAC</strong> Direction régionale des Affaires culturelles (Regional Directorate of Cultural Affairs)</li>
-            <li><strong>DNSEP</strong> Diplôme National Supérieur d’Expression Plastique (National Higher Diploma in Fine Arts)</li>
-            <li><strong>UCO</strong> Université Catholique de l’Ouest (Catholic University of the West)</li>
-            <li><strong>ADAGP</strong> Société des auteurs dans les arts graphiques et plastiques (Society of Authors in the Graphic and Plastic Arts)</li>
-        </ul>
-    </div>
+    <p class="cv-sigles"><strong>Abbreviations</strong> — DRAC: Direction régionale des Affaires culturelles (Regional Directorate of Cultural Affairs) · DNSEP: Diplôme National Supérieur d’Expression Plastique (National Higher Diploma in Fine Arts) · UCO: Université Catholique de l’Ouest (Catholic University of the West) · ADAGP: Société des auteurs dans les arts graphiques et plastiques (Society of Authors in the Graphic and Plastic Arts)</p>
 </section>

@@ -191,13 +191,5 @@ image:
                     Beaux-Arts, Région Bretagne, Conseil Départemental des Côtes d'Armor, Ambassades de France (Inde,
                     Gabon, Sao Tomé), Alliances Françaises, Instituts Français, Fondation de France.</p>
 </div>
-<div class="cv-section">
-<h2 id="sigles">Sigles</h2>
-<ul class="cv-list">
-<li><strong>DRAC</strong> Direction régionale des Affaires culturelles</li>
-<li><strong>DNSEP</strong> Diplôme National Supérieur d’Expression Plastique</li>
-<li><strong>UCO</strong> Université Catholique de l’Ouest</li>
-<li><strong>ADAGP</strong> Société des auteurs dans les arts graphiques et plastiques</li>
-</ul>
-</div>
+<p class="cv-sigles"><strong>Sigles</strong> — DRAC : Direction régionale des Affaires culturelles · DNSEP : Diplôme National Supérieur d’Expression Plastique · UCO : Université Catholique de l’Ouest · ADAGP : Société des auteurs dans les arts graphiques et plastiques</p>
 </section>

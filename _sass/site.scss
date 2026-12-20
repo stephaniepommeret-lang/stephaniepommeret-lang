@@ -1051,3 +1051,11 @@ footer {
         text-decoration: none;
     }
 }
+
+/* Sigles du CV : simple note discrète en fin de page. */
+.cv-sigles {
+    font-size: 0.8rem;
+    line-height: 1.5;
+    color: #777;
+    margin-top: var(--space-md, 1.5rem);
+}
