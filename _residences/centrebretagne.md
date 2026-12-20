@@ -43,7 +43,7 @@ schema:
                 </p>
 <p>
                     Cette résidence a été ponctuée de temps forts, propices à la rencontre et à l’échange de regards
-                    artistiques, avec Tarz, Mathieu Delaunay, et l’association L’Image qui parle. Patricia Le Calvez et
+                    artistiques, avec Tarz, Mathieu Delaunay, et l’association <a class="highlight-link" href="https://limagequiparle.org" target="_blank" rel="noopener noreferrer">L’Image qui parle</a>. Patricia Le Calvez et
                     Fred Lépinay y ont réalisé un POM (Petit Objet Multimédia) retraçant cette expérience collective.
                 </p>
 <p>

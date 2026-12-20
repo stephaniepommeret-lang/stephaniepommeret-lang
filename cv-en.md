@@ -52,7 +52,7 @@ image:
             <li><strong>2024</strong> No Way Out, MJC de Bégard</li>
             <li><strong>2024</strong> All migrants, Centre Culturel Le Grand Pré, Langueux</li>
             <li><strong>2024</strong> All migrants, Le Dôme - Cultural Center, Saint-Avé</li>
-            <li><strong>2024</strong> All migrants, L'Image Qui Parle, Paimpol</li>
+            <li><strong>2024</strong> <span>All migrants, <a class="highlight-link" href="https://limagequiparle.org" target="_blank" rel="noopener noreferrer">L'Image Qui Parle</a>, Paimpol</span></li>
             <li><strong>2024</strong> Maps, Gallery of Binic-Étables-sur-Mer</li>
             <li><strong>2023</strong> No Way Out, La halle, Paimpol</li>
             <li><strong>2023</strong> No Way Out, Festival Autour d'Elle, Plourivo</li>
@@ -104,8 +104,8 @@ image:
             <li><strong>2024</strong> Le Petit Écho de la Mode, archives, Châtelaudren-Plouagat</li>
             <li><strong>2023</strong> Tell me your world, project with Le Résia, supported by the Foundation of France</li>
             <li><strong>2023</strong> Voyages à la Carte, at the hotel high school Y. Bourges, Dinard</li>
-            <li><strong>2022</strong> No Way Out, with the association L'image qui parle, supported by DRAC Brittany</li>
-            <li><strong>2022</strong> Inhabiting the landscape, duo residency with Pauline Guillerm, supported by DRAC</li>
+            <li><strong>2022</strong> <span>No Way Out, with the association <a class="highlight-link" href="https://limagequiparle.org" target="_blank" rel="noopener noreferrer">L'image qui parle</a>, supported by DRAC Brittany</span></li>
+            <li><strong>2022</strong> <span>Inhabiting the landscape, duo residency with <a class="highlight-link" href="https://recherche.artcena.fr/personnes/6704024d647f4_pauline-guillerm" target="_blank" rel="noopener noreferrer">Pauline Guillerm</a>, supported by DRAC</span></li>
             <li><strong>2021</strong> Centrum Polsko-Francuskie w Olsztynie (Poland)</li>
             <li><strong>2021</strong> Bonjour Minuit (contemporary music stage) and Marelle (early childhood center), Saint-Brieuc</li>
             <li><strong>2020</strong> Alliance Française of São Tomé (São Tomé and Príncipe)</li>
@@ -123,9 +123,9 @@ image:
         <h2>Collaborations & Scenography</h2>
         <ul class="cv-list">
             <li><strong>2023</strong> Thorns Performance, with Pierre Stéphan musician and Pauline Sol Dourdin dancer and choreographer</li>
-            <li><strong>2022</strong> Acadie-Ressac, Set design for Pauline Guillerm's show, author and actress</li>
-            <li><strong>2022</strong> Inhabiting the landscapes, video creation with Pauline Guillerm</li>
-            <li><strong>2022</strong> Anjela, Set design for Pauline Guillerm's show</li>
+            <li><strong>2022</strong> <span>Acadie-Ressac, Set design for <a class="highlight-link" href="https://recherche.artcena.fr/personnes/6704024d647f4_pauline-guillerm" target="_blank" rel="noopener noreferrer">Pauline Guillerm</a>'s show, author and actress</span></li>
+            <li><strong>2022</strong> <span>Inhabiting the landscapes, video creation with <a class="highlight-link" href="https://recherche.artcena.fr/personnes/6704024d647f4_pauline-guillerm" target="_blank" rel="noopener noreferrer">Pauline Guillerm</a></span></li>
+            <li><strong>2022</strong> <span>Anjela, Set design for <a class="highlight-link" href="https://recherche.artcena.fr/personnes/6704024d647f4_pauline-guillerm" target="_blank" rel="noopener noreferrer">Pauline Guillerm</a>'s show</span></li>
             <li><strong>2018</strong> Map, installation and performance, Museum of Art and History of Saint-Brieuc</li>
             <li><strong>2018</strong> Lace, video creation</li>
             <li><strong>2016</strong> Silks, creation with Séverine Gouret dancer and choreographer</li>
@@ -167,7 +167,7 @@ image:
         <ul class="cv-list">
             <li><strong>2027</strong> Côtes-d’Armor Departmental Archives, Saint-Brieuc — No Way Out series (entering early 2027)</li>
             <li><strong>2026</strong> Town of Vincennes — Risograph from the No Way Out series</li>
-            <li><strong>2026</strong> <a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Zico House</a>, Beirut, Lebanon</li>
+            <li><strong>2026</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Zico House</a>, Beirut, Lebanon</span></li>
             <li><strong>2024</strong> Town of Ploumagoar — Se nourrir des liens du vivant</li>
         </ul>
     </div>

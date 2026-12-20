@@ -57,7 +57,7 @@ schema:
 <li><strong>RÉSIA</strong> (Réseau Éducation Solidarités Internationales Armor)</li>
 <li><strong>Le Grand Pré</strong>, centre culturel de Langueux</li>
 <li><strong>Le Dôme</strong>, centre culturel de Saint-Avé</li>
-<li><strong>L’Image Qui Parle</strong> à Paimpol</li>
+<li><strong><a class="highlight-link" href="https://limagequiparle.org" target="_blank" rel="noopener noreferrer">L’Image Qui Parle</a></strong> à Paimpol</li>
 </ul>
 </div>
 <div class="text-section">

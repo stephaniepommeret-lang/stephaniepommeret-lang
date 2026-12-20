@@ -51,7 +51,7 @@ image:
 <li><strong>2024</strong> Huis Clos, MJC de Bégard</li>
 <li><strong>2024</strong> All migrants, Centre Culturel Le Grand Pré, Langueux</li>
 <li><strong>2024</strong> All migrants, Le Dôme - Centre Culturel, Saint-Avé</li>
-<li><strong>2024</strong> All migrants, L'Image Qui Parle, Paimpol</li>
+<li><strong>2024</strong> <span>All migrants, <a class="highlight-link" href="https://limagequiparle.org" target="_blank" rel="noopener noreferrer">L'Image Qui Parle</a>, Paimpol</span></li>
 <li><strong>2024</strong> Cartes, Galerie de Binic-Étables-sur-Mer</li>
 <li><strong>2023</strong> Huis Clos, La halle, Paimpol</li>
 <li><strong>2023</strong> Huis Clos, Festival Autour d'Elle, Plourivo</li>
@@ -110,10 +110,10 @@ image:
 <li><strong>2023</strong> Raconte-moi ton monde, projet avec le Résia, soutenue par la Fondation de
                         France</li>
 <li><strong>2023</strong> Voyages à la Carte, au lycée hôtelier Y. Bourges, Dinard</li>
-<li><strong>2022</strong> Huis clos, avec l'association L'image qui parle, soutenue par la DRAC
-                        Bretagne</li>
-<li><strong>2022</strong> Habiter le paysage, résidence en duo avec Pauline Guillerm, soutenue par
-                        la DRAC</li>
+<li><strong>2022</strong> <span>Huis clos, avec l'association <a class="highlight-link" href="https://limagequiparle.org" target="_blank" rel="noopener noreferrer">L'image qui parle</a>, soutenue par la DRAC
+                        Bretagne</span></li>
+<li><strong>2022</strong> <span>Habiter le paysage, résidence en duo avec <a class="highlight-link" href="https://recherche.artcena.fr/personnes/6704024d647f4_pauline-guillerm" target="_blank" rel="noopener noreferrer">Pauline Guillerm</a>, soutenue par
+                        la DRAC</span></li>
 <li><strong>2021</strong> Centrum Polsko-Francuskie w Olsztynie (Pologne)</li>
 <li><strong>2021</strong> Bonjour Minuit (scène de musique actuelle) et Marelle (maison du petit
                         enfant), Saint-Brieuc</li>
@@ -132,10 +132,10 @@ image:
 <ul class="cv-list">
 <li><strong>2023</strong> Performance Épines, avec Pierre Stéphan musicien et Pauline Sol Dourdin
                         danseuse et chorégraphe</li>
-<li><strong>2022</strong> Acadie-Ressac, Scénographie du spectacle de Pauline Guillerm, autrice et
-                        comédienne</li>
-<li><strong>2022</strong> Habiter les paysages, création vidéo avec Pauline Guillerm</li>
-<li><strong>2022</strong> Anjela, Scénographie du spectacle de Pauline Guillerm</li>
+<li><strong>2022</strong> <span>Acadie-Ressac, Scénographie du spectacle de <a class="highlight-link" href="https://recherche.artcena.fr/personnes/6704024d647f4_pauline-guillerm" target="_blank" rel="noopener noreferrer">Pauline Guillerm</a>, autrice et
+                        comédienne</span></li>
+<li><strong>2022</strong> <span>Habiter les paysages, création vidéo avec <a class="highlight-link" href="https://recherche.artcena.fr/personnes/6704024d647f4_pauline-guillerm" target="_blank" rel="noopener noreferrer">Pauline Guillerm</a></span></li>
+<li><strong>2022</strong> <span>Anjela, Scénographie du spectacle de <a class="highlight-link" href="https://recherche.artcena.fr/personnes/6704024d647f4_pauline-guillerm" target="_blank" rel="noopener noreferrer">Pauline Guillerm</a></span></li>
 <li><strong>2018</strong> Carte, installation et performance, Musée d'Art et d'Histoire de
                         Saint-Brieuc</li>
 <li><strong>2018</strong> Dentelles, création vidéo</li>
@@ -175,7 +175,7 @@ image:
 <ul class="cv-list">
 <li><strong>2027</strong> Archives départementales des Côtes-d’Armor, Saint-Brieuc — Série Huis Clos (entrée début 2027)</li>
 <li><strong>2026</strong> Ville de Vincennes — Risographie issue de la série Huis Clos</li>
-<li><strong>2026</strong> <a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Zico House</a>, Beyrouth, Liban</li>
+<li><strong>2026</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Zico House</a>, Beyrouth, Liban</span></li>
 <li><strong>2024</strong> Ville de Ploumagoar — Se nourrir des liens du vivant</li>
 </ul>
 </div>

@@ -52,7 +52,7 @@ schema:
                     photographies, de textes, d’une installation, d’une écoute sonore et d’une performance dansée.
                 </p>
 <p>
-                    Le projet est accompagné par L’Image qui Parle, avec le soutien de la DRAC Bretagne, du CIAS de
+                    Le projet est accompagné par <a class="highlight-link" href="https://limagequiparle.org" target="_blank" rel="noopener noreferrer">L’Image qui Parle</a>, avec le soutien de la DRAC Bretagne, du CIAS de
                     Guingamp-Paimpol Agglomération, du Conseil départemental des Côtes-d’Armor, de la Caisse d’Allocations
                     Familiales et de la Délégation départementale aux droits des femmes et à l’égalité de la Préfecture des
                     Côtes-d’Armor.

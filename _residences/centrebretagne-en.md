@@ -41,7 +41,7 @@ schema:
     </p>
     <p>
         This residency was punctuated by key moments that fostered artistic dialogue and collaboration,
-        involving Tarz, Mathieu Delaunay, and the association L’Image qui parle. Patricia Le Calvez and Fred
+        involving Tarz, Mathieu Delaunay, and the association <a class="highlight-link" href="https://limagequiparle.org" target="_blank" rel="noopener noreferrer">L’Image qui parle</a>. Patricia Le Calvez and Fred
         Lépinay created a POM (Petit Objet Multimédia) that documents and reflects this shared creative
         experience.
     </p>

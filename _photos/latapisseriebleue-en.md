@@ -52,7 +52,7 @@ schema:
         texts, an installation, a sound piece and a dance performance.
     </p>
     <p>
-        The project is supported by L’Image qui Parle, with funding from DRAC Bretagne, the CIAS of Guingamp-Paimpol
+        The project is supported by <a class="highlight-link" href="https://limagequiparle.org" target="_blank" rel="noopener noreferrer">L’Image qui Parle</a>, with funding from DRAC Bretagne, the CIAS of Guingamp-Paimpol
         Agglomération, the Côtes-d’Armor Departmental Council, the Caisse d’Allocations Familiales and the
         Departmental Delegation for Women’s Rights and Equality of the Côtes-d’Armor Prefecture.
     </p>
