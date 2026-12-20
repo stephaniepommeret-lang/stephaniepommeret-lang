@@ -71,7 +71,9 @@ schema:
     {% include image.html path="/images/collection_zico_2.avif" alt="Collapsed building in Beirut above a pile of rubble" %}
 </div>
 
-
+<div class="text-block project-section">
+<h2>Performance: puzzle evening at Villa Dar Benjelloun, Tétouan, at the Institut français</h2>
+</div>
 <div class="gallery">
     {% include image.html path="/images/collection_detail_1.avif" alt="World map made from small multicoloured objects" %}
     {% include image.html path="/images/collection_detail_2.avif" alt="A person works on a world map laid flat" %}

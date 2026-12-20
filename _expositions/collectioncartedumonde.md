@@ -72,6 +72,9 @@ schema:
 {% include image.html path="/images/collection_zico_2.avif" alt="Immeuble effondré à Beyrouth au-dessus d’un amas de gravats" %}
 </div>
 
+<div class="text-block project-section">
+<h2>Performance : soirée puzzle à la Villa Dar Benjelloun, Tétouan, à l’Institut français</h2>
+</div>
 <div class="gallery">
 {% include image.html path="/images/collection_detail_1.avif" alt="Carte du monde formée de petits éléments multicolores" %}
 {% include image.html path="/images/collection_detail_2.avif" alt="Une personne travaille sur une carte du monde posée à plat" %}
