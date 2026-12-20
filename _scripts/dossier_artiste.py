@@ -137,7 +137,7 @@ def build(lang):
         paras = "".join("<p>" + html.escape(t).replace("\n", "<br>") + "</p>" for t in p["paras"])
         img = f'<img src="{p["img"]}" alt="{html.escape(p["alt"])}">' if p["img"] else ""
         parts.append(f"""
-<section class="page project">
+<section class="page project{' long' if sum(len(t) + 60 * t.count(chr(10)) for t in p['paras']) > 1300 else ''}">
   <p class="kind">{p['kind']}</p>
   <h2>{html.escape(p['title'])}</h2>
   <div class="pimg">{img}</div>

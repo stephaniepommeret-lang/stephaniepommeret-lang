@@ -31,7 +31,8 @@ h1, h2, blockquote { font-family: 'Playfair Display', serif; font-weight: 400; }
 .project h2 { font-size: 20pt; margin: 1mm 0 5mm; }
 .project .pimg { flex: 1 1 auto; min-height: 0; display: flex; align-items: center; justify-content: center; }
 .project .pimg img { max-width: 100%; max-height: 135mm; object-fit: contain; }
-.project .ptext { margin-top: 6mm; font-style: italic; text-align: justify; hyphens: auto; }
+.project .ptext { margin-top: 6mm; text-align: justify; hyphens: auto; }
+.project.long .pimg img { max-height: 90mm; }
 .project .ptext p + p { margin-top: 2.5mm; }
 .project .more { margin-top: 4mm; font-size: 8.5pt; color: #777; }
 
