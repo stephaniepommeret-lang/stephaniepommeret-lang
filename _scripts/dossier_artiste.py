@@ -52,10 +52,11 @@ LABELS = {
 MAX_WORDS = 170
 
 
-def text_of(fragment):
-    t = re.sub(r"<br\s*/?>", " ", fragment)
+def text_of(fragment, keep_br=False):
+    t = re.sub(r"<br\s*/?>", "\x00" if keep_br else " ", fragment)
     t = re.sub(r"<[^>]+>", "", t)
-    return re.sub(r"\s+", " ", html.unescape(t)).strip()
+    t = re.sub(r"\s+", " ", html.unescape(t)).strip()
+    return re.sub(r"\s*\x00\s*", "\n", t)
 
 
 def excerpt(page_html):
@@ -65,7 +66,7 @@ def excerpt(page_html):
     body = re.sub(r'<div class="(credits|attribution)[^"]*">.*?</div>', "", body, flags=re.S)
     out, words = [], 0
     for p in re.findall(r"<p[^>]*>(.*?)</p>", body, re.S):
-        t = text_of(p)
+        t = text_of(p, keep_br=True)
         if len(t.split()) < 6:
             continue
         n = len(t.split())
@@ -131,10 +132,9 @@ def build(lang):
 <section class="page intro">
   <blockquote>{text_of(quote.group(1)) if quote else ''}</blockquote>
   <p class="author">{author.group(1) if author else ''}</p>
-  <div class="bio">{bio}</div>
 </section>"""]
     for p in projects:
-        paras = "".join(f"<p>{html.escape(t)}</p>" for t in p["paras"])
+        paras = "".join("<p>" + html.escape(t).replace("\n", "<br>") + "</p>" for t in p["paras"])
         img = f'<img src="{p["img"]}" alt="{html.escape(p["alt"])}">' if p["img"] else ""
         parts.append(f"""
 <section class="page project">
