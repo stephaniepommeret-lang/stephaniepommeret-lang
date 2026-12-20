@@ -34,8 +34,8 @@ image:
     <div class="cv-section">
         <h2>Education</h2>
         <ul class="cv-list">
-            <li><strong>2019</strong> DNSEP (art option, Master’s degree), EESAB Lorient, obtained through VAE (accreditation of prior experiential learning), as a self-taught artist</li>
-            <li><strong>2017</strong> Bachelor’s degree in Visual Arts, Université de Rennes, obtained through VAE (accreditation of prior experiential learning), as a self-taught artist</li>
+            <li><strong>2019</strong> DNSEP (art option, Master’s degree), EESAB Lorient</li>
+            <li><strong>2017</strong> Bachelor’s degree in Visual Arts, Université de Rennes</li>
         </ul>
     </div>
     <div class="cv-section">
