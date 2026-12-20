@@ -1,12 +1,10 @@
 ---
 layout: project
 title: "Collection de cartes"
-main_image: /images/collection_zico_carte.avif
 lang: fr
 translation_key: collectioncartedumonde
 description: "Collection de cartes de Stéphanie Pommeret : cartographies sensibles sans frontières, créées avec des artisans et des savoir-faire traditionnels."
 locale: fr_FR
-main_image_alt: "Carte du monde formée de gravats posés sur un carrelage, à la Zico House de Beyrouth"
 image:
   path: /images/collection_zico_carte.jpg
   width: 1280
@@ -65,6 +63,9 @@ schema:
 <p>
                     Faite des gravats de la dernière explosion à Beyrouth — un immeuble effondré sous une frappe de drone israélien —, cette installation réorganise les débris pour tracer une carte du monde selon la projection de Gall-Peters. À l’inverse de la cartographie Mercator, cette projection rétablit la taille réelle de chaque continent et remet le Sud à sa juste place.
                 </p>
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/collection_zico_carte.avif" alt="Carte du monde formée de gravats posés sur un carrelage, à la Zico House de Beyrouth" %}
 </div>
 <div class="gallery">
 {% include image.html path="/images/collection_zico_1.avif" alt="Gravats, bois et papiers au sol, avec l’ombre de l’artiste" %}

@@ -1,12 +1,10 @@
 ---
 layout: project
 title: "Collection de cartes (Map Collection)"
-main_image: /images/collection_zico_carte.avif
 lang: en
 translation_key: collectioncartedumonde
 description: "Stéphanie Pommeret's Map Collection presents borderless sensitive cartographies made with craftspeople and traditional techniques."
 locale: en_GB
-main_image_alt: "World map made of rubble laid on a tiled floor at Zico House, Beirut"
 image:
   path: /images/collection_zico_carte.jpg
   width: 1280
@@ -63,6 +61,9 @@ schema:
     <p>
         Made from the rubble of the latest explosion in Beirut — a building that collapsed under an Israeli drone strike —, this installation rearranges the debris to draw a world map using the Gall-Peters projection. Unlike the Mercator map, this projection restores the true size of each continent and puts the South back in its rightful place.
     </p>
+</div>
+<div class="project-image-full">
+{% include image.html path="/images/collection_zico_carte.avif" alt="World map made of rubble laid on a tiled floor at Zico House, Beirut" %}
 </div>
 
 <div class="gallery">
