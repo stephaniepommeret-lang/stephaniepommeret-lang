@@ -45,6 +45,17 @@ schema:
                         l'imaginaire dans les principes théoriques et fait de la carte une représentation. »
                     </p>
 </div>
+<p>
+                    Mon approche consiste à réutiliser des projections scientifiques du monde pour proposer une vision
+                    globale, sans frontières, comme un tout unifié. À travers mes résidences d'artistes, je collabore
+                    avec les artisans locaux, en m'appropriant leur savoir-faire et la poésie issue des pratiques
+                    ancestrales.
+                </p>
+<p>
+                    De cette rencontre entre rigueur scientifique, vision contemporaine et techniques traditionnelles
+                    naissent de nouvelles cartographies sensibles.
+                </p>
+</div>
 
 <div class="text-block">
 <h2>Exposition à la Zico House, Centre culturel à Beyrouth</h2>
@@ -60,17 +71,6 @@ schema:
 {% include image.html path="/images/collection_zico_2.avif" alt="Immeuble effondré à Beyrouth au-dessus d’un amas de gravats" %}
 </div>
 
-<p>
-                    Mon approche consiste à réutiliser des projections scientifiques du monde pour proposer une vision
-                    globale, sans frontières, comme un tout unifié. À travers mes résidences d'artistes, je collabore
-                    avec les artisans locaux, en m'appropriant leur savoir-faire et la poésie issue des pratiques
-                    ancestrales.
-                </p>
-<p>
-                    De cette rencontre entre rigueur scientifique, vision contemporaine et techniques traditionnelles
-                    naissent de nouvelles cartographies sensibles.
-                </p>
-</div>
 <div class="gallery">
 {% include image.html path="/images/collection_detail_1.avif" alt="Carte du monde formée de petits éléments multicolores" %}
 {% include image.html path="/images/collection_detail_2.avif" alt="Une personne travaille sur une carte du monde posée à plat" %}
