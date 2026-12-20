@@ -87,8 +87,8 @@ image:
 <li><strong>2023</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Cuando la casa se cama, Santa Fé, Rosario (Argentine)</span></li>
 <li><strong>2023</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Señas en el Paisaje, Centro Cultural do Banco do Brasil,
                         Brasília (Brésil)</span></li>
-<li><strong>2022</strong> LA Art Show - ecopoetic of generic world, Torrance Art Museum, Los Angeles
-                        (USA)</li>
+<li><strong>2022</strong> <span>LA Art Show - ecopoetic of generic world, Torrance Art Museum, Los Angeles
+                        (USA), curaté par <a class="highlight-link" href="https://www.magazine.artconnect.com/curators/kisito-assangni" target="_blank" rel="noopener noreferrer">Kisito Assangni</a></span></li>
 <li><strong>2021</strong> Photo Festival, Et après, Saint-Brieuc</li>
 <li><strong>2019</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Out Door Digital Art Museum, Lima (Pérou)</span></li>
 <li><strong>2019</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Out Door Digital Art Museum, Medellin (Colombie)</span></li>

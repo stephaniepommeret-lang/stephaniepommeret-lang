@@ -423,7 +423,6 @@ main {
 .text-block {
     margin-bottom: var(--space-lg);
     font-size: 1.1rem;
-    font-style: italic;
     font-weight: 300;
 }
 
@@ -446,10 +445,9 @@ main {
     margin: 0 auto;
 }
 
-/* Le contenu des projets conserve la voix éditoriale du site (italique fin). */
+/* Texte courant en romain ; l’italique est réservé aux titres d’œuvres (<em>), citations et poèmes (.quote). */
 .project-content {
     font-size: 1.1rem;
-    font-style: italic;
     font-weight: 300;
 }
 
