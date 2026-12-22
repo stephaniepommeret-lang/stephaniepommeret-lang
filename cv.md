@@ -151,7 +151,7 @@ image:
 </ul>
 </div>
 <div class="cv-section">
-<h2>Collections publiques</h2>
+<h2>Collections publiques et privées</h2>
 <ul class="cv-list">
 <li><strong>2027</strong> Archives départementales des Côtes-d’Armor, Saint-Brieuc — Série Huis Clos (entrée début 2027)</li>
 <li><strong>2026</strong> Ville de Vincennes — Risographie issue de la série Huis Clos</li>

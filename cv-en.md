@@ -152,7 +152,7 @@ image:
     </div>
 
     <div class="cv-section">
-        <h2>Public Collections</h2>
+        <h2>Public and Private Collections</h2>
         <ul class="cv-list">
             <li><strong>2027</strong> Côtes-d’Armor Departmental Archives, Saint-Brieuc — No Way Out series (entering early 2027)</li>
             <li><strong>2026</strong> Town of Vincennes — Risograph from the No Way Out series</li>
