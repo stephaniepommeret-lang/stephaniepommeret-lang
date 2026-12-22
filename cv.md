@@ -55,14 +55,10 @@ image:
 <li><strong>2021</strong> <span><em>Déconfinement</em>, Bonjour Minuit, scène musiques actuelles, Saint-Brieuc</span></li>
 <li><strong>2021</strong> <span><em>Camouflage intérieur</em>, <a class="highlight-link" href="https://domeuropy.olsztyn.pl/o-nas/dzialalnosc/" target="_blank" rel="noopener noreferrer">Centre Franco-Polonais</a>, Olsztyn (Pologne)</span></li>
 <li><strong>2019</strong> <span><em>Champ d'expression</em>, Ferme de Kergonan, avec l'association <a class="highlight-link" href="https://www.letelegramme.fr/cotes-d-armor/le-moustoir-22340/span-classamorcetremargatspan-champ-dexpression-dernieres-visites-de-lexposition-ce-dimanche-3548344.php" target="_blank" rel="noopener noreferrer">la Fourmi-e</a>, Trémargat</span></li>
-<li><strong>2019</strong> <span><em>Cartes</em>, <a class="highlight-link" href="https://h2-art.com" target="_blank" rel="noopener noreferrer">H2 espace d'art contemporain</a>, Casablanca (Maroc)</span></li>
-<li><strong>2019</strong> <span><em>Cartes</em>, Espace Solidaire, Nantes</span></li>
+<li><strong>2019</strong> <span><em>Cartes</em> :<br>– <a class="highlight-link" href="https://h2-art.com" target="_blank" rel="noopener noreferrer">H2 espace d'art contemporain</a>, Casablanca (Maroc)<br>– Espace Solidaire, Nantes</span></li>
 <li><strong>2019</strong> <span><em>Rêve indien</em>, <a class="highlight-link" href="https://mslf.in/festival-archive/" target="_blank" rel="noopener noreferrer">Festival Sanatkada Lucknow</a>, soutenue par l'Institut Français de Delhi (Inde)</span></li>
-<li><strong>2018</strong> <span><em>Marso Loco</em>, Prison de Saint-Brieuc</span></li>
-<li><strong>2018</strong> <span><em>Marso Loco</em>, <a class="highlight-link" href="https://universes.art/en/nafas/articles/2013/trankat-street/img/08" target="_blank" rel="noopener noreferrer">Villa Dar Ben Jelloun</a>, Institut Français, Tétouan (Maroc)</span></li>
-<li><strong>2017</strong> <span><em>Cartes</em>, St Just in Roseland Church, St Mawes (Angleterre)</span></li>
-<li><strong>2017</strong> <span><em>Cartes</em>, <a class="highlight-link" href="https://institutfrancais.pl/fr" target="_blank" rel="noopener noreferrer">Institut Français, Varsovie</a> (Pologne)</span></li>
-<li><strong>2017</strong> <span><em>Cartes</em>, <a class="highlight-link" href="https://domeuropy.olsztyn.pl/o-nas/dzialalnosc/" target="_blank" rel="noopener noreferrer">Centre Franco-Polonais</a>, Olsztyn (Pologne)</span></li>
+<li><strong>2018</strong> <span><em>Marso Loco</em> :<br>– Prison de Saint-Brieuc<br>– <a class="highlight-link" href="https://universes.art/en/nafas/articles/2013/trankat-street/img/08" target="_blank" rel="noopener noreferrer">Villa Dar Ben Jelloun</a>, Institut Français, Tétouan (Maroc)</span></li>
+<li><strong>2017</strong> <span><em>Cartes</em> :<br>– St Just in Roseland Church, St Mawes (Angleterre)<br>– <a class="highlight-link" href="https://institutfrancais.pl/fr" target="_blank" rel="noopener noreferrer">Institut Français, Varsovie</a> (Pologne)<br>– <a class="highlight-link" href="https://domeuropy.olsztyn.pl/o-nas/dzialalnosc/" target="_blank" rel="noopener noreferrer">Centre Franco-Polonais</a>, Olsztyn (Pologne)</span></li>
 <li><strong>2017</strong> <span><em>Dentelles</em>, ESPÉ (École Supérieure du Professorat et de l'Éducation), St-Brieuc</span></li>
 </ul>
 </div>
