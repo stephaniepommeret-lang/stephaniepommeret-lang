@@ -41,18 +41,18 @@ image:
 <ul class="cv-list">
 <li><strong>2026</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer"><em>Le Fil</em></a>, Zico House, Beyrouth (Liban)</span></li>
 <li><strong>2026</strong> <span><em>Huis Clos</em> :<br>– Ville de Vincennes, avec Patricia Le Calvez<br>– Librairie Le Marque Page, Quintin</span></li>
-<li><strong>2026</strong> <em>Le Goût de l’Eau</em>, mairie de Binic-Étables-sur-Mer</li>
-<li><strong>2025</strong> <em>Se nourrir des liens du vivant</em>, Ploumagoar</li>
-<li><strong>2025</strong> <em>All Migrants</em>, mairie d'Hillion</li>
+<li><strong>2026</strong> <span><em>Le Goût de l’Eau</em>, mairie de Binic-Étables-sur-Mer</span></li>
+<li><strong>2025</strong> <span><em>Se nourrir des liens du vivant</em>, Ploumagoar</span></li>
+<li><strong>2025</strong> <span><em>All Migrants</em>, mairie d'Hillion</span></li>
 <li><strong>2024</strong> <span><em>Huis Clos</em> :<br>– Préfecture et pavillon des expositions temporaires de Saint-Brieuc<br>– Festival Bobine de femmes à Lanloup<br>– MJC de Bégard</span></li>
 <li><strong>2024</strong> <span><em>All Migrants</em> :<br>– Centre Culturel Le Grand Pré, Langueux<br>– Le Dôme - Centre Culturel, Saint-Avé<br>– <a class="highlight-link" href="https://limagequiparle.org" target="_blank" rel="noopener noreferrer">L'Image Qui Parle</a>, Paimpol</span></li>
-<li><strong>2024</strong> <em>Cartes</em>, Galerie de Binic-Étables-sur-Mer</li>
+<li><strong>2024</strong> <span><em>Cartes</em>, Galerie de Binic-Étables-sur-Mer</span></li>
 <li><strong>2023</strong> <span><em>Huis Clos</em> :<br>– La halle, Paimpol<br>– Festival Autour d'Elle, Plourivo<br>– <a class="highlight-link" href="https://www.uco.fr/uco/nos-campus/guingamp" target="_blank" rel="noopener noreferrer">UCO université</a>, Guingamp</span></li>
-<li><strong>2023</strong> <em>The paradise to be regained</em>, Espace Victor Hugo, Ploufragan</li>
+<li><strong>2023</strong> <span><em>The paradise to be regained</em>, Espace Victor Hugo, Ploufragan</span></li>
 <li><strong>2022</strong> <span><em>All Migrants</em>, <a class="highlight-link" href="https://www.lapasserelle.info" target="_blank" rel="noopener noreferrer">La Passerelle, scène nationale</a>, Saint-Brieuc</span></li>
-<li><strong>2022</strong> <em>Cartes</em>, Médiathèque de Dinan</li>
-<li><strong>2022</strong> <em>Camouflage intérieur</em>, Mikołajki (Pologne) / Jardin de la Villa Carmélie, Saint-Brieuc</li>
-<li><strong>2021</strong> <em>Déconfinement</em>, Bonjour Minuit, scène musiques actuelles, Saint-Brieuc</li>
+<li><strong>2022</strong> <span><em>Cartes</em>, Médiathèque de Dinan</span></li>
+<li><strong>2022</strong> <span><em>Camouflage intérieur</em>, Mikołajki (Pologne) / Jardin de la Villa Carmélie, Saint-Brieuc</span></li>
+<li><strong>2021</strong> <span><em>Déconfinement</em>, Bonjour Minuit, scène musiques actuelles, Saint-Brieuc</span></li>
 <li><strong>2021</strong> <span><em>Camouflage intérieur</em>, <a class="highlight-link" href="https://domeuropy.olsztyn.pl/o-nas/dzialalnosc/" target="_blank" rel="noopener noreferrer">Centre Franco-Polonais</a>, Olsztyn (Pologne)</span></li>
 <li><strong>2019</strong> <span><em>Champ d'expression</em>, Ferme de Kergonan, avec l'association <a class="highlight-link" href="https://www.letelegramme.fr/cotes-d-armor/le-moustoir-22340/span-classamorcetremargatspan-champ-dexpression-dernieres-visites-de-lexposition-ce-dimanche-3548344.php" target="_blank" rel="noopener noreferrer">la Fourmi-e</a>, Trémargat</span></li>
 <li><strong>2019</strong> <span><em>Cartes</em>, <a class="highlight-link" href="https://h2-art.com" target="_blank" rel="noopener noreferrer">H2 espace d'art contemporain</a>, Casablanca (Maroc)</span></li>

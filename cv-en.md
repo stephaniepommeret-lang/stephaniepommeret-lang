@@ -43,18 +43,18 @@ image:
         <ul class="cv-list">
             <li><strong>2026</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer"><em>Le Fil</em></a>, Zico House, Beirut (Lebanon)</span></li>
             <li><strong>2026</strong> <span><em>No Way Out</em>:<br>– Town of Vincennes, with Patricia Le Calvez<br>– Le Marque Page bookshop, Quintin</span></li>
-            <li><strong>2026</strong> <em>Le Goût de l’Eau</em>, Town Hall of Binic-Étables-sur-Mer</li>
-            <li><strong>2025</strong> <em>Se nourrir des liens du vivant</em>, Ploumagoar</li>
-            <li><strong>2025</strong> <em>All Migrants</em>, Town Hall of Hillion</li>
+            <li><strong>2026</strong> <span><em>Le Goût de l’Eau</em>, Town Hall of Binic-Étables-sur-Mer</span></li>
+            <li><strong>2025</strong> <span><em>Se nourrir des liens du vivant</em>, Ploumagoar</span></li>
+            <li><strong>2025</strong> <span><em>All Migrants</em>, Town Hall of Hillion</span></li>
             <li><strong>2024</strong> <span><em>No Way Out</em>:<br>– Prefecture and temporary exhibition pavilion of Saint-Brieuc<br>– Festival Bobine de femmes in Lanloup<br>– MJC de Bégard</span></li>
             <li><strong>2024</strong> <span><em>All Migrants</em>:<br>– Centre Culturel Le Grand Pré, Langueux<br>– Le Dôme - Cultural Center, Saint-Avé<br>– <a class="highlight-link" href="https://limagequiparle.org" target="_blank" rel="noopener noreferrer">L'Image Qui Parle</a>, Paimpol</span></li>
-            <li><strong>2024</strong> <em>Maps</em>, Gallery of Binic-Étables-sur-Mer</li>
+            <li><strong>2024</strong> <span><em>Maps</em>, Gallery of Binic-Étables-sur-Mer</span></li>
             <li><strong>2023</strong> <span><em>No Way Out</em>:<br>– La halle, Paimpol<br>– Festival Autour d'Elle, Plourivo<br>– <a class="highlight-link" href="https://www.uco.fr/uco/nos-campus/guingamp" target="_blank" rel="noopener noreferrer">UCO University</a>, Guingamp</span></li>
-            <li><strong>2023</strong> <em>The paradise to be regained</em>, Espace Victor Hugo, Ploufragan</li>
+            <li><strong>2023</strong> <span><em>The paradise to be regained</em>, Espace Victor Hugo, Ploufragan</span></li>
             <li><strong>2022</strong> <span><em>All Migrants</em>, <a class="highlight-link" href="https://www.lapasserelle.info" target="_blank" rel="noopener noreferrer">La Passerelle, national stage</a>, Saint-Brieuc</span></li>
-            <li><strong>2022</strong> <em>Maps</em>, Media Library of Dinan</li>
-            <li><strong>2022</strong> <em>Interior Camouflage</em>, Mikołajki (Poland) / Garden of Villa Carmélie, Saint-Brieuc</li>
-            <li><strong>2021</strong> <em>Deconfinement</em>, Bonjour Minuit, contemporary music stage, Saint-Brieuc</li>
+            <li><strong>2022</strong> <span><em>Maps</em>, Media Library of Dinan</span></li>
+            <li><strong>2022</strong> <span><em>Interior Camouflage</em>, Mikołajki (Poland) / Garden of Villa Carmélie, Saint-Brieuc</span></li>
+            <li><strong>2021</strong> <span><em>Deconfinement</em>, Bonjour Minuit, contemporary music stage, Saint-Brieuc</span></li>
             <li><strong>2021</strong> <span><em>Interior Camouflage</em>, <a class="highlight-link" href="https://domeuropy.olsztyn.pl/o-nas/dzialalnosc/" target="_blank" rel="noopener noreferrer">Franco-Polish Center</a>, Olsztyn (Poland)</span></li>
             <li><strong>2019</strong> <span><em>Champ d'expression</em>, Ferme de Kergonan, with the association <a class="highlight-link" href="https://www.letelegramme.fr/cotes-d-armor/le-moustoir-22340/span-classamorcetremargatspan-champ-dexpression-dernieres-visites-de-lexposition-ce-dimanche-3548344.php" target="_blank" rel="noopener noreferrer">la Fourmi-e</a>, Trémargat</span></li>
             <li><strong>2019</strong> <span><em>Maps</em>, <a class="highlight-link" href="https://h2-art.com" target="_blank" rel="noopener noreferrer">H2 contemporary art space</a>, Casablanca (Morocco)</span></li>
