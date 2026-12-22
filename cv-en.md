@@ -42,21 +42,14 @@ image:
         <h2>Solo Exhibitions</h2>
         <ul class="cv-list">
             <li><strong>2026</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Le Fil</a>, Zico House, Beirut (Lebanon)</span></li>
-            <li><strong>2026</strong> No Way Out, with Patricia Le Calvez — Town of Vincennes</li>
-            <li><strong>2026</strong> No Way Out, Le Marque Page bookshop, Quintin</li>
+            <li><strong>2026</strong> <span>No Way Out:<br>– Town of Vincennes, with Patricia Le Calvez<br>– Le Marque Page bookshop, Quintin</span></li>
             <li><strong>2026</strong> Le Goût de l’Eau, Town Hall of Binic-Étables-sur-Mer</li>
             <li><strong>2025</strong> Se nourrir des liens du vivant, Ploumagoar</li>
             <li><strong>2025</strong> All Migrants, Town Hall of Hillion</li>
-            <li><strong>2024</strong> No Way Out, Prefecture and temporary exhibition pavilion of Saint-Brieuc</li>
-            <li><strong>2024</strong> No Way Out, Festival Bobine de femmes in Lanloup</li>
-            <li><strong>2024</strong> No Way Out, MJC de Bégard</li>
-            <li><strong>2024</strong> All migrants, Centre Culturel Le Grand Pré, Langueux</li>
-            <li><strong>2024</strong> All migrants, Le Dôme - Cultural Center, Saint-Avé</li>
-            <li><strong>2024</strong> <span>All migrants, <a class="highlight-link" href="https://limagequiparle.org" target="_blank" rel="noopener noreferrer">L'Image Qui Parle</a>, Paimpol</span></li>
+            <li><strong>2024</strong> <span>No Way Out:<br>– Prefecture and temporary exhibition pavilion of Saint-Brieuc<br>– Festival Bobine de femmes in Lanloup<br>– MJC de Bégard</span></li>
+            <li><strong>2024</strong> <span>All migrants:<br>– Centre Culturel Le Grand Pré, Langueux<br>– Le Dôme - Cultural Center, Saint-Avé<br>– <a class="highlight-link" href="https://limagequiparle.org" target="_blank" rel="noopener noreferrer">L'Image Qui Parle</a>, Paimpol</span></li>
             <li><strong>2024</strong> Maps, Gallery of Binic-Étables-sur-Mer</li>
-            <li><strong>2023</strong> No Way Out, La halle, Paimpol</li>
-            <li><strong>2023</strong> No Way Out, Festival Autour d'Elle, Plourivo</li>
-            <li><strong>2023</strong> <span>No Way Out, <a class="highlight-link" href="https://www.uco.fr/uco/nos-campus/guingamp" target="_blank" rel="noopener noreferrer">UCO University</a>, Guingamp</span></li>
+            <li><strong>2023</strong> <span>No Way Out:<br>– La halle, Paimpol<br>– Festival Autour d'Elle, Plourivo<br>– <a class="highlight-link" href="https://www.uco.fr/uco/nos-campus/guingamp" target="_blank" rel="noopener noreferrer">UCO University</a>, Guingamp</span></li>
             <li><strong>2023</strong> The paradise to be regained, Espace Victor Hugo, Ploufragan</li>
             <li><strong>2022</strong> <span>All migrants, <a class="highlight-link" href="https://www.lapasserelle.info" target="_blank" rel="noopener noreferrer">La Passerelle, national stage</a>, Saint-Brieuc</span></li>
             <li><strong>2022</strong> Maps, Media Library of Dinan</li>
@@ -79,15 +72,11 @@ image:
     <div class="cv-section">
         <h2>Collective Exhibitions</h2>
         <ul class="cv-list">
-            <li><strong>2024</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Señas en el Paisaje, <a class="highlight-link" href="https://ccbb.com.br/sao-paulo/" target="_blank" rel="noopener noreferrer">Centro Cultural do Banco do São Paulo</a> (Brazil)</span></li>
-            <li><strong>2024</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Señas en el Paisaje, <a class="highlight-link" href="https://ccbb.com.br" target="_blank" rel="noopener noreferrer">Centro Cultural do Banco do Rio de Janeiro</a> (Brazil)</span></li>
-            <li><strong>2023</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Cuando la casa se quema, <a class="highlight-link" href="https://ccpe.org.ar/web/actividades/4571/" target="_blank" rel="noopener noreferrer">Centro Cultural Parque de España</a>, Santa Fé, Rosario (Argentina)</span></li>
-            <li><strong>2023</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Señas en el Paisaje, <a class="highlight-link" href="https://ccbb.com.br/brasilia/" target="_blank" rel="noopener noreferrer">Centro Cultural do Banco do Brasil</a>, Brasília (Brazil)</span></li>
+            <li><strong>2024</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Señas en el Paisaje:<br>– <a class="highlight-link" href="https://ccbb.com.br/sao-paulo/" target="_blank" rel="noopener noreferrer">Centro Cultural do Banco do São Paulo</a> (Brazil)<br>– <a class="highlight-link" href="https://ccbb.com.br" target="_blank" rel="noopener noreferrer">Centro Cultural do Banco do Rio de Janeiro</a> (Brazil)</span></li>
+            <li><strong>2023</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>:<br>– Cuando la casa se quema, <a class="highlight-link" href="https://ccpe.org.ar/web/actividades/4571/" target="_blank" rel="noopener noreferrer">Centro Cultural Parque de España</a>, Santa Fé, Rosario (Argentina)<br>– Señas en el Paisaje, <a class="highlight-link" href="https://ccbb.com.br/brasilia/" target="_blank" rel="noopener noreferrer">Centro Cultural do Banco do Brasil</a>, Brasília (Brazil)</span></li>
             <li><strong>2022</strong> <span><a class="highlight-link" href="https://www.laartshow.com" target="_blank" rel="noopener noreferrer">LA Art Show</a> - ecopoetic of generic world, <a class="highlight-link" href="https://www.torranceartmuseum.com" target="_blank" rel="noopener noreferrer">Torrance Art Museum</a>, Los Angeles (USA), curated by <a class="highlight-link" href="https://www.magazine.artconnect.com/curators/kisito-assangni" target="_blank" rel="noopener noreferrer">Kisito Assangni</a></span></li>
             <li><strong>2021</strong> Photo Festival, Et après, Saint-Brieuc</li>
-            <li><strong>2019</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Out Door Digital Art Museum, Lima (Peru)</span></li>
-            <li><strong>2019</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Out Door Digital Art Museum, Medellin (Colombia)</span></li>
-            <li><strong>2019</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Heroinas, <a class="highlight-link" href="https://en.wikipedia.org/wiki/Timoteo_Navarro_Museum_of_Art" target="_blank" rel="noopener noreferrer">Timoteo Navarro Museum of Fine Arts</a>, San Miguel de Tucumán (Argentina)</span></li>
+            <li><strong>2019</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>:<br>– Out Door Digital Art Museum, Lima (Peru)<br>– Out Door Digital Art Museum, Medellin (Colombia)<br>– Heroinas, <a class="highlight-link" href="https://en.wikipedia.org/wiki/Timoteo_Navarro_Museum_of_Art" target="_blank" rel="noopener noreferrer">Timoteo Navarro Museum of Fine Arts</a>, San Miguel de Tucumán (Argentina)</span></li>
             <li><strong>2016</strong> Garden Biennale, Bastille, Paris 11th</li>
             <li><strong>2015</strong> Rue Française Gallery, Paris 1st</li>
             <li><strong>2010</strong> <span>Festival 360°, <a class="highlight-link" href="https://www.lapasserelle.info" target="_blank" rel="noopener noreferrer">La Passerelle national stage</a>, Saint-Brieuc</span></li>
