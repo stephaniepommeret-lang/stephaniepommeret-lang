@@ -39,23 +39,23 @@ image:
 <div class="cv-section">
 <h2 id="expositions-personnelles">Expositions personnelles</h2>
 <ul class="cv-list">
-<li><strong>2026</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Le Fil</a>, Zico House, Beyrouth (Liban)</span></li>
-<li><strong>2026</strong> <span>Huis Clos :<br>– Ville de Vincennes, avec Patricia Le Calvez<br>– Librairie Le Marque Page, Quintin</span></li>
-<li><strong>2026</strong> Le Goût de l’Eau, mairie de Binic-Étables-sur-Mer</li>
-<li><strong>2025</strong> Se nourrir des liens du vivant, Ploumagoar</li>
-<li><strong>2025</strong> All Migrants, mairie d'Hillion</li>
-<li><strong>2024</strong> <span>Huis Clos :<br>– Préfecture et pavillon des expositions temporaires de Saint-Brieuc<br>– Festival Bobine de femmes à Lanloup<br>– MJC de Bégard</span></li>
-<li><strong>2024</strong> <span>All migrants :<br>– Centre Culturel Le Grand Pré, Langueux<br>– Le Dôme - Centre Culturel, Saint-Avé<br>– <a class="highlight-link" href="https://limagequiparle.org" target="_blank" rel="noopener noreferrer">L'Image Qui Parle</a>, Paimpol</span></li>
-<li><strong>2024</strong> Cartes, Galerie de Binic-Étables-sur-Mer</li>
-<li><strong>2023</strong> <span>Huis Clos :<br>– La halle, Paimpol<br>– Festival Autour d'Elle, Plourivo<br>– <a class="highlight-link" href="https://www.uco.fr/uco/nos-campus/guingamp" target="_blank" rel="noopener noreferrer">UCO université</a>, Guingamp</span></li>
-<li><strong>2023</strong> The paradise to be regained, Espace Victor Hugo, Ploufragan</li>
-<li><strong>2022</strong> <span>All migrants, <a class="highlight-link" href="https://www.lapasserelle.info" target="_blank" rel="noopener noreferrer">La Passerelle, scène nationale</a>, Saint-Brieuc</span></li>
-<li><strong>2022</strong> Cartes, Médiathèque de Dinan</li>
-<li><strong>2022</strong> Camouflage Intérieur, Mikołajki (Pologne) / Jardin de la Villa Carmélie, Saint-Brieuc</li>
-<li><strong>2021</strong> Déconfinement, Bonjour Minuit, scène musiques actuelles, Saint-Brieuc</li>
-<li><strong>2021</strong> <span>Camouflage intérieur, <a class="highlight-link" href="https://domeuropy.olsztyn.pl/o-nas/dzialalnosc/" target="_blank" rel="noopener noreferrer">Centre Franco-Polonais</a>, Olsztyn (Pologne)</span></li>
-<li><strong>2019</strong> <span>Ferme de Kergonan, Champ d'expression, avec l'association <a class="highlight-link" href="https://www.letelegramme.fr/cotes-d-armor/le-moustoir-22340/span-classamorcetremargatspan-champ-dexpression-dernieres-visites-de-lexposition-ce-dimanche-3548344.php" target="_blank" rel="noopener noreferrer">la Fourmi-e</a>, Trémargat</span></li>
-<li><strong>2019</strong> <span><a class="highlight-link" href="https://h2-art.com" target="_blank" rel="noopener noreferrer">H2 espace d'art contemporain</a>, Cartes, Casablanca (Maroc)</span></li>
+<li><strong>2026</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer"><em>Le Fil</em></a>, Zico House, Beyrouth (Liban)</span></li>
+<li><strong>2026</strong> <span><em>Huis Clos</em> :<br>– Ville de Vincennes, avec Patricia Le Calvez<br>– Librairie Le Marque Page, Quintin</span></li>
+<li><strong>2026</strong> <em>Le Goût de l’Eau</em>, mairie de Binic-Étables-sur-Mer</li>
+<li><strong>2025</strong> <em>Se nourrir des liens du vivant</em>, Ploumagoar</li>
+<li><strong>2025</strong> <em>All Migrants</em>, mairie d'Hillion</li>
+<li><strong>2024</strong> <span><em>Huis Clos</em> :<br>– Préfecture et pavillon des expositions temporaires de Saint-Brieuc<br>– Festival Bobine de femmes à Lanloup<br>– MJC de Bégard</span></li>
+<li><strong>2024</strong> <span><em>All Migrants</em> :<br>– Centre Culturel Le Grand Pré, Langueux<br>– Le Dôme - Centre Culturel, Saint-Avé<br>– <a class="highlight-link" href="https://limagequiparle.org" target="_blank" rel="noopener noreferrer">L'Image Qui Parle</a>, Paimpol</span></li>
+<li><strong>2024</strong> <em>Cartes</em>, Galerie de Binic-Étables-sur-Mer</li>
+<li><strong>2023</strong> <span><em>Huis Clos</em> :<br>– La halle, Paimpol<br>– Festival Autour d'Elle, Plourivo<br>– <a class="highlight-link" href="https://www.uco.fr/uco/nos-campus/guingamp" target="_blank" rel="noopener noreferrer">UCO université</a>, Guingamp</span></li>
+<li><strong>2023</strong> <em>The paradise to be regained</em>, Espace Victor Hugo, Ploufragan</li>
+<li><strong>2022</strong> <span><em>All Migrants</em>, <a class="highlight-link" href="https://www.lapasserelle.info" target="_blank" rel="noopener noreferrer">La Passerelle, scène nationale</a>, Saint-Brieuc</span></li>
+<li><strong>2022</strong> <em>Cartes</em>, Médiathèque de Dinan</li>
+<li><strong>2022</strong> <em>Camouflage intérieur</em>, Mikołajki (Pologne) / Jardin de la Villa Carmélie, Saint-Brieuc</li>
+<li><strong>2021</strong> <em>Déconfinement</em>, Bonjour Minuit, scène musiques actuelles, Saint-Brieuc</li>
+<li><strong>2021</strong> <span><em>Camouflage intérieur</em>, <a class="highlight-link" href="https://domeuropy.olsztyn.pl/o-nas/dzialalnosc/" target="_blank" rel="noopener noreferrer">Centre Franco-Polonais</a>, Olsztyn (Pologne)</span></li>
+<li><strong>2019</strong> <span><em>Champ d'expression</em>, Ferme de Kergonan, avec l'association <a class="highlight-link" href="https://www.letelegramme.fr/cotes-d-armor/le-moustoir-22340/span-classamorcetremargatspan-champ-dexpression-dernieres-visites-de-lexposition-ce-dimanche-3548344.php" target="_blank" rel="noopener noreferrer">la Fourmi-e</a>, Trémargat</span></li>
+<li><strong>2019</strong> <span><em>Cartes</em>, <a class="highlight-link" href="https://h2-art.com" target="_blank" rel="noopener noreferrer">H2 espace d'art contemporain</a>, Casablanca (Maroc)</span></li>
 <li><strong>2019</strong> Espace Solidaire, Nantes</li>
 <li><strong>2019</strong> <span><a class="highlight-link" href="https://mslf.in/festival-archive/" target="_blank" rel="noopener noreferrer">Festival Sanatkada Lucknow</a>, soutenue par l'Institut Français de Delhi (Inde)</span></li>
 <li><strong>2018</strong> Prison de Saint-Brieuc</li>
@@ -69,11 +69,11 @@ image:
 <div class="cv-section">
 <h2>Expositions collectives</h2>
 <ul class="cv-list">
-<li><strong>2024</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a>, Señas en el Paisaje :<br>– <a class="highlight-link" href="https://ccbb.com.br/sao-paulo/" target="_blank" rel="noopener noreferrer">Centro Cultural do Banco do São Paulo</a> (Brésil)<br>– <a class="highlight-link" href="https://ccbb.com.br" target="_blank" rel="noopener noreferrer">Centro Cultural do Banco do Rio de Janeiro</a> (Brésil)</span></li>
-<li><strong>2023</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a> :<br>– Cuando la casa se quema, <a class="highlight-link" href="https://ccpe.org.ar/web/actividades/4571/" target="_blank" rel="noopener noreferrer">Centro Cultural Parque de España</a>, Santa Fé, Rosario (Argentine)<br>– Señas en el Paisaje, <a class="highlight-link" href="https://ccbb.com.br/brasilia/" target="_blank" rel="noopener noreferrer">Centro Cultural do Banco do Brasil</a>, Brasília (Brésil)</span></li>
-<li><strong>2022</strong> <span><a class="highlight-link" href="https://www.laartshow.com" target="_blank" rel="noopener noreferrer">LA Art Show</a> - ecopoetic of generic world, <a class="highlight-link" href="https://www.torranceartmuseum.com" target="_blank" rel="noopener noreferrer">Torrance Art Museum</a>, Los Angeles (USA), curaté par <a class="highlight-link" href="https://www.magazine.artconnect.com/curators/kisito-assangni" target="_blank" rel="noopener noreferrer">Kisito Assangni</a></span></li>
+<li><strong>2024</strong> <span><em>Señas en el Paisaje</em>, <a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a> :<br>– <a class="highlight-link" href="https://ccbb.com.br/sao-paulo/" target="_blank" rel="noopener noreferrer">Centro Cultural do Banco do São Paulo</a> (Brésil)<br>– <a class="highlight-link" href="https://ccbb.com.br" target="_blank" rel="noopener noreferrer">Centro Cultural do Banco do Rio de Janeiro</a> (Brésil)</span></li>
+<li><strong>2023</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a> :<br>– <em>Cuando la casa se quema</em>, <a class="highlight-link" href="https://ccpe.org.ar/web/actividades/4571/" target="_blank" rel="noopener noreferrer">Centro Cultural Parque de España</a>, Santa Fé, Rosario (Argentine)<br>– <em>Señas en el Paisaje</em>, <a class="highlight-link" href="https://ccbb.com.br/brasilia/" target="_blank" rel="noopener noreferrer">Centro Cultural do Banco do Brasil</a>, Brasília (Brésil)</span></li>
+<li><strong>2022</strong> <span><em>ecopoetic of generic world</em>, <a class="highlight-link" href="https://www.laartshow.com" target="_blank" rel="noopener noreferrer">LA Art Show</a>, <a class="highlight-link" href="https://www.torranceartmuseum.com" target="_blank" rel="noopener noreferrer">Torrance Art Museum</a>, Los Angeles (USA), curaté par <a class="highlight-link" href="https://www.magazine.artconnect.com/curators/kisito-assangni" target="_blank" rel="noopener noreferrer">Kisito Assangni</a></span></li>
 <li><strong>2021</strong> Photo Festival, Et après, Saint-Brieuc</li>
-<li><strong>2019</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a> :<br>– Out Door Digital Art Museum, Lima (Pérou)<br>– Out Door Digital Art Museum, Medellin (Colombie)<br>– Heroinas, <a class="highlight-link" href="https://en.wikipedia.org/wiki/Timoteo_Navarro_Museum_of_Art" target="_blank" rel="noopener noreferrer">Musée des beaux-arts Timoteo Navarro</a>, San Miguel de Tucumán (Argentine)</span></li>
+<li><strong>2019</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a> :<br>– Out Door Digital Art Museum, Lima (Pérou)<br>– Out Door Digital Art Museum, Medellin (Colombie)<br>– <em>Heroinas</em>, <a class="highlight-link" href="https://en.wikipedia.org/wiki/Timoteo_Navarro_Museum_of_Art" target="_blank" rel="noopener noreferrer">Musée des beaux-arts Timoteo Navarro</a>, San Miguel de Tucumán (Argentine)</span></li>
 <li><strong>2016</strong> Biennale des Jardins, Bastille, Paris 11e</li>
 <li><strong>2015</strong> Galerie Rue Française, Paris 1er</li>
 <li><strong>2010</strong> <span>Festival 360°, <a class="highlight-link" href="https://www.lapasserelle.info" target="_blank" rel="noopener noreferrer">La Passerelle scène nationale</a>, Saint-Brieuc</span></li>
