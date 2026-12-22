@@ -56,14 +56,14 @@ image:
 <li><strong>2021</strong> <span><em>Camouflage intérieur</em>, <a class="highlight-link" href="https://domeuropy.olsztyn.pl/o-nas/dzialalnosc/" target="_blank" rel="noopener noreferrer">Centre Franco-Polonais</a>, Olsztyn (Pologne)</span></li>
 <li><strong>2019</strong> <span><em>Champ d'expression</em>, Ferme de Kergonan, avec l'association <a class="highlight-link" href="https://www.letelegramme.fr/cotes-d-armor/le-moustoir-22340/span-classamorcetremargatspan-champ-dexpression-dernieres-visites-de-lexposition-ce-dimanche-3548344.php" target="_blank" rel="noopener noreferrer">la Fourmi-e</a>, Trémargat</span></li>
 <li><strong>2019</strong> <span><em>Cartes</em>, <a class="highlight-link" href="https://h2-art.com" target="_blank" rel="noopener noreferrer">H2 espace d'art contemporain</a>, Casablanca (Maroc)</span></li>
-<li><strong>2019</strong> Espace Solidaire, Nantes</li>
-<li><strong>2019</strong> <span><a class="highlight-link" href="https://mslf.in/festival-archive/" target="_blank" rel="noopener noreferrer">Festival Sanatkada Lucknow</a>, soutenue par l'Institut Français de Delhi (Inde)</span></li>
-<li><strong>2018</strong> Prison de Saint-Brieuc</li>
-<li><strong>2018</strong> <span><a class="highlight-link" href="https://universes.art/en/nafas/articles/2013/trankat-street/img/08" target="_blank" rel="noopener noreferrer">Villa Dar Ben Jelloun</a>, Institut Français, Tétouan (Maroc)</span></li>
-<li><strong>2017</strong> St Just in Roseland Church, St Mawes (Angleterre)</li>
-<li><strong>2017</strong> <span><a class="highlight-link" href="https://institutfrancais.pl/fr" target="_blank" rel="noopener noreferrer">Institut Français, Varsovie</a> (Pologne)</span></li>
-<li><strong>2017</strong> <span><a class="highlight-link" href="https://domeuropy.olsztyn.pl/o-nas/dzialalnosc/" target="_blank" rel="noopener noreferrer">Centre Franco-Polonais</a>, Olsztyn (Pologne)</span></li>
-<li><strong>2017</strong> ESPÉ (École Supérieure du Professorat et de l'Éducation), St-Brieuc</li>
+<li><strong>2019</strong> <span><em>Cartes</em>, Espace Solidaire, Nantes</span></li>
+<li><strong>2019</strong> <span><em>Rêve indien</em>, <a class="highlight-link" href="https://mslf.in/festival-archive/" target="_blank" rel="noopener noreferrer">Festival Sanatkada Lucknow</a>, soutenue par l'Institut Français de Delhi (Inde)</span></li>
+<li><strong>2018</strong> <span><em>Mars loco</em>, Prison de Saint-Brieuc</span></li>
+<li><strong>2018</strong> <span><em>Mars loco</em>, <a class="highlight-link" href="https://universes.art/en/nafas/articles/2013/trankat-street/img/08" target="_blank" rel="noopener noreferrer">Villa Dar Ben Jelloun</a>, Institut Français, Tétouan (Maroc)</span></li>
+<li><strong>2017</strong> <span><em>Cartes</em>, St Just in Roseland Church, St Mawes (Angleterre)</span></li>
+<li><strong>2017</strong> <span><em>Cartes</em>, <a class="highlight-link" href="https://institutfrancais.pl/fr" target="_blank" rel="noopener noreferrer">Institut Français, Varsovie</a> (Pologne)</span></li>
+<li><strong>2017</strong> <span><em>Cartes</em>, <a class="highlight-link" href="https://domeuropy.olsztyn.pl/o-nas/dzialalnosc/" target="_blank" rel="noopener noreferrer">Centre Franco-Polonais</a>, Olsztyn (Pologne)</span></li>
+<li><strong>2017</strong> <span><em>Dentelles</em>, ESPÉ (École Supérieure du Professorat et de l'Éducation), St-Brieuc</span></li>
 </ul>
 </div>
 <div class="cv-section">
@@ -72,12 +72,12 @@ image:
 <li><strong>2024</strong> <span><em>Señas en el Paisaje</em>, <a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a> :<br>– <a class="highlight-link" href="https://ccbb.com.br/sao-paulo/" target="_blank" rel="noopener noreferrer">Centro Cultural do Banco do São Paulo</a> (Brésil)<br>– <a class="highlight-link" href="https://ccbb.com.br" target="_blank" rel="noopener noreferrer">Centro Cultural do Banco do Rio de Janeiro</a> (Brésil)</span></li>
 <li><strong>2023</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a> :<br>– <em>Cuando la casa se quema</em>, <a class="highlight-link" href="https://ccpe.org.ar/web/actividades/4571/" target="_blank" rel="noopener noreferrer">Centro Cultural Parque de España</a>, Santa Fé, Rosario (Argentine)<br>– <em>Señas en el Paisaje</em>, <a class="highlight-link" href="https://ccbb.com.br/brasilia/" target="_blank" rel="noopener noreferrer">Centro Cultural do Banco do Brasil</a>, Brasília (Brésil)</span></li>
 <li><strong>2022</strong> <span><em>ecopoetic of generic world</em>, <a class="highlight-link" href="https://www.laartshow.com" target="_blank" rel="noopener noreferrer">LA Art Show</a>, <a class="highlight-link" href="https://www.torranceartmuseum.com" target="_blank" rel="noopener noreferrer">Torrance Art Museum</a>, Los Angeles (USA), curaté par <a class="highlight-link" href="https://www.magazine.artconnect.com/curators/kisito-assangni" target="_blank" rel="noopener noreferrer">Kisito Assangni</a></span></li>
-<li><strong>2021</strong> Photo Festival, Et après, Saint-Brieuc</li>
-<li><strong>2019</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a> :<br>– Out Door Digital Art Museum, Lima (Pérou)<br>– Out Door Digital Art Museum, Medellin (Colombie)<br>– <em>Heroinas</em>, <a class="highlight-link" href="https://en.wikipedia.org/wiki/Timoteo_Navarro_Museum_of_Art" target="_blank" rel="noopener noreferrer">Musée des beaux-arts Timoteo Navarro</a>, San Miguel de Tucumán (Argentine)</span></li>
-<li><strong>2016</strong> Biennale des Jardins, Bastille, Paris 11e</li>
-<li><strong>2015</strong> Galerie Rue Française, Paris 1er</li>
-<li><strong>2010</strong> <span>Festival 360°, <a class="highlight-link" href="https://www.lapasserelle.info" target="_blank" rel="noopener noreferrer">La Passerelle scène nationale</a>, Saint-Brieuc</span></li>
-<li><strong>2010</strong> <span><a class="highlight-link" href="https://www.musee-marine.fr/nos-musees/paris.html" target="_blank" rel="noopener noreferrer">Musée de la Marine</a>, 41e Biennale, Palais de Chaillot, Paris 16e</span></li>
+<li><strong>2021</strong> <span><em>Et après</em>, Photo Festival, Saint-Brieuc</span></li>
+<li><strong>2019</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a> :<br>– <em>Out Door Digital Museum</em>, Lima (Pérou)<br>– <em>Out Door Digital Museum</em>, Medellin (Colombie)<br>– <em>Heroinas</em>, <a class="highlight-link" href="https://en.wikipedia.org/wiki/Timoteo_Navarro_Museum_of_Art" target="_blank" rel="noopener noreferrer">Musée des beaux-arts Timoteo Navarro</a>, San Miguel de Tucumán (Argentine)</span></li>
+<li><strong>2016</strong> <span><em>Tente</em>, Biennale des Jardins, Bastille, Paris 11e</span></li>
+<li><strong>2015</strong> <span><em>Dans quelle vie tu monde(s) ?</em>, Galerie Rue Française, Paris 1er</span></li>
+<li><strong>2010</strong> <span><em>Festival 360°</em>, <a class="highlight-link" href="https://www.lapasserelle.info" target="_blank" rel="noopener noreferrer">La Passerelle scène nationale</a>, Saint-Brieuc</span></li>
+<li><strong>2010</strong> <span><em>41e Biennale</em>, <a class="highlight-link" href="https://www.musee-marine.fr/nos-musees/paris.html" target="_blank" rel="noopener noreferrer">Musée de la Marine</a>, Palais de Chaillot, Paris 16e</span></li>
 </ul>
 </div>
 <div class="cv-section">
