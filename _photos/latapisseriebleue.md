@@ -36,6 +36,9 @@ schema:
                 </p>
 <p><strong>Genre :</strong> court-métrage, essai cinématographique, drame<br><strong>Durée :</strong> 10 min 30</p>
 </div>
+<div class="text-block project-section">
+<h2>Bande-annonce</h2>
+</div>
 <div class="project-image-full">
 <video src="/videos/latapisseriebleue_bande_annonce.mp4" poster="/images/tapisseriebleue_titre.jpg" controls playsinline preload="none" width="848" height="464" style="width:100%;height:auto;" aria-label="Bande-annonce de La Tapisserie Bleue"></video>
 </div>
