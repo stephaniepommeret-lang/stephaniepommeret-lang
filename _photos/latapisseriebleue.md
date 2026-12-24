@@ -67,7 +67,7 @@ schema:
 <p>
                     La performance dansée est réalisée en partenariat avec Grégoire &amp; Co - LE LIEU, à Guingamp.
                 </p>
-<h2>Projections</h2>
+<h2 style="margin-top: 4rem;">Projections</h2>
 <p>
                     <a class="highlight-link" href="https://www.bobinesdefemme.com/" target="_blank" rel="noopener noreferrer">Festival Bobines de Femme</a>, Lanloup<br>
                     Département des Côtes-d’Armor<br>

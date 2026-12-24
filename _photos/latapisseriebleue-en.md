@@ -66,7 +66,7 @@ schema:
     <p>
         The dance performance is created in partnership with Grégoire &amp; Co - LE LIEU, in Guingamp.
     </p>
-    <h2>Screenings</h2>
+    <h2 style="margin-top: 4rem;">Screenings</h2>
     <p>
         <a class="highlight-link" href="https://www.bobinesdefemme.com/" target="_blank" rel="noopener noreferrer">Bobines de Femme Festival</a>, Lanloup<br>
         Côtes-d’Armor Department<br>
