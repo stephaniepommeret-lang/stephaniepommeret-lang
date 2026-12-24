@@ -25,7 +25,7 @@ image:
 
 <div class="project-image-full cv-portrait">
 {% include image.html path="/images/portrait-stephanie-pommeret.avif" alt="Stéphanie Pommeret allumant une carte du monde composée de lampes à huile, Lucknow" priority=true sizes="(max-width: 666px) 90vw, 600px" %}
-<p class="caption">Festival Sanatkada, Lucknow, Inde, 2019.</p>
+<p class="caption">Performance au Festival Sanatkada, Lucknow, Inde, 2019.</p>
 </div>
 </section>
 <section class="cv-content">
