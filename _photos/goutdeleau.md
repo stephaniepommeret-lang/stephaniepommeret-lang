@@ -62,6 +62,9 @@ schema:
 {% include image.html path="/images/goutdeleau_2.avif" alt="Œil en gros plan, superposé à de la végétation" %}
 </div>
 <div class="text-block spaced">
+<p>À lire : <a class="highlight-link" href="https://www.tk-21.com/Le-Gout-de-l-eau" target="_blank" rel="noopener noreferrer"><em>Le Goût de l’Eau</em>, dans la revue TK-21</a> (août 2026).</p>
+</div>
+<div class="text-block spaced">
 <p style="font-style: italic;">
                     Cette création a été soutenue par la Ville de Binic-Étables-sur-Mer, dans le cadre de sa
                     programmation culturelle, lors d'une résidence artistique à « La Galerie ».

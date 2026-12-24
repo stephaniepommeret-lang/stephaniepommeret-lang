@@ -60,6 +60,9 @@ schema:
     {% include image.html path="/images/goutdeleau_2.avif" alt="Close-up of an eye superimposed on vegetation" %}
 </div>
 <div class="text-block spaced">
+<p>Read: <a class="highlight-link" href="https://www.tk-21.com/Le-Gout-de-l-eau" target="_blank" rel="noopener noreferrer"><em>Le Goût de l’Eau</em>, in the journal TK-21</a> (August 2026, in French).</p>
+</div>
+<div class="text-block spaced">
     <p style="font-style: italic;">
         This creation was supported by the town of Binic-Étables-sur-Mer, as part of its cultural programme,
         during an artistic residency at « La Galerie ».

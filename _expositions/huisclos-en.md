@@ -91,6 +91,9 @@ schema:
 <div style="text-align: center; margin: 3rem 0;">
     <a href="https://soundcloud.com/limage-qui-parle/podcat-huis-clos?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing" target="_blank" rel="noopener noreferrer" class="podcast-cta">Listen to the podcast</a>
 </div>
+<div class="text-block spaced">
+<p>Read: <a class="highlight-link" href="https://www.tk-21.com/Huis-Clos" target="_blank" rel="noopener noreferrer"><em>Huis Clos</em>, in the journal TK-21</a> (November 2026, in French).</p>
+</div>
 <div class="credits">
     <p><strong>Credits:</strong></p>
     <p>Project initiated and accompanied by Patricia Le Calvez from <a class="highlight-link" href="https://limagequiparle.org/" target="_blank" rel="noopener noreferrer">L’image qui Parle</a>.</p>

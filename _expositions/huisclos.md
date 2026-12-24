@@ -102,6 +102,9 @@ schema:
 <div style="text-align: center; margin: 3rem 0;">
     <a href="https://soundcloud.com/limage-qui-parle/podcat-huis-clos?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing" target="_blank" rel="noopener noreferrer" class="podcast-cta">Écouter le podcast sonore</a>
 </div>
+<div class="text-block spaced">
+<p>À lire : <a class="highlight-link" href="https://www.tk-21.com/Huis-Clos" target="_blank" rel="noopener noreferrer"><em>Huis Clos</em>, dans la revue TK-21</a> (novembre 2026).</p>
+</div>
 <div class="credits">
     <p><strong>Crédits :</strong></p>
     <p>Projet initié et accompagné par Patricia Le Calvez de <a class="highlight-link" href="https://limagequiparle.org/" target="_blank" rel="noopener noreferrer">L’image qui Parle</a>.</p>
