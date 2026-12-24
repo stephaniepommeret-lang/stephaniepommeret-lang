@@ -3,6 +3,7 @@ layout: page
 title: Artiste plasticienne, photographe et poétesse à Saint-Brieuc
 seo_title: "Artiste plasticienne à Saint-Brieuc — écopoésie, installation, broderie et textile, photographie"
 hero_image: /images/home-hero.avif
+hero_caption: "Flying carpet, Villa Dar Ben Jelloun, Institut français de Tétouan, Maroc."
 lang: fr
 translation_key: home
 permalink: /

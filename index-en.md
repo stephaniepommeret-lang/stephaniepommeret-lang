@@ -3,6 +3,7 @@ layout: page
 title: Visual artist, photographer and poet in Saint-Brieuc
 seo_title: "Visual artist in Saint-Brieuc — ecopoetry, installation, embroidery and textile, photography"
 hero_image: /images/home-hero.avif
+hero_caption: "Flying carpet, Villa Dar Ben Jelloun, Institut français de Tétouan, Morocco."
 lang: en
 translation_key: home
 permalink: /en/
