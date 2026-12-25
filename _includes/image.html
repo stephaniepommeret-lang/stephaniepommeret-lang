@@ -11,7 +11,7 @@
     {%- assign full_alt = include.alt | append: " — " | append: page.title | append: ", Stéphanie Pommeret" -%}
   {%- endunless -%}
 {%- endif -%}
-<img src="{{ include.path | relative_url }}" alt="{{ full_alt | escape }}"
+{% if include.caption %}<figure class="gallery-item">{% endif %}<img src="{{ include.path | relative_url }}" alt="{{ full_alt | escape }}"
     {%- if asset %} width="{{ asset.width }}" height="{{ asset.height }}"{% endif %}
     {%- if asset.srcset %}
     {%- assign image_width = asset.width | at_most: 800 -%}
@@ -25,4 +25,4 @@
     sizes="{{ include.sizes | default: image_sizes }}"
     {%- endif %}
     {%- if include.style %} style="{{ include.style }}"{% endif %}
-    {% if include.priority %}fetchpriority="high"{% else %}loading="lazy" decoding="async"{% endif %}>
+    {% if include.priority %}fetchpriority="high"{% else %}loading="lazy" decoding="async"{% endif %}>{% if include.caption %}<figcaption class="caption">{{ include.caption }}</figcaption></figure>{% endif %}

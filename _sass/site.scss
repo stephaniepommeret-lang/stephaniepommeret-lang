@@ -613,6 +613,24 @@ main {
     height: auto;
 }
 
+.gallery-item {
+    max-width: 100%;
+    margin: 0;
+}
+
+.gallery-item img {
+    margin-inline: auto;
+}
+
+.gallery-item .caption {
+    text-align: center;
+}
+
+/* Place pour les puces sous la légende. */
+.gallery.swiper:has(.gallery-item) {
+    padding-bottom: 2.75rem;
+}
+
 .swiper-button-next,
 .swiper-button-prev {
     border: 0;

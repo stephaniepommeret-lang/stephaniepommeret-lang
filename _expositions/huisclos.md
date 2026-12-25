@@ -2,16 +2,17 @@
 layout: project
 title: "Huis Clos"
 main_image: /images/huisclos_affiche.webp
+main_image_caption: "Recueil de poésie et de photographie paru aux éditions Goater, 2023."
 lang: fr
 translation_key: huisclos
 description: "Huis Clos, projet de Stéphanie Pommeret et de L'Image qui parle, rend visibles des témoignages de femmes par la poésie, la photographie, le son et la danse."
 locale: fr_FR
-main_image_alt: "Affiche de Huis Clos : corps de femme recouvert de projections bleues"
+main_image_alt: "Couverture du recueil Huis Clos suivi de La Tapisserie Bleue : corps de femme recouvert de projections bleues"
 image:
   path: /images/huisclos_affiche.jpg
   width: 483
   height: 720
-  alt: "Affiche de Huis Clos : corps de femme recouvert de projections bleues"
+  alt: "Couverture du recueil Huis Clos suivi de La Tapisserie Bleue : corps de femme recouvert de projections bleues"
 schema:
   type: VisualArtwork
   artform: "Installation pluridisciplinaire"
@@ -67,7 +68,7 @@ schema:
 </div>
 <div class="project-image-full">
     {% include image.html path="/images/huisclos_1.avif" alt="Photographie et textes accrochés devant une fenêtre" %}
-    <p class="caption">collage en extérieur dans l’espace public</p>
+    <p class="caption">Affichage dans les rues.</p>
 </div>
 <div class="quote">
     « Ces paroles, ces rencontres avec des femmes victimes nourrissent mon travail, c’est ma matière
@@ -76,13 +77,13 @@ schema:
     l’art, j’ai trouvé un moyen d’extérioriser ma pensée et faire remonter le refoulé à la surface. »
 </div>
 <div class="gallery">
-    {% include image.html path="/images/huisclos_2.avif" alt="Photographies de Huis Clos accrochées en façade" %}
-    {% include image.html path="/images/huisclos_3.avif" alt="Des passants devant les photographies de Huis Clos en extérieur" %}
-    {% include image.html path="/images/huisclos_4.avif" alt="Projection bleue sur un mur, au-dessus de deux silhouettes" %}
-    {% include image.html path="/images/huisclos_5.avif" alt="Vêtement sombre suspendu dans un halo de lumière" %}
-    {% include image.html path="/images/huisclos_8.avif" alt="Robes suspendues dans une salle d’exposition plongée dans la pénombre" %}
-    {% include image.html path="/images/huisclos_6.avif" alt="Petits objets rouges et blancs éparpillés sur un sol sombre" %}
-    {% include image.html path="/images/huisclos_7.avif" alt="Photographies éclairées le long d’un mur, de nuit" %}
+    {% include image.html path="/images/huisclos_2.avif" alt="Photographies de Huis Clos accrochées en façade" caption="Affichage dans les rues." %}
+    {% include image.html path="/images/huisclos_3.avif" alt="Des passants devant les photographies de Huis Clos en extérieur" caption="Affichage dans les rues." %}
+    {% include image.html path="/images/huisclos_4.avif" alt="Projection bleue sur un mur, au-dessus de deux silhouettes" caption="Musée d’Art et d’Histoire de Saint-Brieuc." %}
+    {% include image.html path="/images/huisclos_5.avif" alt="Vêtement sombre suspendu dans un halo de lumière" caption="Musée d’Art et d’Histoire de Saint-Brieuc." %}
+    {% include image.html path="/images/huisclos_8.avif" alt="Robes suspendues dans une salle d’exposition plongée dans la pénombre" caption="Musée d’Art et d’Histoire de Saint-Brieuc." %}
+    {% include image.html path="/images/huisclos_6.avif" alt="Petits objets rouges et blancs éparpillés sur un sol sombre" caption="Musée d’Art et d’Histoire de Saint-Brieuc." %}
+    {% include image.html path="/images/huisclos_7.avif" alt="Photographies éclairées le long d’un mur, de nuit" caption="Panneaux sur les grilles de la Préfecture, Saint-Brieuc, 2024." %}
 </div>
 <div class="text-block">
     <p>

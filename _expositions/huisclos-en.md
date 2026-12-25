@@ -2,16 +2,17 @@
 layout: project
 title: "Huis Clos (No Way Out)"
 main_image: /images/huisclos_affiche.webp
+main_image_caption: "Collection of poetry and photography published by Goater, 2023."
 lang: en
 translation_key: huisclos
 description: "Huis Clos, a project by Stéphanie Pommeret and L'Image qui parle, makes women's testimonies visible through poetry, photography, sound and dance."
 locale: en_GB
-main_image_alt: "Poster for Huis Clos: a woman's body covered with blue projections"
+main_image_alt: "Cover of the book Huis Clos suivi de La Tapisserie Bleue: a woman’s body covered in blue projections"
 image:
   path: /images/huisclos_affiche.jpg
   width: 483
   height: 720
-  alt: "Poster for Huis Clos: a woman's body covered with blue projections"
+  alt: "Cover of the book Huis Clos suivi de La Tapisserie Bleue: a woman’s body covered in blue projections"
 schema:
   type: VisualArtwork
   artform: "Multidisciplinary installation"
@@ -61,19 +62,19 @@ schema:
 </div>
 <div class="project-image-full">
     {% include image.html path="/images/huisclos_1.avif" alt="Photograph and texts displayed in front of a window" %}
-    <p class="caption">collage outdoors in public space</p>
+    <p class="caption">Posters displayed in the streets.</p>
 </div>
 <div class="quote">
     « These words, these meetings with women victims nourish my work, it is my raw material. From this harvest of words, I take snippets. I rework these stories through the artistic prism. I wish to act at my level as an artist, to give voice to women victims. With art, I found a way to externalize my thoughts and bring the repressed to the surface. »
 </div>
 <div class="gallery">
-    {% include image.html path="/images/huisclos_2.avif" alt="Huis Clos photographs displayed on a building façade" %}
-    {% include image.html path="/images/huisclos_3.avif" alt="Passers-by in front of the outdoor Huis Clos display" %}
-    {% include image.html path="/images/huisclos_4.avif" alt="Blue projection on a wall above two figures" %}
-    {% include image.html path="/images/huisclos_5.avif" alt="Dark garment hanging in a pool of light" %}
-    {% include image.html path="/images/huisclos_8.avif" alt="Dresses hanging in a darkened exhibition hall" %}
-    {% include image.html path="/images/huisclos_6.avif" alt="Small red and white objects scattered on a dark floor" %}
-    {% include image.html path="/images/huisclos_7.avif" alt="Illuminated photographs along a wall at night" %}
+    {% include image.html path="/images/huisclos_2.avif" alt="Huis Clos photographs displayed on a building façade" caption="Posters displayed in the streets." %}
+    {% include image.html path="/images/huisclos_3.avif" alt="Passers-by in front of the outdoor Huis Clos display" caption="Posters displayed in the streets." %}
+    {% include image.html path="/images/huisclos_4.avif" alt="Blue projection on a wall above two figures" caption="Museum of Art and History, Saint-Brieuc." %}
+    {% include image.html path="/images/huisclos_5.avif" alt="Dark garment hanging in a pool of light" caption="Museum of Art and History, Saint-Brieuc." %}
+    {% include image.html path="/images/huisclos_8.avif" alt="Dresses hanging in a darkened exhibition hall" caption="Museum of Art and History, Saint-Brieuc." %}
+    {% include image.html path="/images/huisclos_6.avif" alt="Small red and white objects scattered on a dark floor" caption="Museum of Art and History, Saint-Brieuc." %}
+    {% include image.html path="/images/huisclos_7.avif" alt="Illuminated photographs along a wall at night" caption="Panels on the railings of the Prefecture, Saint-Brieuc, 2024." %}
 </div>
 <div class="text-block">
     <p>

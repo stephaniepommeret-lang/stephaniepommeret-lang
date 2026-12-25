@@ -82,9 +82,9 @@ function initGalleries(galleryContainers) {
     };
 
     galleryContainers.forEach(container => {
-        // Seules les images deviennent des diapositives ; les autres enfants
+        // Seules les images (avec ou sans légende) deviennent des diapositives ; les autres enfants
         // éventuels restent en place, après le carrousel.
-        const images = Array.from(container.children).filter(child => child.tagName === 'IMG');
+        const images = Array.from(container.children).filter(child => child.tagName === 'IMG' || child.matches('figure.gallery-item'));
         if (images.length === 0) return;
 
         container.classList.add('swiper');
@@ -151,7 +151,8 @@ function initGalleries(galleryContainers) {
 
         // Les images chargées en différé ajustent la hauteur du carrousel à leur arrivée,
         // pour qu'aucune galerie ne reste à hauteur nulle.
-        images.forEach(img => {
+        images.forEach(item => {
+            const img = item.tagName === 'IMG' ? item : item.querySelector('img');
             if (!img.complete) img.addEventListener('load', () => swiper.updateAutoHeight(0), { once: true });
         });
 
