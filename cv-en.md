@@ -111,6 +111,7 @@ image:
             <li><strong>2022</strong> <span>Acadie-Ressac, Set design for <a class="highlight-link" href="https://recherche.artcena.fr/personnes/6704024d647f4_pauline-guillerm" target="_blank" rel="noopener noreferrer">Pauline Guillerm</a>'s show, author and actress</span></li>
             <li><strong>2022</strong> <span>Inhabiting the landscapes, video creation with <a class="highlight-link" href="https://recherche.artcena.fr/personnes/6704024d647f4_pauline-guillerm" target="_blank" rel="noopener noreferrer">Pauline Guillerm</a></span></li>
             <li><strong>2022</strong> <span>Anjela, Set design for <a class="highlight-link" href="https://recherche.artcena.fr/personnes/6704024d647f4_pauline-guillerm" target="_blank" rel="noopener noreferrer">Pauline Guillerm</a>'s show</span></li>
+            <li><strong>2019</strong> Workshop with the Academy of Fine Arts of Olsztyn (Poland)</li>
             <li><strong>2018</strong> <span>Map, installation and performance, <a class="highlight-link" href="https://www.letelegramme.fr/cotes-d-armor/saint-brieuc-22000/une-carte-du-monde-vivante-au-musee-3326036.php" target="_blank" rel="noopener noreferrer">Museum of Art and History of Saint-Brieuc</a></span></li>
             <li><strong>2018</strong> Lace, video creation</li>
             <li><strong>2016</strong> Silks, creation with Séverine Gouret dancer and choreographer</li>

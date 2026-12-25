@@ -112,6 +112,7 @@ image:
                         comédienne</span></li>
 <li><strong>2022</strong> <span>Habiter les paysages, création vidéo avec <a class="highlight-link" href="https://recherche.artcena.fr/personnes/6704024d647f4_pauline-guillerm" target="_blank" rel="noopener noreferrer">Pauline Guillerm</a></span></li>
 <li><strong>2022</strong> <span>Anjela, Scénographie du spectacle de <a class="highlight-link" href="https://recherche.artcena.fr/personnes/6704024d647f4_pauline-guillerm" target="_blank" rel="noopener noreferrer">Pauline Guillerm</a></span></li>
+<li><strong>2019</strong> Workshop avec l’Académie des Beaux-Arts d’Olsztyn (Pologne)</li>
 <li><strong>2018</strong> <span>Carte, installation et performance, <a class="highlight-link" href="https://www.letelegramme.fr/cotes-d-armor/saint-brieuc-22000/une-carte-du-monde-vivante-au-musee-3326036.php" target="_blank" rel="noopener noreferrer">Musée d'Art et d'Histoire de
                         Saint-Brieuc</a></span></li>
 <li><strong>2018</strong> Dentelles, création vidéo</li>
