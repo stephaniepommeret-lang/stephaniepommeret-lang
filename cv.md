@@ -80,7 +80,6 @@ image:
 <h2 id="residences">Résidences</h2>
 <ul class="cv-list">
 <li><strong>2026</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Zico House</a>, avec le soutien d’<a class="highlight-link" href="https://www.artemed.net/fr/" target="_blank" rel="noopener noreferrer">Artemed</a>, Beyrouth (Liban)</span></li>
-<li><strong>2026</strong> Le Goût de l’Eau, mairie de Binic-Étables-sur-Mer</li>
 <li><strong>2025</strong> Ploumexpo, Ploumagoar</li>
 <li><strong>2024</strong> <span><a class="highlight-link" href="https://www.petit-echo-mode.fr" target="_blank" rel="noopener noreferrer">Le Petit Écho de la Mode</a>, archives, Châtelaudren-Plouagat</span></li>
 <li><strong>2023</strong> Raconte-moi ton monde, projet avec le Résia, soutenue par la Fondation de
@@ -110,12 +109,10 @@ image:
                         danseuse et chorégraphe</li>
 <li><strong>2022</strong> <span>Acadie-Ressac, Scénographie du spectacle de <a class="highlight-link" href="https://recherche.artcena.fr/personnes/6704024d647f4_pauline-guillerm" target="_blank" rel="noopener noreferrer">Pauline Guillerm</a>, autrice et
                         comédienne</span></li>
-<li><strong>2022</strong> <span>Habiter les paysages, création vidéo avec <a class="highlight-link" href="https://recherche.artcena.fr/personnes/6704024d647f4_pauline-guillerm" target="_blank" rel="noopener noreferrer">Pauline Guillerm</a></span></li>
 <li><strong>2022</strong> <span>Anjela, Scénographie du spectacle de <a class="highlight-link" href="https://recherche.artcena.fr/personnes/6704024d647f4_pauline-guillerm" target="_blank" rel="noopener noreferrer">Pauline Guillerm</a></span></li>
 <li><strong>2019</strong> Workshop avec l’Académie des Beaux-Arts d’Olsztyn (Pologne)</li>
 <li><strong>2018</strong> <span>Carte, installation et performance, <a class="highlight-link" href="https://www.letelegramme.fr/cotes-d-armor/saint-brieuc-22000/une-carte-du-monde-vivante-au-musee-3326036.php" target="_blank" rel="noopener noreferrer">Musée d'Art et d'Histoire de
                         Saint-Brieuc</a></span></li>
-<li><strong>2018</strong> Dentelles, création vidéo</li>
 <li><strong>2016</strong> Soies, création avec Séverine Gouret danseuse et chorégraphe</li>
 </ul>
 </div>
@@ -126,9 +123,7 @@ image:
 <li><strong>2026</strong> <span><a class="highlight-link" href="https://www.tk-21.com/Le-Gout-de-l-eau" target="_blank" rel="noopener noreferrer">Le Goût de l'Eau</a> (article), TK21 (août)</span></li>
 <li><strong>2023</strong> <span><a class="highlight-link" href="http://www.editions-goater.org/livre/huis-clos-suivi-de-la-tapisserie-bleue/" target="_blank" rel="noopener noreferrer">Huis clos suivi de Tapisserie bleue</a>, aux éditions Goater</span></li>
 <li><strong>2023</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a> (South America)</span></li>
-<li><strong>2022</strong> <span><a class="highlight-link" href="https://www.laartshow.com" target="_blank" rel="noopener noreferrer">LA Art Show</a>, Los Angeles (USA)</span></li>
 <li><strong>2019</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a> (South America)</span></li>
-<li><strong>2010</strong> <span><a class="highlight-link" href="https://www.musee-marine.fr/nos-musees/paris.html" target="_blank" rel="noopener noreferrer">Musée de la Marine</a>, Paris</span></li>
 <li><strong>2009</strong> Le regard des autres, 4e Biennale d'Art Contemporain, St-Brieuc</li>
 </ul>
 </div>

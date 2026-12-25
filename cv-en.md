@@ -84,7 +84,6 @@ image:
         <h2>Residencies</h2>
         <ul class="cv-list">
             <li><strong>2026</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Zico House</a>, supported by <a class="highlight-link" href="https://www.artemed.net/fr/" target="_blank" rel="noopener noreferrer">Artemed</a>, Beirut (Lebanon)</span></li>
-            <li><strong>2026</strong> Le Goût de l’Eau, Town Hall of Binic-Étables-sur-Mer</li>
             <li><strong>2025</strong> Ploumexpo, Ploumagoar</li>
             <li><strong>2024</strong> <span><a class="highlight-link" href="https://www.petit-echo-mode.fr" target="_blank" rel="noopener noreferrer">Le Petit Écho de la Mode</a>, archives, Châtelaudren-Plouagat</span></li>
             <li><strong>2023</strong> Tell me your world, project with Le Résia, supported by the Foundation of France</li>
@@ -109,11 +108,9 @@ image:
         <ul class="cv-list">
             <li><strong>2023</strong> Thorns Performance, with Pierre Stéphan musician and Pauline Sol Dourdin dancer and choreographer</li>
             <li><strong>2022</strong> <span>Acadie-Ressac, Set design for <a class="highlight-link" href="https://recherche.artcena.fr/personnes/6704024d647f4_pauline-guillerm" target="_blank" rel="noopener noreferrer">Pauline Guillerm</a>'s show, author and actress</span></li>
-            <li><strong>2022</strong> <span>Inhabiting the landscapes, video creation with <a class="highlight-link" href="https://recherche.artcena.fr/personnes/6704024d647f4_pauline-guillerm" target="_blank" rel="noopener noreferrer">Pauline Guillerm</a></span></li>
             <li><strong>2022</strong> <span>Anjela, Set design for <a class="highlight-link" href="https://recherche.artcena.fr/personnes/6704024d647f4_pauline-guillerm" target="_blank" rel="noopener noreferrer">Pauline Guillerm</a>'s show</span></li>
             <li><strong>2019</strong> Workshop with the Academy of Fine Arts of Olsztyn (Poland)</li>
             <li><strong>2018</strong> <span>Map, installation and performance, <a class="highlight-link" href="https://www.letelegramme.fr/cotes-d-armor/saint-brieuc-22000/une-carte-du-monde-vivante-au-musee-3326036.php" target="_blank" rel="noopener noreferrer">Museum of Art and History of Saint-Brieuc</a></span></li>
-            <li><strong>2018</strong> Lace, video creation</li>
             <li><strong>2016</strong> Silks, creation with Séverine Gouret dancer and choreographer</li>
         </ul>
     </div>
@@ -125,9 +122,7 @@ image:
             <li><strong>2026</strong> <span><a class="highlight-link" href="https://www.tk-21.com/Le-Gout-de-l-eau" target="_blank" rel="noopener noreferrer">Le Goût de l'Eau</a> (article), TK21 (August)</span></li>
             <li><strong>2023</strong> <span><a class="highlight-link" href="http://www.editions-goater.org/livre/huis-clos-suivi-de-la-tapisserie-bleue/" target="_blank" rel="noopener noreferrer">Huis clos followed by Tapisserie bleue</a>, Goater editions</span></li>
             <li><strong>2023</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a> (South America)</span></li>
-            <li><strong>2022</strong> <span><a class="highlight-link" href="https://www.laartshow.com" target="_blank" rel="noopener noreferrer">LA Art Show</a>, Los Angeles (USA)</span></li>
             <li><strong>2019</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a> (South America)</span></li>
-            <li><strong>2010</strong> <span><a class="highlight-link" href="https://www.musee-marine.fr/nos-musees/paris.html" target="_blank" rel="noopener noreferrer">Navy Museum</a>, Paris</span></li>
             <li><strong>2009</strong> The Gaze of Others, 4th Contemporary Art Biennale, St-Brieuc</li>
         </ul>
     </div>
