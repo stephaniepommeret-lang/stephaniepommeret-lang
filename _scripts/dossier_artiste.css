@@ -36,12 +36,12 @@ h1, h2, blockquote { font-family: 'Playfair Display', serif; font-weight: 400; }
 .project .ptext p + p { margin-top: 2.5mm; }
 .project .more { margin-top: 4mm; font-size: 8.5pt; color: #777; }
 
-.cv { font-size: 9.5pt; line-height: 1.4; }
+.cv { font-size: 9.2pt; line-height: 1.35; }
 .cv .cvtitle { font-size: 20pt; margin-bottom: 6mm; }
-.cv .cv-section { margin-bottom: 5mm; }
+.cv .cv-section { margin-bottom: 4mm; }
 .cv .cv-section h2 { font-size: 12.5pt; border-bottom: 1px solid #ccc; padding-bottom: 1.5mm; margin-bottom: 2.5mm; break-after: avoid; }
 .cv .cv-list { list-style: none; }
-.cv .cv-list li { display: grid; grid-template-columns: 13mm 1fr; column-gap: 3mm; margin-bottom: 1.5mm; break-inside: avoid; }
+.cv .cv-list li { display: grid; grid-template-columns: 13mm 1fr; column-gap: 3mm; margin-bottom: 1.1mm; break-inside: avoid; }
 
 .contact { padding-top: 90mm; text-align: center; font-size: 12pt; }
 .contact h2 { font-size: 20pt; margin-bottom: 8mm; }
