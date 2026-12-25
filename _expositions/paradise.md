@@ -1,11 +1,11 @@
 ---
 layout: project
-title: "« The paradise (to be) regained* »"
+title: "« The Paradise to be regained* »"
 subtitle: "* Le paradis à reconquérir"
 main_image: /images/paradise.avif
 lang: fr
 translation_key: paradise
-description: "The paradise (to be) regained, recherche de Stéphanie Pommeret en Côtes-d'Armor avec des producteurs bio, interroge notre rapport au vivant."
+description: "The Paradise to be regained, recherche de Stéphanie Pommeret en Côtes-d'Armor avec des producteurs bio, interroge notre rapport au vivant."
 locale: fr_FR
 main_image_alt: "Empilement de formes en céramique dans un sous-bois de mousse et de feuillage"
 image:
@@ -24,7 +24,7 @@ schema:
     - "Monde sauvage"
   events:
     - type: ExhibitionEvent
-      name: "The paradise to be regained"
+      name: "The Paradise to be regained"
       location: "Espace Victor Hugo, Ploufragan"
       start_date: "2023"
 ---

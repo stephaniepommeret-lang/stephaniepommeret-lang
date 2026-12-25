@@ -1059,3 +1059,58 @@ footer {
     color: #777;
     margin-top: var(--space-md, 1.5rem);
 }
+
+/* Projets récents en page d'accueil. */
+.home-projects {
+    margin-top: 4rem;
+}
+
+.home-projects h2 {
+    margin-bottom: 1.5rem;
+}
+
+.home-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem 1.25rem;
+}
+
+.home-card {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+.home-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    margin-bottom: 0.65rem;
+}
+
+.home-card-title,
+.home-card-kind {
+    display: block;
+}
+
+.home-card-title {
+    font-style: italic;
+}
+
+.home-card-kind {
+    color: var(--muted-color);
+    font-size: 0.8125rem;
+}
+
+.home-card:hover .home-card-title,
+.home-card:focus-visible .home-card-title {
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .home-grid {
+        grid-template-columns: 1fr;
+    }
+}

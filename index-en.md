@@ -32,3 +32,29 @@ image:
     Curator
     </p>
 </div>
+
+<section class="home-projects" aria-labelledby="projets-recents">
+<h2 id="projets-recents">Recent projects</h2>
+<div class="home-grid">
+<a class="home-card" href="/expositions/huisclos-en">
+{% include image.html path="/images/huisclos_8.avif" alt="Dresses hanging in a darkened exhibition room" sizes="(max-width: 768px) 90vw, 390px" %}
+<span class="home-card-title">Huis Clos (No Way Out)</span>
+<span class="home-card-kind">Installation, photography, poetry</span>
+</a>
+<a class="home-card" href="/residences/beyrouth-en">
+{% include image.html path="/images/beyrouth_lefil_salle.avif" alt="Le Fil exhibition room at Zico House, embroidered jacket and video projection" sizes="(max-width: 768px) 90vw, 390px" %}
+<span class="home-card-title">Le Fil</span>
+<span class="home-card-kind">Exhibition, Beirut</span>
+</a>
+<a class="home-card" href="/photos/goutdeleau-en">
+{% include image.html path="/images/goutdeleau_main.avif" alt="Double exposure of a reclining female body and red seaweed" sizes="(max-width: 768px) 90vw, 390px" %}
+<span class="home-card-title">Le Goût de l'Eau (The Taste of Water)</span>
+<span class="home-card-kind">Photographic series</span>
+</a>
+<a class="home-card" href="/courtmetrage/latapisseriebleue-en">
+{% include image.html path="/images/tapisseriebleue_titre.avif" alt="Title of the short film over pink flowers" sizes="(max-width: 768px) 90vw, 390px" %}
+<span class="home-card-title">La Tapisserie Bleue</span>
+<span class="home-card-kind">Short film</span>
+</a>
+</div>
+</section>

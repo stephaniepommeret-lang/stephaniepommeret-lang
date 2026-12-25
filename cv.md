@@ -48,7 +48,7 @@ image:
 <li><strong>2024</strong> <span><em>All Migrants</em> :<br>– Centre Culturel Le Grand Pré, Langueux<br>– Le Dôme - Centre Culturel, Saint-Avé<br>– <a class="highlight-link" href="https://limagequiparle.org" target="_blank" rel="noopener noreferrer">L'Image Qui Parle</a>, Paimpol</span></li>
 <li><strong>2024</strong> <span><em>Cartes</em>, Galerie de Binic-Étables-sur-Mer</span></li>
 <li><strong>2023</strong> <span><em>Huis Clos</em> :<br>– La halle, Paimpol<br>– Festival Autour d'Elle, Plourivo<br>– <a class="highlight-link" href="https://www.uco.fr/uco/nos-campus/guingamp" target="_blank" rel="noopener noreferrer">UCO université</a>, Guingamp</span></li>
-<li><strong>2023</strong> <span><em>The paradise to be regained</em>, Espace Victor Hugo, Ploufragan</span></li>
+<li><strong>2023</strong> <span><em>The Paradise to be regained</em>, Espace Victor Hugo, Ploufragan</span></li>
 <li><strong>2022</strong> <span><em>All Migrants</em>, <a class="highlight-link" href="https://www.lapasserelle.info" target="_blank" rel="noopener noreferrer">La Passerelle, scène nationale</a>, Saint-Brieuc</span></li>
 <li><strong>2022</strong> <span><em>Cartes</em>, Médiathèque de Dinan</span></li>
 <li><strong>2022</strong> <span><em>Camouflage intérieur</em> :<br>– Mikołajki (Pologne)<br>– Jardin de la Villa Carmélie, Saint-Brieuc</span></li>
@@ -138,7 +138,7 @@ image:
 <ul class="cv-list">
 <li><strong>2025</strong> Bourses de création ADAGP, dotation Temps de recherche artistique</li>
 <li><strong>2022</strong> Aides à l'installation d'atelier DRAC</li>
-<li><strong>2020</strong> Aides à la création DRAC pour le projet « The paradise (to be) regained »
+<li><strong>2020</strong> Aides à la création DRAC pour le projet « The Paradise to be regained »
                     </li>
 </ul>
 </div>

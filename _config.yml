@@ -49,11 +49,11 @@ author:
   awards_fr:
     - "Bourse de création ADAGP — dotation Temps de recherche artistique (2025)"
     - "Aide à l'installation d'atelier DRAC (2022)"
-    - "Aide à la création DRAC pour « The paradise (to be) regained » (2020)"
+    - "Aide à la création DRAC pour « The Paradise to be regained » (2020)"
   awards_en:
     - "ADAGP creation grant — Artistic Research Time endowment (2025)"
     - "DRAC studio installation grant (2022)"
-    - "DRAC creation grant for “The paradise (to be) regained” (2020)"
+    - "DRAC creation grant for “The Paradise to be regained” (2020)"
 
 # Configuration Jekyll
 permalink: pretty
@@ -129,7 +129,7 @@ defaults:
 
 # Navigation
 navigation:
-  - title: Home
+  - title: Accueil
     title_en: Home
     url: /
   - title: CV

@@ -1,11 +1,11 @@
 ---
 layout: project
-title: "« The paradise (to be) regained »"
+title: "« The Paradise to be regained »"
 subtitle: "Thoreau"
 main_image: /images/paradise.avif
 lang: en
 translation_key: paradise
-description: "The paradise (to be) regained is Stéphanie Pommeret's research in Côtes-d'Armor with organic producers on our relationship with the living world."
+description: "The Paradise to be regained is Stéphanie Pommeret's research in Côtes-d'Armor with organic producers on our relationship with the living world."
 locale: en_GB
 main_image_alt: "Stack of ceramic forms in undergrowth of moss and foliage"
 image:
@@ -24,7 +24,7 @@ schema:
     - "Wilderness"
   events:
     - type: ExhibitionEvent
-      name: "The paradise to be regained"
+      name: "The Paradise to be regained"
       location: "Espace Victor Hugo, Ploufragan"
       start_date: "2023"
 ---

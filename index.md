@@ -32,3 +32,29 @@ image:
     Commissaire d'exposition
     </p>
 </div>
+
+<section class="home-projects" aria-labelledby="projets-recents">
+<h2 id="projets-recents">Projets récents</h2>
+<div class="home-grid">
+<a class="home-card" href="/expositions/huisclos">
+{% include image.html path="/images/huisclos_8.avif" alt="Robes suspendues dans une salle d’exposition plongée dans la pénombre" sizes="(max-width: 768px) 90vw, 390px" %}
+<span class="home-card-title">Huis Clos</span>
+<span class="home-card-kind">Installation, photographie, poésie</span>
+</a>
+<a class="home-card" href="/residences/beyrouth">
+{% include image.html path="/images/beyrouth_lefil_salle.avif" alt="Salle de l’exposition Le Fil à la Zico House, veste brodée et projection vidéo" sizes="(max-width: 768px) 90vw, 390px" %}
+<span class="home-card-title">Le Fil</span>
+<span class="home-card-kind">Exposition, Beyrouth</span>
+</a>
+<a class="home-card" href="/photos/goutdeleau">
+{% include image.html path="/images/goutdeleau_main.avif" alt="Double exposition d’un corps féminin allongé et d’algues rouges" sizes="(max-width: 768px) 90vw, 390px" %}
+<span class="home-card-title">Le Goût de l’Eau</span>
+<span class="home-card-kind">Série photographique</span>
+</a>
+<a class="home-card" href="/courtmetrage/latapisseriebleue">
+{% include image.html path="/images/tapisseriebleue_titre.avif" alt="Titre du court-métrage sur des fleurs roses" sizes="(max-width: 768px) 90vw, 390px" %}
+<span class="home-card-title">La Tapisserie Bleue</span>
+<span class="home-card-kind">Court-métrage</span>
+</a>
+</div>
+</section>

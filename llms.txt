@@ -23,7 +23,7 @@ sitemap: false
 - *Tout.e.s migrant.e.s* met en relation migrations humaines et migrations d'oiseaux, en collaboration avec la Réserve naturelle de la baie de Saint-Brieuc.
 - *Huis Clos* rend visibles des témoignages de femmes victimes de violences, par la poésie, la photographie, l'installation, le collectage sonore et la danse. Le projet est mené avec l'association L'Image qui parle.
 - *Archives du magazine Le Petit Écho de la Mode* est une installation d'une cinquantaine de robes d'époque, créée en résidence dans l'ancienne imprimerie du magazine à Châtelaudren.
-- *The paradise (to be) regained* est une recherche menée en Côtes-d'Armor avec des producteurs biologiques, d'après un essai de Henry David Thoreau.
+- *The Paradise to be regained* est une recherche menée en Côtes-d'Armor avec des producteurs biologiques, d'après un essai de Henry David Thoreau.
 - La *Collection de cartes* réunit des cartographies sensibles sans frontières, réalisées avec des artisans locaux au cours de résidences internationales.
 - À Lucknow (Inde, 2019), elle a réalisé une carte du monde collective composée de centaines de lampes à huile en terre.
 - À São Tomé (2020), elle a réalisé une carte du monde en patchwork de wax et de bazin brodé.
@@ -77,8 +77,8 @@ Voir les [expositions personnelles]({{ '/cv/#expositions-personnelles' | absolut
 - [Huis Clos (English)]({{ '/expositions/huisclos-en' | absolute_url }})
 - [Archives du Petit Écho de la Mode]({{ '/expositions/lepetitechodelamode' | absolute_url }}) — robes, couture, archives, mémoire des femmes
 - [Le Petit Écho de la Mode (English)]({{ '/expositions/lepetitechodelamode-en' | absolute_url }})
-- [The paradise (to be) regained]({{ '/expositions/paradise' | absolute_url }}) — vivant, environnement, producteurs biologiques
-- [The paradise (to be) regained (English)]({{ '/expositions/paradise-en' | absolute_url }})
+- [The Paradise to be regained]({{ '/expositions/paradise' | absolute_url }}) — vivant, environnement, producteurs biologiques
+- [The Paradise to be regained (English)]({{ '/expositions/paradise-en' | absolute_url }})
 - [Collection de cartes]({{ '/expositions/collectioncartedumonde' | absolute_url }}) — cartographie sensible, savoir-faire artisanaux ; carte du monde en gravats (projection de Gall-Peters) exposée à la Zico House, Beyrouth
 - [Map Collection (English)]({{ '/expositions/collectioncartedumonde-en' | absolute_url }})
 
