@@ -51,7 +51,7 @@ image:
 <li><strong>2023</strong> <span><em>The paradise to be regained</em>, Espace Victor Hugo, Ploufragan</span></li>
 <li><strong>2022</strong> <span><em>All Migrants</em>, <a class="highlight-link" href="https://www.lapasserelle.info" target="_blank" rel="noopener noreferrer">La Passerelle, scène nationale</a>, Saint-Brieuc</span></li>
 <li><strong>2022</strong> <span><em>Cartes</em>, Médiathèque de Dinan</span></li>
-<li><strong>2022</strong> <span><em>Camouflage intérieur</em>, Mikołajki (Pologne) / Jardin de la Villa Carmélie, Saint-Brieuc</span></li>
+<li><strong>2022</strong> <span><em>Camouflage intérieur</em> :<br>– Mikołajki (Pologne)<br>– Jardin de la Villa Carmélie, Saint-Brieuc</span></li>
 <li><strong>2021</strong> <span><em>Déconfinement</em>, Bonjour Minuit, scène musiques actuelles, Saint-Brieuc</span></li>
 <li><strong>2021</strong> <span><em>Camouflage intérieur</em>, <a class="highlight-link" href="https://domeuropy.olsztyn.pl/o-nas/dzialalnosc/" target="_blank" rel="noopener noreferrer">Centre Franco-Polonais</a>, Olsztyn (Pologne)</span></li>
 <li><strong>2019</strong> <span><em>Champ d'expression</em>, Ferme de Kergonan, avec l'association <a class="highlight-link" href="https://www.letelegramme.fr/cotes-d-armor/le-moustoir-22340/span-classamorcetremargatspan-champ-dexpression-dernieres-visites-de-lexposition-ce-dimanche-3548344.php" target="_blank" rel="noopener noreferrer">la Fourmi-e</a>, Trémargat</span></li>
