@@ -119,9 +119,16 @@ image:
             <li><strong>2023</strong> Thorns Performance, with Pierre Stéphan musician and Pauline Sol Dourdin dancer and choreographer</li>
             <li><strong>2022</strong> <span>Acadie-Ressac, Set design for <a class="highlight-link" href="https://recherche.artcena.fr/personnes/6704024d647f4_pauline-guillerm" target="_blank" rel="noopener noreferrer">Pauline Guillerm</a>'s show, author and actress</span></li>
             <li><strong>2022</strong> <span>Anjela, Set design for <a class="highlight-link" href="https://recherche.artcena.fr/personnes/6704024d647f4_pauline-guillerm" target="_blank" rel="noopener noreferrer">Pauline Guillerm</a>'s show</span></li>
-            <li><strong>2019</strong> Workshop with the Academy of Fine Arts of Olsztyn (Poland)</li>
             <li><strong>2018</strong> <span>Map, installation and performance, <a class="highlight-link" href="https://www.letelegramme.fr/cotes-d-armor/saint-brieuc-22000/une-carte-du-monde-vivante-au-musee-3326036.php" target="_blank" rel="noopener noreferrer">Museum of Art and History of Saint-Brieuc</a></span></li>
             <li><strong>2016</strong> Silks, creation with Séverine Gouret dancer and choreographer</li>
+        </ul>
+    </div>
+
+    <div class="cv-section">
+        <h2>Workshops</h2>
+        <ul class="cv-list">
+            <li><strong>2019</strong> Academy of Fine Arts of Olsztyn (Poland)</li>
+            <li><strong>2019</strong> <span><a class="highlight-link" href="https://www.lkouniv.ac.in/en/page/faculty-of-fine-arts" target="_blank" rel="noopener noreferrer">College of Arts and Crafts</a>, Faculty of Fine Arts, University of Lucknow (India)</span></li>
         </ul>
     </div>
 
