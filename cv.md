@@ -129,8 +129,8 @@ image:
 <ul class="cv-list">
 <li><strong>2019</strong> Académie des Beaux-Arts d’Olsztyn (Pologne)</li>
 <li><strong>2019</strong> <span><a class="highlight-link" href="https://www.lkouniv.ac.in/en/page/faculty-of-fine-arts" target="_blank" rel="noopener noreferrer">College of Arts and Crafts</a>, Faculté des Beaux-Arts de l’Université de Lucknow (Inde)</span></li>
-<li><strong>2018-19</strong> Fondation Bon Sauveur, Centre hospitalier en santé mentale, Bégard</li>
 <li><strong>2018</strong> Prison de Saint-Brieuc</li>
+<li><strong>2017-18</strong> Fondation Bon Sauveur, Centre hospitalier en santé mentale, Bégard</li>
 <li><strong>2017</strong> ESPÉ (École Supérieure du Professorat et de l'Éducation), St-Brieuc</li>
 </ul>
 </div>
