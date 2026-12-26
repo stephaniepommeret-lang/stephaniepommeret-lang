@@ -3,6 +3,8 @@ layout: project
 title: "São Tomé-et-Principe"
 subtitle: "Résidence"
 main_image: /images/saotome_1.avif
+main_image_caption: "Carte du monde en patchwork de wax (détail), 2020."
+photo_credit: "Stéphanie Pommeret"
 lang: fr
 translation_key: saotome
 description: "Résidence 2020 à l'Alliance Française de São Tomé : une carte du monde en patchwork de wax et de bazin, créée avec des couturières et brodeuses locales."
@@ -51,6 +53,6 @@ schema:
 <br/>
 </div>
 <div class="gallery">
-{% include image.html path="/images/saotome_main.avif" alt="Palmiers et végétation à São Tomé" %}
-{% include image.html path="/images/saotome_2.avif" alt="Carte du monde en patchwork coloré sur fond noir" %}
+{% include image.html path="/images/saotome_main.avif" alt="Palmiers et végétation à São Tomé" caption="São Tomé, 2020." %}
+{% include image.html path="/images/saotome_2.avif" alt="Carte du monde en patchwork coloré sur fond noir" caption="Carte du monde en patchwork de wax, 2020." %}
 </div>

@@ -3,6 +3,8 @@ layout: project
 title: "São Tomé and Príncipe"
 subtitle: "Residency"
 main_image: /images/saotome_1.avif
+main_image_caption: "World map in wax-print patchwork (detail), 2020."
+photo_credit: "Stéphanie Pommeret"
 lang: en
 translation_key: saotome
 description: "2020 residency at the Alliance Française of São Tomé: a wax and bazin patchwork world map made with local seamstresses and embroiderers."
@@ -50,6 +52,6 @@ schema:
     </p>
 </div>
 <div class="gallery">
-    {% include image.html path="/images/saotome_main.avif" alt="Palm trees and vegetation in São Tomé" %}
-    {% include image.html path="/images/saotome_2.avif" alt="Colourful patchwork world map against a black background" %}
+    {% include image.html path="/images/saotome_main.avif" alt="Palm trees and vegetation in São Tomé" caption="São Tomé, 2020." %}
+    {% include image.html path="/images/saotome_2.avif" alt="Colourful patchwork world map against a black background" caption="World map in wax-print patchwork, 2020." %}
 </div>

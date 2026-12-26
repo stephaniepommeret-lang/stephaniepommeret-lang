@@ -4,6 +4,8 @@ title: "Beirut"
 seo_title: "Beirut residency — Le Fil"
 subtitle: "Residency"
 main_image: /images/beyrouth_lefil_salle.avif
+main_image_caption: "<em>Le Fil</em> exhibition, Zico House, Beirut, 2026."
+photo_credit: "Stéphanie Pommeret"
 lang: en
 translation_key: beyrouth
 description: "Le Fil (The Thread), Stéphanie Pommeret’s exhibition at Zico House, Beirut, in September 2026, born of her residency: thread as a link between beings and territories."
@@ -57,7 +59,7 @@ schema:
 </div>
 </div>
 <div class="project-image-full">
-{% include image.html path="/images/beyrouth_lefil_carte.avif" alt="Visitors leaning over a world map made of seeds and nuts, laid on an embroidered tablecloth" %}
+{% include image.html path="/images/beyrouth_lefil_carte.avif" alt="Visitors leaning over a world map made of seeds and nuts, laid on an embroidered tablecloth" caption="World map made of seeds and dried fruit, Zico House, Beirut, 2026." %}
 </div>
 <div class="text-block spaced">
     <p>The world map made of rubble created at Zico House is shown in the <a class="highlight-link" href="/expositions/collectioncartedumonde-en">Map Collection</a>.</p>

@@ -3,6 +3,8 @@ layout: project
 title: "Beyrouth"
 subtitle: "Résidence"
 main_image: /images/beyrouth_lefil_salle.avif
+main_image_caption: "Exposition <em>Le Fil</em>, Zico House, Beyrouth, 2026."
+photo_credit: "Stéphanie Pommeret"
 lang: fr
 translation_key: beyrouth
 description: "Le Fil, exposition de Stéphanie Pommeret à la Zico House de Beyrouth en septembre 2026, née de sa résidence : le fil comme lien entre les êtres et les territoires."
@@ -56,7 +58,7 @@ schema:
 </div>
 </div>
 <div class="project-image-full">
-{% include image.html path="/images/beyrouth_lefil_carte.avif" alt="Visiteurs penchés sur une carte du monde en graines et fruits secs, posée sur une nappe brodée" %}
+{% include image.html path="/images/beyrouth_lefil_carte.avif" alt="Visiteurs penchés sur une carte du monde en graines et fruits secs, posée sur une nappe brodée" caption="Carte du monde en graines et fruits secs, Zico House, Beyrouth, 2026." %}
 </div>
 <div class="text-block spaced">
 <p>La carte du monde en gravats réalisée à la Zico House est présentée dans la <a class="highlight-link" href="/expositions/collectioncartedumonde">Collection de cartes</a>.</p>
