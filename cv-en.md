@@ -25,8 +25,8 @@ image:
     </div>
 
     <div class="project-image-full cv-portrait">
-        {% include image.html path="/images/portrait-stephanie-pommeret.avif" alt="Stéphanie Pommeret lighting a world map made of oil lamps, Lucknow" priority=true sizes="(max-width: 666px) 90vw, 600px" %}
-        <p class="caption">Performance at the Sanatkada Festival, Lucknow, India, 2019.</p>
+        {% include image.html path="/images/portrait-stephanie-pommeret.avif" alt="Stéphanie Pommeret lighting a world map made of oil lamps, Lucknow" credit="Richard Franco" priority=true sizes="(max-width: 666px) 90vw, 600px" %}
+        <p class="caption">Performance at the Sanatkada Festival, Lucknow, India, 2019. <span class="photo-credit">© Richard Franco</span></p>
     </div>
 </section>
 

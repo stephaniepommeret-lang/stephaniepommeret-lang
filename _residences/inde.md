@@ -63,7 +63,7 @@ schema:
 {% include image.html path="/images/inde_3.avif" alt="Mains travaillant sur un motif en étoile" %}
 {% include image.html path="/images/inde_square.avif" alt="Carte illustrée de forme circulaire" %}
 {% include image.html path="/images/inde/181faa_1329361e431641a49a4552b3eb088868.avif" alt="Flammes au milieu de lampes à huile en terre" %}
-{% include image.html path="/images/portrait-stephanie-pommeret.avif" alt="Stéphanie Pommeret allume des lampes à huile à Lucknow" %}
+{% include image.html path="/images/portrait-stephanie-pommeret.avif" alt="Stéphanie Pommeret allume des lampes à huile à Lucknow" credit="Richard Franco" %}
 {% include image.html path="/images/inde/35_2CArte_bougies.avif" alt="Une personne accroupie allume des lampes à huile" %}
 {% include image.html path="/images/inde/Oilamp_-_11_2.avif" alt="Des personnes allument la carte du monde faite de lampes" %}
 {% include image.html path="/images/inde/Oilamp_-_2.avif" alt="Une main au-dessus de lampes à huile en terre" %}

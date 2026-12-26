@@ -78,7 +78,7 @@ schema:
     {% include image.html path="/images/inde_3.avif" alt="Hands at work on a star-shaped design" %}
     {% include image.html path="/images/inde_square.avif" alt="Circular illustrated map" %}
     {% include image.html path="/images/inde/181faa_1329361e431641a49a4552b3eb088868.avif" alt="Flames among clay oil lamps" %}
-    {% include image.html path="/images/portrait-stephanie-pommeret.avif" alt="Stéphanie Pommeret lights oil lamps in Lucknow" %}
+    {% include image.html path="/images/portrait-stephanie-pommeret.avif" alt="Stéphanie Pommeret lights oil lamps in Lucknow" credit="Richard Franco" %}
     {% include image.html path="/images/inde/35_2CArte_bougies.avif" alt="A crouching figure lights oil lamps" %}
     {% include image.html path="/images/inde/Oilamp_-_11_2.avif" alt="People light the world map made of lamps" %}
     {% include image.html path="/images/inde/Oilamp_-_2.avif" alt="A hand reaching over clay oil lamps" %}
