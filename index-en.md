@@ -4,6 +4,7 @@ title: Visual artist, photographer and poet in Saint-Brieuc
 seo_title: "Visual artist in Saint-Brieuc — ecopoetry, installation, embroidery and textile, photography"
 hero_image: /images/home-hero.avif
 hero_caption: "Flying carpet, Villa Dar Ben Jelloun, Institut français de Tétouan, Morocco."
+hero_credit: "Stéphanie Pommeret"
 lang: en
 translation_key: home
 permalink: /en/
@@ -37,24 +38,28 @@ image:
 <h2 id="projets-recents">Recent projects</h2>
 <div class="home-grid">
 <a class="home-card" href="/expositions/huisclos-en">
-{% include image.html path="/images/huisclos_8.avif" alt="Dresses hanging in a darkened exhibition room" sizes="(max-width: 768px) 90vw, 390px" %}
+{% include image.html path="/images/huisclos_8.avif" alt="Dresses hanging in a darkened exhibition room" credit="Emmanuelle Pays" sizes="(max-width: 768px) 90vw, 390px" %}
 <span class="home-card-title">Huis Clos (No Way Out)</span>
 <span class="home-card-kind">Installation, photography, poetry</span>
+<span class="home-card-credit">© Emmanuelle Pays</span>
 </a>
 <a class="home-card" href="/residences/beyrouth-en">
-{% include image.html path="/images/beyrouth_lefil_salle.avif" alt="Le Fil exhibition room at Zico House, embroidered jacket and video projection" sizes="(max-width: 768px) 90vw, 390px" %}
+{% include image.html path="/images/beyrouth_lefil_salle.avif" alt="Le Fil exhibition room at Zico House, embroidered jacket and video projection" credit="Stéphanie Pommeret" sizes="(max-width: 768px) 90vw, 390px" %}
 <span class="home-card-title">Le Fil</span>
 <span class="home-card-kind">Exhibition, Beirut</span>
+<span class="home-card-credit">© Stéphanie Pommeret</span>
 </a>
 <a class="home-card" href="/photos/goutdeleau-en">
-{% include image.html path="/images/goutdeleau_main.avif" alt="Double exposure of a reclining female body and red seaweed" sizes="(max-width: 768px) 90vw, 390px" %}
+{% include image.html path="/images/goutdeleau_main.avif" alt="Double exposure of a reclining female body and red seaweed" credit="Stéphanie Pommeret" sizes="(max-width: 768px) 90vw, 390px" %}
 <span class="home-card-title">Le Goût de l'Eau (The Taste of Water)</span>
 <span class="home-card-kind">Photographic series</span>
+<span class="home-card-credit">© Stéphanie Pommeret</span>
 </a>
 <a class="home-card" href="/courtmetrage/latapisseriebleue-en">
-{% include image.html path="/images/tapisseriebleue_titre.avif" alt="Title of the short film over pink flowers" sizes="(max-width: 768px) 90vw, 390px" %}
+{% include image.html path="/images/tapisseriebleue_titre.avif" alt="Title of the short film over pink flowers" credit="Stéphanie Pommeret" sizes="(max-width: 768px) 90vw, 390px" %}
 <span class="home-card-title">La Tapisserie Bleue</span>
 <span class="home-card-kind">Short film</span>
+<span class="home-card-credit">Film still © Stéphanie Pommeret</span>
 </a>
 </div>
 </section>

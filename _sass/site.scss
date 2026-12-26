@@ -1124,6 +1124,13 @@ footer {
     font-size: 0.8125rem;
 }
 
+.home-card-credit {
+    display: block;
+    margin-top: 0.15rem;
+    color: var(--muted-color);
+    font-size: 0.75rem;
+}
+
 .home-card:hover .home-card-title,
 .home-card:focus-visible .home-card-title {
     text-decoration: underline;
