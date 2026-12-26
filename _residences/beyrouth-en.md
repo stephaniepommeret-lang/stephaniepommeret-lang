@@ -32,8 +32,8 @@ schema:
 ---
 
 <div class="text-block spaced">
-    <p><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Zico House</a>, a cultural space in the heart of Beirut, hosts</p>
     <h2>Le Fil (The Thread)</h2>
+    <p>At <a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Zico House</a>, a cultural space in the heart of Beirut</p>
     <p><em>September 2026</em></p>
     <p>
         Born of the encounters, exchanges and presences that accompanied her residency, this exhibition explores

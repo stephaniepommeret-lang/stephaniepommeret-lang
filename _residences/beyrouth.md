@@ -31,8 +31,8 @@ schema:
 ---
 
 <div class="text-block spaced">
-<p>La <a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Zico House</a>, espace culturel au cœur de Beyrouth, accueille</p>
 <h2>Le Fil</h2>
+<p>À la <a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Zico House</a>, espace culturel au cœur de Beyrouth</p>
 <p><em>Septembre 2026</em></p>
 <p>
                     Née des rencontres, des échanges et des présences qui ont accompagné son temps de résidence, cette
