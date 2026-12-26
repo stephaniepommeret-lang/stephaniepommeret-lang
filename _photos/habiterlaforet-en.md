@@ -4,6 +4,7 @@ title: "Habiter la forêt"
 seo_title: "Habiter la forêt (Inhabiting the Forest) — Photographic series"
 subtitle: "Inhabiting the Forest — Photographic series, ecopoetry"
 main_image: /images/habiterlaforet_1.avif
+main_image_caption: "From the series <em>Habiter la forêt</em> (Inhabiting the Forest)."
 lang: en
 translation_key: habiterlaforet
 description: "Habiter la forêt (Inhabiting the Forest), a photographic series by Stéphanie Pommeret in Stare Jabłonki, Poland: women’s bodies merged with the forest, between ecopoetry and sisterhood."
@@ -77,19 +78,19 @@ schema:
                 </p>
 </div>
 <div class="project-image-full">
-{% include image.html path="/images/habiterlaforet_2.avif" alt="Profile of a woman with flying hair, merged with purple ferns" %}
+{% include image.html path="/images/habiterlaforet_2.avif" alt="Profile of a woman with flying hair, merged with purple ferns" caption="From the series <em>Habiter la forêt</em> (Inhabiting the Forest)." %}
 </div>
 <div class="project-image-full">
-{% include image.html path="/images/habiterlaforet_4.avif" alt="Women’s hands joined in a circle above the forest" %}
+{% include image.html path="/images/habiterlaforet_4.avif" alt="Women’s hands joined in a circle above the forest" caption="From the series <em>Habiter la forêt</em> (Inhabiting the Forest)." %}
 </div>
 <div class="project-image-full">
-{% include image.html path="/images/habiterlaforet_8.avif" alt="Portrait of a fair-haired woman before tall ferns" %}
+{% include image.html path="/images/habiterlaforet_8.avif" alt="Portrait of a fair-haired woman before tall ferns" caption="From the series <em>Habiter la forêt</em> (Inhabiting the Forest)." %}
 </div>
 <div class="project-image-full">
-{% include image.html path="/images/habiterlaforet_13.avif" alt="Body curled up, entangled with branches and dark leaves" %}
+{% include image.html path="/images/habiterlaforet_13.avif" alt="Body curled up, entangled with branches and dark leaves" caption="From the series <em>Habiter la forêt</em> (Inhabiting the Forest)." %}
 </div>
 <div class="project-image-full">
-{% include image.html path="/images/habiterlaforet_16.avif" alt="Long-haired woman facing the white silhouette of another woman, among branches" %}
+{% include image.html path="/images/habiterlaforet_16.avif" alt="Long-haired woman facing the white silhouette of another woman, among branches" caption="From the series <em>Habiter la forêt</em> (Inhabiting the Forest)." %}
 </div>
 <div class="text-block spaced">
 <p><a class="highlight-link" href="/documents/portfolio-habiter-la-foret-stephanie-pommeret-en.pdf" download>Download the <em>Habiter la forêt</em> portfolio (PDF)</a></p>

@@ -3,6 +3,7 @@ layout: project
 title: "Habiter la forêt"
 subtitle: "Série photographique — écopoésie"
 main_image: /images/habiterlaforet_1.avif
+main_image_caption: "Extrait de la série <em>Habiter la forêt</em>."
 lang: fr
 translation_key: habiterlaforet
 description: "Habiter la forêt, série photographique de Stéphanie Pommeret à Stare Jabłonki (Pologne) : des corps de femmes fusionnés avec la forêt, entre écopoésie et sororité."
@@ -79,19 +80,19 @@ schema:
                 </p>
 </div>
 <div class="project-image-full">
-{% include image.html path="/images/habiterlaforet_2.avif" alt="Profil de femme aux cheveux soulevés, fondu dans des fougères violettes" %}
+{% include image.html path="/images/habiterlaforet_2.avif" alt="Profil de femme aux cheveux soulevés, fondu dans des fougères violettes" caption="Extrait de la série <em>Habiter la forêt</em>." %}
 </div>
 <div class="project-image-full">
-{% include image.html path="/images/habiterlaforet_4.avif" alt="Mains de femmes réunies en cercle au-dessus de la forêt" %}
+{% include image.html path="/images/habiterlaforet_4.avif" alt="Mains de femmes réunies en cercle au-dessus de la forêt" caption="Extrait de la série <em>Habiter la forêt</em>." %}
 </div>
 <div class="project-image-full">
-{% include image.html path="/images/habiterlaforet_8.avif" alt="Portrait de femme aux cheveux clairs devant de grandes fougères" %}
+{% include image.html path="/images/habiterlaforet_8.avif" alt="Portrait de femme aux cheveux clairs devant de grandes fougères" caption="Extrait de la série <em>Habiter la forêt</em>." %}
 </div>
 <div class="project-image-full">
-{% include image.html path="/images/habiterlaforet_13.avif" alt="Corps lové sur lui-même, emmêlé de branchages et de feuilles sombres" %}
+{% include image.html path="/images/habiterlaforet_13.avif" alt="Corps lové sur lui-même, emmêlé de branchages et de feuilles sombres" caption="Extrait de la série <em>Habiter la forêt</em>." %}
 </div>
 <div class="project-image-full">
-{% include image.html path="/images/habiterlaforet_16.avif" alt="Femme aux longs cheveux face à la silhouette blanche d’une autre femme, dans les branches" %}
+{% include image.html path="/images/habiterlaforet_16.avif" alt="Femme aux longs cheveux face à la silhouette blanche d’une autre femme, dans les branches" caption="Extrait de la série <em>Habiter la forêt</em>." %}
 </div>
 <div class="text-block spaced">
 <p><a class="highlight-link" href="/documents/portfolio-habiter-la-foret-stephanie-pommeret.pdf" download>Télécharger le portfolio <em>Habiter la forêt</em> (PDF)</a></p>
