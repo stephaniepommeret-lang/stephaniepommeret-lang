@@ -22,3 +22,9 @@
 "Town of Vincennes": { locality: "Vincennes", country: "FR" }
 "Trémargat et Rostrenen": { country: "FR" }
 "Ville de Vincennes": { locality: "Vincennes", country: "FR" }
+"Zico House, Beirut":
+  locality: "Beyrouth"
+  country: "LB"
+"Zico House, Beyrouth":
+  locality: "Beyrouth"
+  country: "LB"
