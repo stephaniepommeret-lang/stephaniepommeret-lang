@@ -628,7 +628,8 @@ main {
 }
 
 /* Place pour les puces sous la légende. */
-.gallery.swiper:has(.gallery-item) {
+.gallery.swiper:has(.gallery-item),
+.carousel-container.swiper:has(.gallery-item) {
     padding-bottom: 2.75rem;
 }
 

@@ -14,9 +14,9 @@ layout: default
         {% if page.main_image %}
         <figure class="project-image-full">
             {% assign main_alt = page.main_image_alt | default: page.image.alt | default: page.title %}
-            {% include image.html path=page.main_image alt=main_alt priority=true %}
+            {% include image.html path=page.main_image alt=main_alt priority=true credit=page.main_image_credit %}
             {% if page.main_image_caption or page.photo_credit %}
-            <figcaption class="caption">{{ page.main_image_caption }}{% if page.photo_credit %} <span class="photo-credit">© {{ page.photo_credit }}</span>{% endif %}</figcaption>
+            <figcaption class="caption">{{ page.main_image_caption }}{% assign main_credit = page.main_image_credit | default: page.photo_credit %}{% if main_credit %} <span class="photo-credit">© {{ main_credit }}</span>{% endif %}</figcaption>
             {% endif %}
         </figure>
         {% endif %}

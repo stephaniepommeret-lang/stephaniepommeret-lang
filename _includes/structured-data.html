@@ -239,6 +239,8 @@ partenaires et l'image principale (déjà décrite) sont écartés.
       "representativeOfPage": true
       {%- if page.photo_credit -%},
       "creator": { "@type": "Person", "@id": {{ person_id | jsonify }}, "name": {{ page.photo_credit | jsonify }} }, "creditText": {{ page.photo_credit | jsonify }}, "copyrightNotice": {{ page.photo_credit | prepend: "© " | jsonify }}
+      {%- elsif page.main_image_credit -%},
+      "creator": { "@type": "Person", "name": {{ page.main_image_credit | jsonify }} }, "creditText": {{ page.main_image_credit | jsonify }}, "copyrightNotice": {{ page.main_image_credit | prepend: "© " | jsonify }}
       {%- endif -%}
       {%- if primary_image_width -%},
       "width": {{ primary_image_width }}

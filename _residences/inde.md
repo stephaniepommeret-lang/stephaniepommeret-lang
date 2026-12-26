@@ -3,6 +3,8 @@ layout: project
 title: "Inde"
 subtitle: "Résidence"
 main_image: /images/inde.avif
+main_image_caption: "Performance au Festival Sanatkada, Lucknow, Inde, 2019."
+main_image_credit: "Richard Franco"
 lang: fr
 translation_key: inde
 description: "Résidence 2019 à Lucknow : au festival Sanatkada, Stéphanie Pommeret crée une carte du monde collective composée de centaines de lampes en terre."
@@ -58,13 +60,11 @@ schema:
                     chose de profond se révélait.</p>
 </div>
 <div class="carousel-container">
-{% include image.html path="/images/inde_1.avif" alt="Deux personnes allument des lampes à huile" %}
 {% include image.html path="/images/inde_2.avif" alt="Deux personnes présentent une création textile colorée" %}
 {% include image.html path="/images/inde_3.avif" alt="Mains travaillant sur un motif en étoile" %}
 {% include image.html path="/images/inde_square.avif" alt="Carte illustrée de forme circulaire" %}
-{% include image.html path="/images/inde/181faa_1329361e431641a49a4552b3eb088868.avif" alt="Flammes au milieu de lampes à huile en terre" %}
-{% include image.html path="/images/portrait-stephanie-pommeret.avif" alt="Stéphanie Pommeret allume des lampes à huile à Lucknow" credit="Richard Franco" %}
-{% include image.html path="/images/inde/35_2CArte_bougies.avif" alt="Une personne accroupie allume des lampes à huile" %}
-{% include image.html path="/images/inde/Oilamp_-_11_2.avif" alt="Des personnes allument la carte du monde faite de lampes" %}
-{% include image.html path="/images/inde/Oilamp_-_2.avif" alt="Une main au-dessus de lampes à huile en terre" %}
+{% include image.html path="/images/inde/181faa_1329361e431641a49a4552b3eb088868.avif" alt="Flammes au milieu de lampes à huile en terre" caption="Performance au Festival Sanatkada, Lucknow, Inde, 2019." credit="Richard Franco" %}
+{% include image.html path="/images/portrait-stephanie-pommeret.avif" alt="Stéphanie Pommeret allume des lampes à huile à Lucknow" caption="Performance au Festival Sanatkada, Lucknow, Inde, 2019." credit="Richard Franco" %}
+{% include image.html path="/images/inde/35_2CArte_bougies.avif" alt="Une personne accroupie allume des lampes à huile" caption="Performance au Festival Sanatkada, Lucknow, Inde, 2019." credit="Richard Franco" %}
+{% include image.html path="/images/inde/Oilamp_-_2.avif" alt="Une main au-dessus de lampes à huile en terre" caption="Performance au Festival Sanatkada, Lucknow, Inde, 2019." credit="Richard Franco" %}
 </div>
