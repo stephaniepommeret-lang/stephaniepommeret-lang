@@ -37,6 +37,15 @@ image:
 </ul>
 </div>
 <div class="cv-section">
+<h2>Collections publiques et privées</h2>
+<ul class="cv-list">
+<li><strong>2027</strong> Archives départementales des Côtes-d’Armor, Saint-Brieuc — Série Huis Clos (entrée début 2027)</li>
+<li><strong>2026</strong> Ville de Vincennes — Risographie issue de la série Huis Clos</li>
+<li><strong>2026</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Zico House</a>, Beyrouth, Liban</span></li>
+<li><strong>2024</strong> Ville de Ploumagoar — Se nourrir des liens du vivant</li>
+</ul>
+</div>
+<div class="cv-section">
 <h2 id="expositions-personnelles">Expositions personnelles</h2>
 <ul class="cv-list">
 <li><strong>2026</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer"><em>Le Fil</em></a>, Zico House, Beyrouth (Liban)</span></li>
@@ -140,15 +149,6 @@ image:
 <li><strong>2022</strong> Aides à l'installation d'atelier DRAC</li>
 <li><strong>2020</strong> Aides à la création DRAC pour le projet « The Paradise to be regained »
                     </li>
-</ul>
-</div>
-<div class="cv-section">
-<h2>Collections publiques et privées</h2>
-<ul class="cv-list">
-<li><strong>2027</strong> Archives départementales des Côtes-d’Armor, Saint-Brieuc — Série Huis Clos (entrée début 2027)</li>
-<li><strong>2026</strong> Ville de Vincennes — Risographie issue de la série Huis Clos</li>
-<li><strong>2026</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Zico House</a>, Beyrouth, Liban</span></li>
-<li><strong>2024</strong> Ville de Ploumagoar — Se nourrir des liens du vivant</li>
 </ul>
 </div>
 <div class="cv-section">

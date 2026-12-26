@@ -39,6 +39,16 @@ image:
         </ul>
     </div>
     <div class="cv-section">
+        <h2>Public and Private Collections</h2>
+        <ul class="cv-list">
+            <li><strong>2027</strong> Côtes-d’Armor Departmental Archives, Saint-Brieuc — No Way Out series (entering early 2027)</li>
+            <li><strong>2026</strong> Town of Vincennes — Risograph from the No Way Out series</li>
+            <li><strong>2026</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Zico House</a>, Beirut, Lebanon</span></li>
+            <li><strong>2024</strong> Town of Ploumagoar — Se nourrir des liens du vivant</li>
+        </ul>
+    </div>
+
+    <div class="cv-section">
         <h2>Solo Exhibitions</h2>
         <ul class="cv-list">
             <li><strong>2026</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer"><em>Le Fil</em></a>, Zico House, Beirut (Lebanon)</span></li>
@@ -140,16 +150,6 @@ image:
             <li><strong>2025</strong> ADAGP Creation Grants, Artistic Research Time endowment</li>
             <li><strong>2022</strong> DRAC Workshop Installation Aid</li>
             <li><strong>2020</strong> DRAC Creation Aid for the project "The Paradise to be regained"</li>
-        </ul>
-    </div>
-
-    <div class="cv-section">
-        <h2>Public and Private Collections</h2>
-        <ul class="cv-list">
-            <li><strong>2027</strong> Côtes-d’Armor Departmental Archives, Saint-Brieuc — No Way Out series (entering early 2027)</li>
-            <li><strong>2026</strong> Town of Vincennes — Risograph from the No Way Out series</li>
-            <li><strong>2026</strong> <span><a class="highlight-link" href="https://zicohouse-beirut.com/le-fil-stephanie-pommeret-2/" target="_blank" rel="noopener noreferrer">Zico House</a>, Beirut, Lebanon</span></li>
-            <li><strong>2024</strong> Town of Ploumagoar — Se nourrir des liens du vivant</li>
         </ul>
     </div>
 
