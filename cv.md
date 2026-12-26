@@ -128,6 +128,7 @@ image:
 <h2>Workshops</h2>
 <ul class="cv-list">
 <li><strong>2026</strong> École maternelle Jacques Brel, Saint-Brieuc (également en 2021 et 2019)</li>
+<li><strong>2026</strong> École primaire Notre-Dame des Noës, Binic-Étables-sur-Mer</li>
 <li><strong>2019</strong> Académie des Beaux-Arts d’Olsztyn (Pologne)</li>
 <li><strong>2019</strong> <span><a class="highlight-link" href="https://www.lkouniv.ac.in/en/page/faculty-of-fine-arts" target="_blank" rel="noopener noreferrer">College of Arts and Crafts</a>, Faculté des Beaux-Arts de l’Université de Lucknow (Inde)</span></li>
 <li><strong>2019</strong> <span><a class="highlight-link" href="https://www.amesip.org/" target="_blank" rel="noopener noreferrer">AMESIP</a> (Association Marocaine d'Aide aux Enfants en Situation Précaire), Fès (Maroc)</span></li>

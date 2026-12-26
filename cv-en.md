@@ -128,6 +128,7 @@ image:
         <h2>Workshops</h2>
         <ul class="cv-list">
             <li><strong>2026</strong> Jacques Brel Nursery School, Saint-Brieuc (also in 2021 and 2019)</li>
+            <li><strong>2026</strong> Notre-Dame des Noës Primary School, Binic-Étables-sur-Mer</li>
             <li><strong>2019</strong> Academy of Fine Arts of Olsztyn (Poland)</li>
             <li><strong>2019</strong> <span><a class="highlight-link" href="https://www.lkouniv.ac.in/en/page/faculty-of-fine-arts" target="_blank" rel="noopener noreferrer">College of Arts and Crafts</a>, Faculty of Fine Arts, University of Lucknow (India)</span></li>
             <li><strong>2019</strong> <span><a class="highlight-link" href="https://www.amesip.org/" target="_blank" rel="noopener noreferrer">AMESIP</a> (Moroccan Association for Aid to Children in Precarious Situations), Fes (Morocco)</span></li>
