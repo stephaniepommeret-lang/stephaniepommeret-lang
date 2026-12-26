@@ -10,12 +10,12 @@ translation_key: home
 permalink: /
 description: "Stéphanie Pommeret, artiste plasticienne, photographe et poétesse à Saint-Brieuc, développe une écopoésie attentive aux questions sociales et au vivant."
 locale: fr_FR
-hero_alt: "Carte du monde brodée sur tissu blanc, tenue en contre-plongée dans un ciel bleu nuageux"
+hero_alt: "Carte du monde brodée sur tissu blanc, tenue en contre-plongée dans un ciel bleu nuageux — Flying carpet, Stéphanie Pommeret"
 image:
   path: /images/home-hero.jpg
   width: 1200
   height: 794
-  alt: "Carte du monde brodée sur tissu blanc, tenue en contre-plongée dans un ciel bleu nuageux"
+  alt: "Carte du monde brodée sur tissu blanc, tenue en contre-plongée dans un ciel bleu nuageux — Flying carpet, Stéphanie Pommeret"
 ---
 
 
@@ -38,25 +38,25 @@ image:
 <h2 id="projets-recents">Projets récents</h2>
 <div class="home-grid">
 <a class="home-card" href="/expositions/huisclos">
-{% include image.html path="/images/huisclos_8.avif" alt="Robes suspendues dans une salle d’exposition plongée dans la pénombre" credit="Emmanuelle Pays" sizes="(max-width: 768px) 90vw, 390px" %}
+{% include image.html path="/images/huisclos_8.avif" alt="Robes suspendues dans une salle d’exposition plongée dans la pénombre — Huis Clos, Stéphanie Pommeret" credit="Emmanuelle Pays" sizes="(max-width: 768px) 90vw, 390px" %}
 <span class="home-card-title">Huis Clos</span>
 <span class="home-card-kind">Installation, photographie, poésie</span>
 <span class="home-card-credit">© Emmanuelle Pays</span>
 </a>
 <a class="home-card" href="/residences/beyrouth">
-{% include image.html path="/images/beyrouth_lefil_salle.avif" alt="Salle de l’exposition Le Fil à la Zico House, veste brodée et projection vidéo" credit="Stéphanie Pommeret" sizes="(max-width: 768px) 90vw, 390px" %}
+{% include image.html path="/images/beyrouth_lefil_salle.avif" alt="Salle de l’exposition Le Fil à la Zico House, veste brodée et projection vidéo — Le Fil, Stéphanie Pommeret" credit="Stéphanie Pommeret" sizes="(max-width: 768px) 90vw, 390px" %}
 <span class="home-card-title">Le Fil</span>
 <span class="home-card-kind">Exposition, Beyrouth</span>
 <span class="home-card-credit">© Stéphanie Pommeret</span>
 </a>
 <a class="home-card" href="/photos/goutdeleau">
-{% include image.html path="/images/goutdeleau_main.avif" alt="Double exposition d’un corps féminin allongé et d’algues rouges" credit="Stéphanie Pommeret" sizes="(max-width: 768px) 90vw, 390px" %}
+{% include image.html path="/images/goutdeleau_main.avif" alt="Double exposition d’un corps féminin allongé et d’algues rouges — Le Goût de l’Eau, Stéphanie Pommeret" credit="Stéphanie Pommeret" sizes="(max-width: 768px) 90vw, 390px" %}
 <span class="home-card-title">Le Goût de l’Eau</span>
 <span class="home-card-kind">Série photographique</span>
 <span class="home-card-credit">© Stéphanie Pommeret</span>
 </a>
 <a class="home-card" href="/courtmetrage/latapisseriebleue">
-{% include image.html path="/images/tapisseriebleue_titre.avif" alt="Titre du court-métrage sur des fleurs roses" credit="Stéphanie Pommeret" sizes="(max-width: 768px) 90vw, 390px" %}
+{% include image.html path="/images/tapisseriebleue_titre.avif" alt="Titre du court-métrage sur des fleurs roses — La Tapisserie Bleue, Stéphanie Pommeret" credit="Stéphanie Pommeret" sizes="(max-width: 768px) 90vw, 390px" %}
 <span class="home-card-title">La Tapisserie Bleue</span>
 <span class="home-card-kind">Court-métrage</span>
 <span class="home-card-credit">Photogramme © Stéphanie Pommeret</span>

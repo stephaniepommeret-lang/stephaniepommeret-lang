@@ -5,7 +5,7 @@ layout: default
 {% if page.hero_image %}
 <section class="hero">
     {% assign hero_alt = page.hero_alt | default: page.title %}
-    {% include image.html path=page.hero_image alt=hero_alt priority=true sizes="(max-width: 1200px) 90vw, calc(1200px - 10vw)" %}
+    {% include image.html path=page.hero_image alt=hero_alt credit=page.hero_credit priority=true sizes="(max-width: 1200px) 90vw, calc(1200px - 10vw)" %}
     {% if page.hero_caption %}
     <p class="caption hero-caption">{{ page.hero_caption }}{% if page.hero_credit %} <span class="photo-credit">© {{ page.hero_credit }}</span>{% endif %}</p>
     {% endif %}
