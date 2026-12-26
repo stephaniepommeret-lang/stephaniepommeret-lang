@@ -3,6 +3,8 @@ layout: project
 title: "Casablanca"
 subtitle: "Résidence"
 main_image: /images/casablanca_gateaux.avif
+main_image_caption: "Carte du monde en pâtisseries marocaines, espace H2, Casablanca, 2019."
+main_image_credit: "Pr Chafik Aaziz"
 lang: fr
 translation_key: casablanca
 description: "À Casablanca, Stéphanie Pommeret présente une performance dégustative, une conférence et une exposition à l'espace d'art contemporain H2."
@@ -46,7 +48,7 @@ schema:
 </div>
 </div>
 <div class="gallery">
-{% include image.html path="/images/casablanca_1.avif" alt="Photo de groupe à l’espace H2" %}
-{% include image.html path="/images/casablanca_2.avif" alt="Une femme assise devant un ordinateur à l’espace H2" %}
-{% include image.html path="/images/casablanca_3.avif" alt="Une femme travaille à une table couverte de petits éléments" %}
+{% include image.html path="/images/casablanca_1.avif" alt="Photo de groupe à l’espace H2" caption="Casablanca, 2019." credit="Pr Chafik Aaziz" %}
+{% include image.html path="/images/casablanca_2.avif" alt="Une femme assise devant un ordinateur à l’espace H2" caption="Conférence à l’espace H2, Casablanca, 2019." credit="Pr Chafik Aaziz" %}
+{% include image.html path="/images/casablanca_3.avif" alt="Une femme travaille à une table couverte de petits éléments" caption="Performance dégustative, espace H2, Casablanca, 2019." credit="Pr Chafik Aaziz" %}
 </div>

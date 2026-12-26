@@ -4,6 +4,8 @@ title: "Casablanca"
 seo_title: "Casablanca residency"
 subtitle: "Residency"
 main_image: /images/casablanca_gateaux.avif
+main_image_caption: "World map made of Moroccan pastries, Espace H2, Casablanca, 2019."
+main_image_credit: "Pr Chafik Aaziz"
 lang: en
 translation_key: casablanca
 description: "In Casablanca, Stéphanie Pommeret presents a tasting performance, a conference and an exhibition at the H2 contemporary art space."
@@ -47,7 +49,7 @@ schema:
 </div>
 
 <div class="gallery">
-    {% include image.html path="/images/casablanca_1.avif" alt="Group photograph at H2 art space" %}
-    {% include image.html path="/images/casablanca_2.avif" alt="A woman seated at a laptop at H2 art space" %}
-    {% include image.html path="/images/casablanca_3.avif" alt="A woman at work at a table covered with small objects" %}
+    {% include image.html path="/images/casablanca_1.avif" alt="Group photograph at H2 art space" caption="Casablanca, 2019." credit="Pr Chafik Aaziz" %}
+    {% include image.html path="/images/casablanca_2.avif" alt="A woman seated at a laptop at H2 art space" caption="Talk at Espace H2, Casablanca, 2019." credit="Pr Chafik Aaziz" %}
+    {% include image.html path="/images/casablanca_3.avif" alt="A woman at work at a table covered with small objects" caption="Tasting performance, Espace H2, Casablanca, 2019." credit="Pr Chafik Aaziz" %}
 </div>
