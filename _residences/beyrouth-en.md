@@ -4,7 +4,7 @@ title: "Beirut"
 seo_title: "Beirut residency — Le Fil"
 subtitle: "Residency"
 main_image: /images/beyrouth_lefil_salle.avif
-main_image_caption: "<em>Le Fil</em> exhibition, Zico House, Beirut, 2026."
+main_image_caption: "<em>Le Fil</em> exhibition, Zico House, Beirut, 2026.<br>"
 photo_credit: "Stéphanie Pommeret"
 lang: en
 translation_key: beyrouth
