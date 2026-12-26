@@ -144,8 +144,8 @@ image:
             <li><strong>2026</strong> <span><a class="highlight-link" href="https://www.tk-21.com/Huis-Clos" target="_blank" rel="noopener noreferrer">Huis Clos</a> (article), TK21 (November)</span></li>
             <li><strong>2026</strong> <span><a class="highlight-link" href="https://www.tk-21.com/Le-Gout-de-l-eau" target="_blank" rel="noopener noreferrer">Le Goût de l'Eau</a> (article), TK21 (August)</span></li>
             <li><strong>2023</strong> <span><a class="highlight-link" href="http://www.editions-goater.org/livre/huis-clos-suivi-de-la-tapisserie-bleue/" target="_blank" rel="noopener noreferrer">Huis clos followed by Tapisserie bleue</a>, Goater editions</span></li>
-            <li><strong>2023</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a> (South America)</span></li>
-            <li><strong>2019</strong> <span><a class="highlight-link" href="https://bienalsur.org/en/artistas/597" target="_blank" rel="noopener noreferrer">Bienalsur</a> (South America)</span></li>
+            <li><strong>2023</strong> <span><a class="highlight-link" href="https://bienalsur.org/storage/catalogues/files/xIjlcjrIc6AuX3z7pc983aYiynRVDIQWMRGyM8JN.pdf" target="_blank" rel="noopener noreferrer">Bienalsur 2023</a>, exhibition catalogue (South America)</span></li>
+            <li><strong>2019</strong> <span><a class="highlight-link" href="https://bienalsur.org/catalogos/pdf/Catalogo-2019_ESP-web.pdf" target="_blank" rel="noopener noreferrer">Bienalsur 2019</a>, exhibition catalogue (South America)</span></li>
             <li><strong>2009</strong> The Gaze of Others, 4th Contemporary Art Biennale, St-Brieuc</li>
         </ul>
     </div>
