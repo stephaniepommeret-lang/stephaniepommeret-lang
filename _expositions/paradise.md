@@ -49,7 +49,7 @@ schema:
                 </p>
 </div>
 <div class="gallery">
-{% include image.html path="/images/paradise_2.avif" alt="Deux mains tiennent des coquillages" caption="Oreille d’arbre." %}
+{% include image.html path="/images/paradise_2.avif" alt="Deux mains tiennent des coquillages" caption="Oreille d’arbre, création avec La Pleuroterie." %}
 {% include image.html path="/images/paradise_3.avif" alt="Avant-bras et paume couverts de petites graines" caption="Série Épine." %}
 </div>
 <div class="text-block">

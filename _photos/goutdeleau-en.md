@@ -3,6 +3,7 @@ layout: project
 title: "Le Goût de l'Eau (The Taste of Water)"
 subtitle: "Photographic series — ecopoetry"
 main_image: /images/goutdeleau_main.avif
+main_image_caption: "<em>Le Goût de l’Eau</em> (The Taste of Water) series."
 lang: en
 translation_key: goutdeleau
 description: "Le Goût de l'Eau, a double-exposure photographic series by Stéphanie Pommeret, connects the female body, non-human life and ecofeminism in an ecopoetic approach."
@@ -54,10 +55,10 @@ schema:
     <p><strong><em>Le Goût de l'Eau</em> is a work of resistance.</strong></p>
 </div>
 <div class="project-image-full">
-    {% include image.html path="/images/goutdeleau_1.avif" alt="Torso and aquatic vegetation superimposed in a double exposure" %}
+    {% include image.html path="/images/goutdeleau_1.avif" alt="Torso and aquatic vegetation superimposed in a double exposure" caption="<em>Le Goût de l’Eau</em> (The Taste of Water) series." %}
 </div>
 <div class="project-image-full">
-    {% include image.html path="/images/goutdeleau_2.avif" alt="Close-up of an eye superimposed on vegetation" %}
+    {% include image.html path="/images/goutdeleau_2.avif" alt="Close-up of an eye superimposed on vegetation" caption="<em>Le Goût de l’Eau</em> (The Taste of Water) series." %}
 </div>
 <div class="text-block spaced">
 <p>Read: <a class="highlight-link" href="https://www.tk-21.com/Le-Gout-de-l-eau" target="_blank" rel="noopener noreferrer"><em>Le Goût de l’Eau</em>, in the journal TK-21</a> (August 2026, in French).</p>
