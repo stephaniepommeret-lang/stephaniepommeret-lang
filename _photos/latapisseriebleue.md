@@ -66,9 +66,6 @@ schema:
                     Le projet est réalisé en partenariat avec les intervenantes sociales de la gendarmerie de
                     Guingamp-Paimpol Agglomération et l’association Avec Elles - La Maison de l’Argoat.
                 </p>
-<p>
-                    La performance dansée est réalisée en partenariat avec Grégoire &amp; Co - LE LIEU, à Guingamp.
-                </p>
 <h2 style="margin-top: 4rem;">Projections</h2>
 <p>
                     <a class="highlight-link" href="https://www.bobinesdefemme.com/" target="_blank" rel="noopener noreferrer">Festival Bobines de Femme</a>, Lanloup<br>
