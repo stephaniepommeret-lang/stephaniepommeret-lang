@@ -3,7 +3,7 @@ layout: page
 title: Bio / CV
 lang: fr
 translation_key: cv
-description: "Biographie et CV de Stéphanie Pommeret, artiste plasticienne à Saint-Brieuc : expositions, résidences, collaborations, publications et bourses."
+description: "Biographie et CV de Stéphanie Pommeret, artiste plasticienne à Saint-Brieuc, Côtes-d’Armor, Bretagne : expositions, résidences, collaborations, publications et bourses."
 locale: fr_FR
 image:
   path: /images/portrait-stephanie-pommeret.jpg

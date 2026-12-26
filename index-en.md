@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Visual artist, photographer and poet in Saint-Brieuc
-seo_title: "Visual artist in Saint-Brieuc — ecopoetry, installation, embroidery and textile, photography"
+seo_title: "Visual artist in Brittany, France — Saint-Brieuc, Côtes-d’Armor"
 hero_image: /images/home-hero.avif
 hero_caption: "Flying carpet, Villa Dar Ben Jelloun, Institut français de Tétouan, Morocco."
 hero_credit: "Stéphanie Pommeret"
 lang: en
 translation_key: home
 permalink: /en/
-description: "Stéphanie Pommeret is a visual artist, photographer and poet based in Saint-Brieuc whose ecopoetic practice addresses social issues and the living world."
+description: "Stéphanie Pommeret, visual artist, photographer and poet in Saint-Brieuc (Côtes-d’Armor, Brittany, France): installation, embroidery, photography, ecopoetry."
 locale: en_GB
 hero_alt: "Embroidered world map on white fabric held against a blue, cloudy sky — Flying carpet, Stéphanie Pommeret"
 image:
@@ -18,6 +18,8 @@ image:
   alt: "Embroidered world map on white fabric held against a blue, cloudy sky — Flying carpet, Stéphanie Pommeret"
 ---
 
+
+<p class="home-intro">Stéphanie Pommeret, visual artist, photographer and poet in Saint-Brieuc, Côtes-d’Armor, Brittany, France.</p>
 
 <div class="text-block">
     <p>

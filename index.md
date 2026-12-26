@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Artiste plasticienne, photographe et poétesse à Saint-Brieuc
-seo_title: "Artiste plasticienne à Saint-Brieuc — écopoésie, installation, broderie et textile, photographie"
+seo_title: "Artiste plasticienne en Bretagne — Saint-Brieuc, Côtes-d’Armor"
 hero_image: /images/home-hero.avif
 hero_caption: "Flying carpet, Villa Dar Ben Jelloun, Institut français de Tétouan, Maroc."
 hero_credit: "Stéphanie Pommeret"
 lang: fr
 translation_key: home
 permalink: /
-description: "Stéphanie Pommeret, artiste plasticienne, photographe et poétesse à Saint-Brieuc, développe une écopoésie attentive aux questions sociales et au vivant."
+description: "Stéphanie Pommeret, artiste plasticienne, photographe et poétesse à Saint-Brieuc (Côtes-d’Armor, Bretagne, France) : installation, broderie, photographie, écopoésie."
 locale: fr_FR
 hero_alt: "Carte du monde brodée sur tissu blanc, tenue en contre-plongée dans un ciel bleu nuageux — Flying carpet, Stéphanie Pommeret"
 image:
@@ -18,6 +18,8 @@ image:
   alt: "Carte du monde brodée sur tissu blanc, tenue en contre-plongée dans un ciel bleu nuageux — Flying carpet, Stéphanie Pommeret"
 ---
 
+
+<p class="home-intro">Stéphanie Pommeret, artiste plasticienne, photographe et poétesse à Saint-Brieuc, Côtes-d’Armor, Bretagne.</p>
 
 <div class="text-block">
     <p>

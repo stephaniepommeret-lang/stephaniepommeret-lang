@@ -4,7 +4,7 @@ title: Bio / CV
 seo_title: Biography and CV
 lang: en
 translation_key: cv
-description: "Biography and CV of Stéphanie Pommeret, a visual artist in Saint-Brieuc: exhibitions, residencies, collaborations, publications, grants and awards."
+description: "Biography and CV of Stéphanie Pommeret, a visual artist in Saint-Brieuc, Brittany, France: exhibitions, residencies, collaborations, publications, grants and awards."
 locale: en_GB
 image:
   path: /images/portrait-stephanie-pommeret.jpg
