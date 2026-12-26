@@ -58,6 +58,10 @@ si un champ est absent du front matter, la propriété n'est pas émise.
 
 {%- assign work_type = page.schema.type | default: "VisualArtwork" -%}
 
+{%- comment -%} Google refuse un événement sans date de début : seuls les événements datés sont émis. {%- endcomment -%}
+{%- assign dated_events = nil -%}
+{%- if page.schema.events -%}{%- assign dated_events = page.schema.events | where_exp: "event", "event.start_date" -%}{%- endif -%}
+
 {%- comment -%}
 Images d'une page de projet (WebPage.image), relevées dans son contenu :
 chemin et texte alternatif tels qu'ils sont publiés. Les logos de
@@ -210,9 +214,9 @@ partenaires et l'image principale (déjà décrite) sont écartés.
         {%- endfor -%}
       ]
       {%- endif -%}
-      {%- if page.schema.events and page.schema.events != empty -%},
+      {%- if dated_events and dated_events != empty -%},
       "subjectOf": [
-        {%- for event in page.schema.events -%}
+        {%- for event in dated_events -%}
         { "@id": {{ work_path | append: "#event-" | append: forloop.index | absolute_url | jsonify }} }{% unless forloop.last %},{% endunless %}
         {%- endfor -%}
       ]
@@ -251,8 +255,8 @@ partenaires et l'image principale (déjà décrite) sont écartés.
       {%- endif -%}
     }
     {%- endif -%}
-    {%- if page.schema.events -%}
-      {%- for event in page.schema.events -%}
+    {%- if dated_events -%}
+      {%- for event in dated_events -%}
       {%- assign event_type = event.type | default: "ExhibitionEvent" -%},
     {
       "@type": {{ event_type | jsonify }},
