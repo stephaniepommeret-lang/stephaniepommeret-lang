@@ -91,7 +91,7 @@ partenaires et l'image principale (déjà décrite) sont écartés.
         { "@type": "ImageObject", "contentUrl": {{ img_src | absolute_url | jsonify }}
           {%- if img_alt != "" -%}, "caption": {{ img_alt | jsonify }}{%- endif -%}
           {%- if img_data -%}, "width": {{ img_data.width }}, "height": {{ img_data.height }}{%- endif -%}
-          {%- if page.photo_credit -%}, "creator": { "@type": "Person", "@id": {{ person_id | jsonify }}, "name": {{ page.photo_credit | jsonify }} }, "creditText": {{ page.photo_credit | jsonify }}, "copyrightNotice": {{ page.photo_credit | prepend: "© " | jsonify }}{%- elsif img_credit != "" -%}, "creator": { "@type": "Person", "name": {{ img_credit | jsonify }} }, "creditText": {{ img_credit | jsonify }}, "copyrightNotice": {{ img_credit | prepend: "© " | jsonify }}{%- endif -%} }
+          {%- if page.photo_credit -%}, "creator": { "@type": "Person", "@id": {{ person_id | jsonify }}, "name": {{ page.photo_credit | jsonify }} }, "creditText": {{ page.photo_credit | jsonify }}, "copyrightNotice": {{ page.photo_credit | prepend: "© " | jsonify }}{%- elsif img_credit != "" -%}, "creator": { "@type": "Person", "name": {{ img_credit | split: " pour l’" | first | split: " for the " | first | jsonify }} }, "creditText": {{ img_credit | jsonify }}, "copyrightNotice": {{ img_credit | prepend: "© " | jsonify }}{%- endif -%} }
     {%- endcapture -%}
     {%- assign gallery_json = gallery_json | append: ", " | append: image_json -%}
   {%- endfor -%}

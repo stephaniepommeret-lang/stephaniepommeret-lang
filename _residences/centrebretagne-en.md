@@ -52,8 +52,8 @@ schema:
 </div>
 
 <div class="gallery">
-    {% include image.html path="/images/centrebretagne_1.avif" alt="A group crosses a tree-lined field in Trémargat" caption="Opening of <em>Champ d’expression</em>, Kergonan farm, Trémargat, 2019." credit="Éric Legret" %}
-    {% include image.html path="/images/centrebretagne_2.avif" alt="World map made of leaves laid on the ground" caption="World map made of leaves." credit="Éric Legret" %}
+    {% include image.html path="/images/centrebretagne_1.avif" alt="A group crosses a tree-lined field in Trémargat" caption="Opening of <em>Champ d’expression</em>, Kergonan farm, Trémargat, 2019." credit="Éric Legret for the association La Fourmi-e" %}
+    {% include image.html path="/images/centrebretagne_2.avif" alt="World map made of leaves laid on the ground" caption="World map made of leaves." credit="Éric Legret for the association La Fourmi-e" %}
     {% include image.html path="/images/centrebretagne_3.avif" alt="Black world map on a white disc" caption="World map." credit="Stéphanie Pommeret" %}
-    {% include image.html path="/images/centrebretagne_4.avif" alt="Inside a barn with hay and framed pictures on display" caption="<em>Champ d’expression</em> exhibition, Kergonan farm, Trémargat, 2019." credit="Éric Legret" %}
+    {% include image.html path="/images/centrebretagne_4.avif" alt="Inside a barn with hay and framed pictures on display" caption="<em>Champ d’expression</em> exhibition, Kergonan farm, Trémargat, 2019." credit="Éric Legret for the association La Fourmi-e" %}
 </div>

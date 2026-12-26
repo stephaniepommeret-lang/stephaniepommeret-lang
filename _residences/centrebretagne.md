@@ -55,8 +55,8 @@ schema:
                 </p>
 </div>
 <div class="gallery">
-{% include image.html path="/images/centrebretagne_1.avif" alt="Un groupe traverse un pré bordé d’arbres à Trémargat" caption="Vernissage de <em>Champ d’expression</em>, ferme de Kergonan, Trémargat, 2019." credit="Éric Legret" %}
-{% include image.html path="/images/centrebretagne_2.avif" alt="Carte du monde dessinée avec des feuilles au sol" caption="Carte du monde en feuilles." credit="Éric Legret" %}
+{% include image.html path="/images/centrebretagne_1.avif" alt="Un groupe traverse un pré bordé d’arbres à Trémargat" caption="Vernissage de <em>Champ d’expression</em>, ferme de Kergonan, Trémargat, 2019." credit="Éric Legret pour l’association La Fourmi-e" %}
+{% include image.html path="/images/centrebretagne_2.avif" alt="Carte du monde dessinée avec des feuilles au sol" caption="Carte du monde en feuilles." credit="Éric Legret pour l’association La Fourmi-e" %}
 {% include image.html path="/images/centrebretagne_3.avif" alt="Carte du monde noire sur un disque blanc" caption="Carte du monde." credit="Stéphanie Pommeret" %}
-{% include image.html path="/images/centrebretagne_4.avif" alt="Intérieur d’une grange, avec du foin et des cadres accrochés" caption="Exposition <em>Champ d’expression</em>, ferme de Kergonan, Trémargat, 2019." credit="Éric Legret" %}
+{% include image.html path="/images/centrebretagne_4.avif" alt="Intérieur d’une grange, avec du foin et des cadres accrochés" caption="Exposition <em>Champ d’expression</em>, ferme de Kergonan, Trémargat, 2019." credit="Éric Legret pour l’association La Fourmi-e" %}
 </div>
