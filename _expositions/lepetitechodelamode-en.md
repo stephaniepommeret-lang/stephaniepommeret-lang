@@ -2,6 +2,7 @@
 layout: project
 title: "Le Petit Écho de la Mode"
 main_image: /images/petitecho_1.avif
+main_image_credit: "Stéphanie Pommeret"
 main_image_caption: "Plates engraved with poems."
 lang: en
 translation_key: lepetitechodelamode
@@ -52,8 +53,8 @@ schema:
 
 <div class="gallery">
     {% include image.html path="/images/petitecho_poster.webp" alt="Poster for the exhibition at the Petit Écho de la Mode archives" %}
-    {% include image.html path="/images/petitecho_4.avif" alt="Two visitors look at the hanging dresses" caption="L’Armée des robes (The Army of Dresses)." %}
-    {% include image.html path="/images/petitecho_5.avif" alt="Suspended installation and carpet" caption="Cocon (Cocoon)." %}
+    {% include image.html path="/images/petitecho_4.avif" alt="Two visitors look at the hanging dresses" caption="L’Armée des robes (The Army of Dresses)." credit="Stéphanie Pommeret" %}
+    {% include image.html path="/images/petitecho_5.avif" alt="Suspended installation and carpet" caption="Cocon (Cocoon)." credit="Stéphanie Pommeret" %}
 </div>
 <div class="instagram-container" data-embed-src="https://www.instagram.com/embed.js" style="display: flex; align-items: start; justify-content: center;">
         <blockquote class="instagram-media" data-instgrm-captioned="" data-instgrm-permalink="https://www.instagram.com/reel/DPZVGcrDF9r/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 0; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);">
@@ -106,8 +107,8 @@ schema:
 </div>
 
 <div class="project-image-full">
-    {% include image.html path="/images/petitecho_2.avif" alt="View of the dresses hanging in the former printing works" %}
-    <p class="caption">L’Armée des robes (The Army of Dresses).</p>
+    {% include image.html path="/images/petitecho_2.avif" alt="View of the dresses hanging in the former printing works" credit="Le Petit Écho de la Mode" %}
+    <p class="caption">L’Armée des robes (The Army of Dresses). <span class="photo-credit">© Le Petit Écho de la Mode</span></p>
 </div>
 
 <div class="text-block project-section">

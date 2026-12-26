@@ -2,6 +2,7 @@
 layout: project
 title: "Archives du magazine Le Petit Écho de la Mode"
 main_image: /images/petitecho_1.avif
+main_image_credit: "Stéphanie Pommeret"
 main_image_caption: "Assiettes gravées de poésies."
 lang: fr
 translation_key: lepetitechodelamode
@@ -51,8 +52,8 @@ schema:
 </div>
 <div class="gallery">
 {% include image.html path="/images/petitecho_poster.webp" alt="Affiche de l’exposition aux archives du Petit Écho de la Mode" %}
-{% include image.html path="/images/petitecho_4.avif" alt="Deux visiteuses regardent les robes suspendues" caption="L’Armée des robes." %}
-{% include image.html path="/images/petitecho_5.avif" alt="Installation suspendue et tapis" caption="Cocon." %}
+{% include image.html path="/images/petitecho_4.avif" alt="Deux visiteuses regardent les robes suspendues" caption="L’Armée des robes." credit="Stéphanie Pommeret" %}
+{% include image.html path="/images/petitecho_5.avif" alt="Installation suspendue et tapis" caption="Cocon." credit="Stéphanie Pommeret" %}
 </div>
 <div class="instagram-container" data-embed-src="https://www.instagram.com/embed.js" style="display: flex; align-items: start; justify-content: center;">
 <blockquote class="instagram-media" data-instgrm-captioned="" data-instgrm-permalink="https://www.instagram.com/reel/DPZVGcrDF9r/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 0; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);">
@@ -104,8 +105,8 @@ schema:
                 </p>
 </div>
 <div class="project-image-full">
-{% include image.html path="/images/petitecho_2.avif" alt="Vue d’ensemble des robes suspendues dans l’ancienne imprimerie" %}
-<p class="caption">L’Armée des robes.</p>
+{% include image.html path="/images/petitecho_2.avif" alt="Vue d’ensemble des robes suspendues dans l’ancienne imprimerie" credit="Le Petit Écho de la Mode" %}
+<p class="caption">L’Armée des robes. <span class="photo-credit">© Le Petit Écho de la Mode</span></p>
 </div>
 <div class="text-block project-section">
 <h2 class="compact-heading" style="margin-top: 2rem;">Archéologie sociale</h2>
