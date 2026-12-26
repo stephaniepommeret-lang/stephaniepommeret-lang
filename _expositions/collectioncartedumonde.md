@@ -25,7 +25,7 @@ schema:
       start_date: "2024"
 ---
 
-<div class="text-block">
+<div class="text-block" style="margin-top: 2.5rem;">
 <p>
                     Pour les anciens cartographes, la production d'une carte était l'œuvre d'une vie. Aujourd'hui, je
                     considère chaque carte comme une œuvre d'art.

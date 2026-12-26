@@ -25,7 +25,7 @@ schema:
       start_date: "2024"
 ---
 
-<div class="text-block">
+<div class="text-block" style="margin-top: 2.5rem;">
     <p>
         For the cartographers of the past, producing a map was the work of a lifetime. Today, I consider
         each map to be a work of art.
