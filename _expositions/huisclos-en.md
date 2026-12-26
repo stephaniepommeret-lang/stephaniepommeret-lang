@@ -61,15 +61,15 @@ schema:
     </p>
 </div>
 <div class="project-image-full">
-    {% include image.html path="/images/huisclos_1.avif" alt="Poster pasted on a wooden fence: a pregnant woman’s belly beneath foliage" %}
-    <p class="caption">Posters displayed in the streets.</p>
+    {% include image.html path="/images/huisclos_1.avif" alt="Poster pasted on a wooden fence: a pregnant woman’s belly beneath foliage" credit="Stéphanie Pommeret" %}
+    <p class="caption">Posters displayed in the streets. <span class="photo-credit">© Stéphanie Pommeret</span></p>
 </div>
 <div class="quote">
     « These words, these meetings with women victims nourish my work, it is my raw material. From this harvest of words, I take snippets. I rework these stories through the artistic prism. I wish to act at my level as an artist, to give voice to women victims. With art, I found a way to externalize my thoughts and bring the repressed to the surface. »
 </div>
 <div class="gallery">
-    {% include image.html path="/images/huisclos_2.avif" alt="Huis Clos photographs displayed on a building façade" caption="Posters displayed in the streets." %}
-    {% include image.html path="/images/huisclos_3.avif" alt="Four people pasting photographs from Huis Clos onto a wooden fence" caption="Posters displayed in the streets." %}
+    {% include image.html path="/images/huisclos_2.avif" alt="Huis Clos photographs displayed on a building façade" caption="Posters displayed in the streets." credit="Stéphanie Pommeret" %}
+    {% include image.html path="/images/huisclos_3.avif" alt="Four people pasting photographs from Huis Clos onto a wooden fence" caption="Posters displayed in the streets." credit="Stéphanie Pommeret" %}
     {% include image.html path="/images/huisclos_4.avif" alt="Blue projection on a wall above a figure at a table and a green chair" caption="Museum of Art and History, Saint-Brieuc." credit="Samantha" %}
     {% include image.html path="/images/huisclos_5.avif" alt="Black dress with a white collar hanging in a halo of light" caption="Museum of Art and History, Saint-Brieuc." credit="Emmanuelle Pays" %}
     {% include image.html path="/images/huisclos_8.avif" alt="Dresses hanging in a darkened exhibition hall" caption="Museum of Art and History, Saint-Brieuc." credit="Emmanuelle Pays" %}

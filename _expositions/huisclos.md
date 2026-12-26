@@ -67,8 +67,8 @@ schema:
     </p>
 </div>
 <div class="project-image-full">
-    {% include image.html path="/images/huisclos_1.avif" alt="Affiche collée sur une palissade : ventre de femme enceinte sous des feuillages" %}
-    <p class="caption">Affichage dans les rues.</p>
+    {% include image.html path="/images/huisclos_1.avif" alt="Affiche collée sur une palissade : ventre de femme enceinte sous des feuillages" credit="Stéphanie Pommeret" %}
+    <p class="caption">Affichage dans les rues. <span class="photo-credit">© Stéphanie Pommeret</span></p>
 </div>
 <div class="quote">
     « Ces paroles, ces rencontres avec des femmes victimes nourrissent mon travail, c’est ma matière
@@ -77,8 +77,8 @@ schema:
     l’art, j’ai trouvé un moyen d’extérioriser ma pensée et faire remonter le refoulé à la surface. »
 </div>
 <div class="gallery">
-    {% include image.html path="/images/huisclos_2.avif" alt="Photographies de Huis Clos accrochées en façade" caption="Affichage dans les rues." %}
-    {% include image.html path="/images/huisclos_3.avif" alt="Quatre personnes collent des photographies de Huis Clos sur une palissade" caption="Affichage dans les rues." %}
+    {% include image.html path="/images/huisclos_2.avif" alt="Photographies de Huis Clos accrochées en façade" caption="Affichage dans les rues." credit="Stéphanie Pommeret" %}
+    {% include image.html path="/images/huisclos_3.avif" alt="Quatre personnes collent des photographies de Huis Clos sur une palissade" caption="Affichage dans les rues." credit="Stéphanie Pommeret" %}
     {% include image.html path="/images/huisclos_4.avif" alt="Projection bleue sur un mur, au-dessus d’une silhouette à une table et d’une chaise verte" caption="Musée d’Art et d’Histoire de Saint-Brieuc." credit="Samantha" %}
     {% include image.html path="/images/huisclos_5.avif" alt="Robe noire à col blanc suspendue dans un halo de lumière" caption="Musée d’Art et d’Histoire de Saint-Brieuc." credit="Emmanuelle Pays" %}
     {% include image.html path="/images/huisclos_8.avif" alt="Robes suspendues dans une salle d’exposition plongée dans la pénombre" caption="Musée d’Art et d’Histoire de Saint-Brieuc." credit="Emmanuelle Pays" %}
