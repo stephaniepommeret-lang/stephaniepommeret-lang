@@ -61,7 +61,7 @@ schema:
     </p>
 </div>
 <div class="project-image-full">
-    {% include image.html path="/images/huisclos_1.avif" alt="Photograph and texts displayed in front of a window" %}
+    {% include image.html path="/images/huisclos_1.avif" alt="Poster pasted on a wooden fence: a pregnant woman’s belly beneath foliage" %}
     <p class="caption">Posters displayed in the streets.</p>
 </div>
 <div class="quote">
@@ -69,12 +69,12 @@ schema:
 </div>
 <div class="gallery">
     {% include image.html path="/images/huisclos_2.avif" alt="Huis Clos photographs displayed on a building façade" caption="Posters displayed in the streets." %}
-    {% include image.html path="/images/huisclos_3.avif" alt="Passers-by in front of the outdoor Huis Clos display" caption="Posters displayed in the streets." %}
-    {% include image.html path="/images/huisclos_4.avif" alt="Blue projection on a wall above two figures" caption="Museum of Art and History, Saint-Brieuc." %}
-    {% include image.html path="/images/huisclos_5.avif" alt="Dark garment hanging in a pool of light" caption="Museum of Art and History, Saint-Brieuc." %}
-    {% include image.html path="/images/huisclos_8.avif" alt="Dresses hanging in a darkened exhibition hall" caption="Museum of Art and History, Saint-Brieuc." %}
-    {% include image.html path="/images/huisclos_6.avif" alt="Small red and white objects scattered on a dark floor" caption="Museum of Art and History, Saint-Brieuc." %}
-    {% include image.html path="/images/huisclos_7.avif" alt="Illuminated photographs along a wall at night" caption="Panels on the railings of the Prefecture, Saint-Brieuc, 2024." %}
+    {% include image.html path="/images/huisclos_3.avif" alt="Four people pasting photographs from Huis Clos onto a wooden fence" caption="Posters displayed in the streets." %}
+    {% include image.html path="/images/huisclos_4.avif" alt="Blue projection on a wall above a figure at a table and a green chair" caption="Museum of Art and History, Saint-Brieuc." credit="Samantha" %}
+    {% include image.html path="/images/huisclos_5.avif" alt="Black dress with a white collar hanging in a halo of light" caption="Museum of Art and History, Saint-Brieuc." credit="Emmanuelle Pays" %}
+    {% include image.html path="/images/huisclos_8.avif" alt="Dresses hanging in a darkened exhibition hall" caption="Museum of Art and History, Saint-Brieuc." credit="Emmanuelle Pays" %}
+    {% include image.html path="/images/huisclos_6.avif" alt="Detail of a dress: small folded papers tucked into red-edged slits" caption="Museum of Art and History, Saint-Brieuc." credit="Emmanuelle Pays" %}
+    {% include image.html path="/images/huisclos_7.avif" alt="Photographic panels hung on railings at night, in the rain" caption="Panels on the railings of the Prefecture, Saint-Brieuc, 2024." credit="Emmanuelle Pays" %}
 </div>
 <div class="text-block">
     <p>

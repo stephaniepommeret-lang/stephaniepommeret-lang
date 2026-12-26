@@ -67,7 +67,7 @@ schema:
     </p>
 </div>
 <div class="project-image-full">
-    {% include image.html path="/images/huisclos_1.avif" alt="Photographie et textes accrochés devant une fenêtre" %}
+    {% include image.html path="/images/huisclos_1.avif" alt="Affiche collée sur une palissade : ventre de femme enceinte sous des feuillages" %}
     <p class="caption">Affichage dans les rues.</p>
 </div>
 <div class="quote">
@@ -78,12 +78,12 @@ schema:
 </div>
 <div class="gallery">
     {% include image.html path="/images/huisclos_2.avif" alt="Photographies de Huis Clos accrochées en façade" caption="Affichage dans les rues." %}
-    {% include image.html path="/images/huisclos_3.avif" alt="Des passants devant les photographies de Huis Clos en extérieur" caption="Affichage dans les rues." %}
-    {% include image.html path="/images/huisclos_4.avif" alt="Projection bleue sur un mur, au-dessus de deux silhouettes" caption="Musée d’Art et d’Histoire de Saint-Brieuc." %}
-    {% include image.html path="/images/huisclos_5.avif" alt="Vêtement sombre suspendu dans un halo de lumière" caption="Musée d’Art et d’Histoire de Saint-Brieuc." %}
-    {% include image.html path="/images/huisclos_8.avif" alt="Robes suspendues dans une salle d’exposition plongée dans la pénombre" caption="Musée d’Art et d’Histoire de Saint-Brieuc." %}
-    {% include image.html path="/images/huisclos_6.avif" alt="Petits objets rouges et blancs éparpillés sur un sol sombre" caption="Musée d’Art et d’Histoire de Saint-Brieuc." %}
-    {% include image.html path="/images/huisclos_7.avif" alt="Photographies éclairées le long d’un mur, de nuit" caption="Panneaux sur les grilles de la Préfecture, Saint-Brieuc, 2024." %}
+    {% include image.html path="/images/huisclos_3.avif" alt="Quatre personnes collent des photographies de Huis Clos sur une palissade" caption="Affichage dans les rues." %}
+    {% include image.html path="/images/huisclos_4.avif" alt="Projection bleue sur un mur, au-dessus d’une silhouette à une table et d’une chaise verte" caption="Musée d’Art et d’Histoire de Saint-Brieuc." credit="Samantha" %}
+    {% include image.html path="/images/huisclos_5.avif" alt="Robe noire à col blanc suspendue dans un halo de lumière" caption="Musée d’Art et d’Histoire de Saint-Brieuc." credit="Emmanuelle Pays" %}
+    {% include image.html path="/images/huisclos_8.avif" alt="Robes suspendues dans une salle d’exposition plongée dans la pénombre" caption="Musée d’Art et d’Histoire de Saint-Brieuc." credit="Emmanuelle Pays" %}
+    {% include image.html path="/images/huisclos_6.avif" alt="Détail d’une robe : petits papiers glissés dans des fentes bordées de rouge" caption="Musée d’Art et d’Histoire de Saint-Brieuc." credit="Emmanuelle Pays" %}
+    {% include image.html path="/images/huisclos_7.avif" alt="Panneaux de photographies accrochés à des grilles, de nuit, sous la pluie" caption="Panneaux sur les grilles de la Préfecture, Saint-Brieuc, 2024." credit="Emmanuelle Pays" %}
 </div>
 <div class="text-block">
     <p>
