@@ -15,8 +15,8 @@ layout: default
         <figure class="project-image-full">
             {% assign main_alt = page.main_image_alt | default: page.image.alt | default: page.title %}
             {% include image.html path=page.main_image alt=main_alt priority=true %}
-            {% if page.main_image_caption %}
-            <figcaption class="caption">{{ page.main_image_caption }}</figcaption>
+            {% if page.main_image_caption or page.photo_credit %}
+            <figcaption class="caption">{{ page.main_image_caption }}{% if page.photo_credit %} <span class="photo-credit">© {{ page.photo_credit }}</span>{% endif %}</figcaption>
             {% endif %}
         </figure>
         {% endif %}

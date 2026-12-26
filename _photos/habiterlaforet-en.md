@@ -4,6 +4,7 @@ title: "Habiter la forêt"
 seo_title: "Habiter la forêt (Inhabiting the Forest) — Photographic series"
 subtitle: "Inhabiting the Forest — Photographic series, ecopoetry"
 main_image: /images/habiterlaforet_1.avif
+photo_credit: "Stéphanie Pommeret"
 main_image_caption: "From the series <em>Habiter la forêt</em> (Inhabiting the Forest)."
 lang: en
 translation_key: habiterlaforet

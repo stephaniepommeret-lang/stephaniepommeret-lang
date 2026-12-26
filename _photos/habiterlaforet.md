@@ -3,6 +3,7 @@ layout: project
 title: "Habiter la forêt"
 subtitle: "Série photographique — écopoésie"
 main_image: /images/habiterlaforet_1.avif
+photo_credit: "Stéphanie Pommeret"
 main_image_caption: "Extrait de la série <em>Habiter la forêt</em>."
 lang: fr
 translation_key: habiterlaforet

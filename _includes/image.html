@@ -25,4 +25,4 @@
     sizes="{{ include.sizes | default: image_sizes }}"
     {%- endif %}
     {%- if include.style %} style="{{ include.style }}"{% endif %}
-    {% if include.priority %}fetchpriority="high"{% else %}loading="lazy" decoding="async"{% endif %}>{% if include.caption %}<figcaption class="caption">{{ include.caption }}</figcaption></figure>{% endif %}
+    {% if include.priority %}fetchpriority="high"{% else %}loading="lazy" decoding="async"{% endif %}>{% if include.caption %}<figcaption class="caption">{{ include.caption }}{% if page.photo_credit %} <span class="photo-credit">© {{ page.photo_credit }}</span>{% endif %}</figcaption></figure>{% endif %}

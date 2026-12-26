@@ -3,6 +3,7 @@ layout: project
 title: "Le Goût de l'Eau (The Taste of Water)"
 subtitle: "Photographic series — ecopoetry"
 main_image: /images/goutdeleau_main.avif
+photo_credit: "Stéphanie Pommeret"
 main_image_caption: "<em>Le Goût de l’Eau</em> (The Taste of Water) series."
 lang: en
 translation_key: goutdeleau

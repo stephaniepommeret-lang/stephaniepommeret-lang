@@ -3,6 +3,7 @@ layout: project
 title: "Materia Prima"
 subtitle: "Transcriptions corporelles — Série photographique"
 main_image: /images/materiaprima_1.avif
+photo_credit: "Stéphanie Pommeret"
 lang: fr
 translation_key: materiaprima
 description: "Materia Prima interroge le corps maternel : Stéphanie Pommeret brode des fils dorés sur des photographies de cicatrices et de marques de grossesse."

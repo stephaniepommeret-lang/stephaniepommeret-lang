@@ -4,6 +4,7 @@ title: "Materia Prima"
 seo_title: "Materia Prima — Photography series"
 subtitle: "Bodily Transcriptions — Photographic series"
 main_image: /images/materiaprima_1.avif
+photo_credit: "Stéphanie Pommeret"
 lang: en
 translation_key: materiaprima
 description: "Materia Prima explores the maternal body: Stéphanie Pommeret embroiders golden thread onto photographs of caesarean scars and pregnancy marks."
