@@ -1,13 +1,13 @@
 ---
 layout: project
-title: "Tout.e.s migrant.e.s, Tous migrants"
+title: "All Migrants (Tout.e.s migrant.e.s)"
 subtitle: "Série photographique — écopoésie"
 main_image: /images/toutesmigrantes_ali1.avif
 photo_credit: "Stéphanie Pommeret"
-main_image_caption: "Photographie issue de la série <em>Tout.e.s migrant.e.s</em>."
+main_image_caption: "Photographie issue de la série <em>All Migrants</em>."
 lang: fr
 translation_key: toutesmigrantes
-description: "Tout.e.s migrant.e.s croise photographie, migrations humaines et oiseaux migrateurs, avec la Réserve naturelle de la baie de Saint-Brieuc."
+description: "All Migrants (Tout.e.s migrant.e.s) croise photographie, migrations humaines et oiseaux migrateurs, avec la Réserve naturelle de la baie de Saint-Brieuc."
 locale: fr_FR
 main_image_alt: "Personne vêtue de blanc, recroquevillée sous une projection d'oiseaux migrateurs"
 image:
