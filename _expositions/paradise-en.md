@@ -50,7 +50,7 @@ schema:
 </div>
 
 <div class="gallery">
-    {% include image.html path="/images/paradise_2.avif" alt="Two hands holding three ear-shaped pieces" caption="Oreille d’arbre (Tree Ear), created with La Pleuroterie." %}
+    {% include image.html path="/images/paradise_2.avif" alt="Two hands holding three ear-shaped pieces" caption="Oreille d’arbre (Tree Ear), Created with La Pleuroterie." %}
     {% include image.html path="/images/paradise_3.avif" alt="Hand and forearm covered in thorns" caption="Épine (Thorn) series." %}
 </div>
 
