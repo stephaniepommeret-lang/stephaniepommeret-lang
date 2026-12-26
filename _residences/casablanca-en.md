@@ -5,7 +5,7 @@ seo_title: "Casablanca residency"
 subtitle: "Residency"
 main_image: /images/casablanca_gateaux.avif
 main_image_caption: "World map made of Moroccan pastries, Espace H2, Casablanca, 2019."
-main_image_credit: "Pr Chafik Aaziz"
+main_image_credit: "Chafik Aaziz"
 lang: en
 translation_key: casablanca
 description: "In Casablanca, Stéphanie Pommeret presents a tasting performance, a conference and an exhibition at the H2 contemporary art space."
@@ -34,8 +34,7 @@ schema:
 <div class="text-block">
     <h2>Tasting performance - Casablanca, <a class="highlight-link" href="https://h2-art.com/stephanie-pommeret-partage-de-carte/" target="_blank" rel="noopener noreferrer">Espace H2</a></h2>
     <p>
-        Conference and exhibition hosted by Mohamed Rachdi at <a href="https://h2-art.com/stephanie-pommeret-partage-de-carte/" target="_blank" rel="noopener noreferrer">Espace H2</a> in
-        Casablanca.
+        Stéphanie Pommeret was hosted in Casablanca by Mohamed Rachdi and Chafik Aaziz. Conference and exhibition at <a href="https://h2-art.com/stephanie-pommeret-partage-de-carte/" target="_blank" rel="noopener noreferrer">Espace H2</a>.
     </p>
     <p>
         Event supported by the French Institute, La Fourmi-e association, Mohamed Rachdi, Amina and Chafik
@@ -49,7 +48,7 @@ schema:
 </div>
 
 <div class="gallery">
-    {% include image.html path="/images/casablanca_1.avif" alt="Group photograph at H2 art space" caption="Casablanca, 2019." credit="Pr Chafik Aaziz" %}
-    {% include image.html path="/images/casablanca_2.avif" alt="A woman seated at a laptop at H2 art space" caption="Talk at Espace H2, Casablanca, 2019." credit="Pr Chafik Aaziz" %}
-    {% include image.html path="/images/casablanca_3.avif" alt="A woman at work at a table covered with small objects" caption="Tasting performance, Espace H2, Casablanca, 2019." credit="Pr Chafik Aaziz" %}
+    {% include image.html path="/images/casablanca_1.avif" alt="Group photograph at H2 art space" caption="Casablanca, 2019." credit="Chafik Aaziz" %}
+    {% include image.html path="/images/casablanca_2.avif" alt="A woman seated at a laptop at H2 art space" caption="Talk at Espace H2, Casablanca, 2019." credit="Chafik Aaziz" %}
+    {% include image.html path="/images/casablanca_3.avif" alt="A woman at work at a table covered with small objects" caption="Tasting performance, Espace H2, Casablanca, 2019." credit="Chafik Aaziz" %}
 </div>

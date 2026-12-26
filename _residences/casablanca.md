@@ -4,7 +4,7 @@ title: "Casablanca"
 subtitle: "Résidence"
 main_image: /images/casablanca_gateaux.avif
 main_image_caption: "Carte du monde en pâtisseries marocaines, espace H2, Casablanca, 2019."
-main_image_credit: "Pr Chafik Aaziz"
+main_image_credit: "Chafik Aaziz"
 lang: fr
 translation_key: casablanca
 description: "À Casablanca, Stéphanie Pommeret présente une performance dégustative, une conférence et une exposition à l'espace d'art contemporain H2."
@@ -34,8 +34,7 @@ schema:
 <h2>Performance dégustative - Casablanca, <a class="highlight-link" href="https://h2-art.com/stephanie-pommeret-partage-de-carte/" target="_blank" rel="noopener noreferrer">Espace H2</a>
 </h2>
 <p>
-                    Conférence et exposition accueillies par Mohamed Rachdi à l'<a href="https://h2-art.com/stephanie-pommeret-partage-de-carte/" target="_blank" rel="noopener noreferrer">espace H2</a> à
-                    Casablanca.
+                    Stéphanie Pommeret a été accueillie à Casablanca par Mohamed Rachdi et Chafik Aaziz. Conférence et exposition à l'<a href="https://h2-art.com/stephanie-pommeret-partage-de-carte/" target="_blank" rel="noopener noreferrer">espace H2</a>.
                 </p>
 <p>
                     Événement soutenu par l'Institut Français, l'association La Fourmi-e, Mohamed Rachdi, Amina et
@@ -48,7 +47,7 @@ schema:
 </div>
 </div>
 <div class="gallery">
-{% include image.html path="/images/casablanca_1.avif" alt="Photo de groupe à l’espace H2" caption="Casablanca, 2019." credit="Pr Chafik Aaziz" %}
-{% include image.html path="/images/casablanca_2.avif" alt="Une femme assise devant un ordinateur à l’espace H2" caption="Conférence à l’espace H2, Casablanca, 2019." credit="Pr Chafik Aaziz" %}
-{% include image.html path="/images/casablanca_3.avif" alt="Une femme travaille à une table couverte de petits éléments" caption="Performance dégustative, espace H2, Casablanca, 2019." credit="Pr Chafik Aaziz" %}
+{% include image.html path="/images/casablanca_1.avif" alt="Photo de groupe à l’espace H2" caption="Casablanca, 2019." credit="Chafik Aaziz" %}
+{% include image.html path="/images/casablanca_2.avif" alt="Une femme assise devant un ordinateur à l’espace H2" caption="Conférence à l’espace H2, Casablanca, 2019." credit="Chafik Aaziz" %}
+{% include image.html path="/images/casablanca_3.avif" alt="Une femme travaille à une table couverte de petits éléments" caption="Performance dégustative, espace H2, Casablanca, 2019." credit="Chafik Aaziz" %}
 </div>
