@@ -63,27 +63,27 @@ schema:
     </p>
 </div>
 <div class="project-image-full">
-{% include image.html path="/images/collection_zico_carte.avif" alt="World map made of rubble laid on a tiled floor at Zico House, Beirut" %}
+{% include image.html path="/images/collection_zico_carte.avif" alt="World map made of rubble laid on a tiled floor at Zico House, Beirut" caption="Map made of rubble." %}
 </div>
 
 <div class="gallery">
-    {% include image.html path="/images/collection_zico_1.avif" alt="Rubble, wood and paper on the ground, with the artist’s shadow" %}
-    {% include image.html path="/images/collection_zico_2.avif" alt="Collapsed building in Beirut above a pile of rubble" %}
+    {% include image.html path="/images/collection_zico_1.avif" alt="Rubble, wood and paper on the ground, with the artist’s shadow" caption="Destroyed buildings." %}
+    {% include image.html path="/images/collection_zico_2.avif" alt="Collapsed building in Beirut above a pile of rubble" caption="Destroyed buildings." %}
 </div>
 
 <div class="text-block project-section">
 <h2>Performance: puzzle evening at Villa Dar Benjelloun, Tétouan, at the Institut français du Maroc</h2>
 </div>
 <div class="gallery">
-    {% include image.html path="/images/collection_detail_1.avif" alt="World map made from small multicoloured objects" %}
-    {% include image.html path="/images/collection_detail_2.avif" alt="A person works on a world map laid flat" %}
+    {% include image.html path="/images/collection_detail_1.avif" alt="World map made from small multicoloured objects" caption="Map made of zellige." %}
+    {% include image.html path="/images/collection_detail_2.avif" alt="A person works on a world map laid flat" caption="Performance: puzzle evening." %}
 </div>
 
 <div class="text-block project-section">
     <h2>Zardozi Map made in India in Lucknow</h2>
     
     <div class="project-image-full" style="margin: 2rem 0;">
-        {% include image.html path="/images/collection_inde.avif" alt="World map embroidered in gold thread on a dark background" %}
+        {% include image.html path="/images/collection_inde.avif" alt="World map embroidered in gold thread on a dark background" caption="Indian-made map in Zardozi embroidery." %}
     </div>
 
     <p>

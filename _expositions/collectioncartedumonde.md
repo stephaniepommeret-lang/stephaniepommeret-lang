@@ -65,24 +65,24 @@ schema:
                 </p>
 </div>
 <div class="project-image-full">
-{% include image.html path="/images/collection_zico_carte.avif" alt="Carte du monde formée de gravats posés sur un carrelage, à la Zico House de Beyrouth" %}
+{% include image.html path="/images/collection_zico_carte.avif" alt="Carte du monde formée de gravats posés sur un carrelage, à la Zico House de Beyrouth" caption="Carte en gravats." %}
 </div>
 <div class="gallery">
-{% include image.html path="/images/collection_zico_1.avif" alt="Gravats, bois et papiers au sol, avec l’ombre de l’artiste" %}
-{% include image.html path="/images/collection_zico_2.avif" alt="Immeuble effondré à Beyrouth au-dessus d’un amas de gravats" %}
+{% include image.html path="/images/collection_zico_1.avif" alt="Gravats, bois et papiers au sol, avec l’ombre de l’artiste" caption="Immeubles détruits." %}
+{% include image.html path="/images/collection_zico_2.avif" alt="Immeuble effondré à Beyrouth au-dessus d’un amas de gravats" caption="Immeubles détruits." %}
 </div>
 
 <div class="text-block project-section">
 <h2>Performance : soirée puzzle à la Villa Dar Benjelloun, Tétouan, à l’Institut français du Maroc</h2>
 </div>
 <div class="gallery">
-{% include image.html path="/images/collection_detail_1.avif" alt="Carte du monde formée de petits éléments multicolores" %}
-{% include image.html path="/images/collection_detail_2.avif" alt="Une personne travaille sur une carte du monde posée à plat" %}
+{% include image.html path="/images/collection_detail_1.avif" alt="Carte du monde formée de petits éléments multicolores" caption="Carte en zellige." %}
+{% include image.html path="/images/collection_detail_2.avif" alt="Une personne travaille sur une carte du monde posée à plat" caption="Performance : soirée puzzle." %}
 </div>
 <div class="text-block project-section">
 <h2>Carte en Zardozi faite en Inde à Lucknow</h2>
 <div class="project-image-full" style="margin: 2rem 0;">
-{% include image.html path="/images/collection_inde.avif" alt="Carte du monde brodée en fil doré sur fond sombre" %}
+{% include image.html path="/images/collection_inde.avif" alt="Carte du monde brodée en fil doré sur fond sombre" caption="Carte indienne en Zardozi." %}
 </div>
 <p>
                     Cette carte du monde a été brodée par des artisans de Lucknow selon la technique Zardozi ("travail
