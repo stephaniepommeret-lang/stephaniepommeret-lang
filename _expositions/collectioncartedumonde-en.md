@@ -26,7 +26,6 @@ schema:
 ---
 
 <div class="text-block">
-    <h2>My approach</h2>
     <p>
         For the cartographers of the past, producing a map was the work of a lifetime. Today, I consider
         each map to be a work of art.

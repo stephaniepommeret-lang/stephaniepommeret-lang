@@ -26,7 +26,6 @@ schema:
 ---
 
 <div class="text-block">
-<h2>Ma démarche</h2>
 <p>
                     Pour les anciens cartographes, la production d'une carte était l'œuvre d'une vie. Aujourd'hui, je
                     considère chaque carte comme une œuvre d'art.
