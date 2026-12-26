@@ -302,6 +302,10 @@
   width: 1600
   height: 1071
   srcset: /images/toutesmigrantes_photo2-480.avif 480w, /images/toutesmigrantes_photo2-800.avif 800w, /images/toutesmigrantes_photo2-1200.avif 1200w, /images/toutesmigrantes_photo2.avif 1600w
+/images/toutesmigrantes_portrait.avif:
+  width: 854
+  height: 1279
+  srcset: /images/toutesmigrantes_portrait-480.avif 480w, /images/toutesmigrantes_portrait-800.avif 800w, /images/toutesmigrantes_portrait.avif 854w
 /images/toutesmigrantes_reserve_logo.webp:
   width: 380
   height: 196

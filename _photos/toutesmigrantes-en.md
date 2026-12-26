@@ -2,19 +2,18 @@
 layout: project
 title: "All Migrants"
 subtitle: "Photographic series — ecopoetry"
-main_image: /images/toutesmigrantes_ali1.avif
-photo_credit: "Stéphanie Pommeret"
+main_image: /images/toutesmigrantes_portrait.avif
 main_image_caption: "Photograph from the series <em>All Migrants</em>."
 lang: en
 translation_key: toutesmigrantes
 description: "All Migrants combines photography, human migration and migrating birds, with the Saint-Brieuc Bay Nature Reserve."
 locale: en_GB
-main_image_alt: "Person dressed in white, curled up beneath a projection of migrating birds"
+main_image_alt: "Portrait of a bare-chested person, eyes closed and hand on shoulder, beneath a projection of migrating birds flying over the sea"
 image:
-  path: /images/toutesmigrantes_ali1.jpg
-  width: 1200
-  height: 800
-  alt: "Person dressed in white, curled up beneath a projection of migrating birds"
+  path: /images/toutesmigrantes_portrait.jpg
+  width: 854
+  height: 1279
+  alt: "Portrait of a bare-chested person, eyes closed and hand on shoulder, beneath a projection of migrating birds flying over the sea"
 schema:
   type: VisualArtwork
   artform: "Photographic exhibition"
