@@ -108,7 +108,7 @@ schema:
 
 <div class="project-image-full">
     {% include image.html path="/images/petitecho_2.avif" alt="View of the dresses hanging in the former printing works" credit="Le Petit Écho de la Mode" %}
-    <p class="caption">L’Armée des robes (The Army of Dresses). <span class="photo-credit">© Le Petit Écho de la Mode</span></p>
+    <p class="caption">L’Armée des ménagères (The Army of Housewives). <span class="photo-credit">© Le Petit Écho de la Mode</span></p>
 </div>
 
 <div class="text-block project-section">

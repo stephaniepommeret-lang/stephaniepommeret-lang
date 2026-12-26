@@ -106,7 +106,7 @@ schema:
 </div>
 <div class="project-image-full">
 {% include image.html path="/images/petitecho_2.avif" alt="Vue d’ensemble des robes suspendues dans l’ancienne imprimerie" credit="Le Petit Écho de la Mode" %}
-<p class="caption">L’Armée des robes. <span class="photo-credit">© Le Petit Écho de la Mode</span></p>
+<p class="caption">L’Armée des ménagères. <span class="photo-credit">© Le Petit Écho de la Mode</span></p>
 </div>
 <div class="text-block project-section">
 <h2 class="compact-heading" style="margin-top: 2rem;">Archéologie sociale</h2>
