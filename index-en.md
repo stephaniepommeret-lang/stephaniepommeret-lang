@@ -3,7 +3,7 @@ layout: page
 title: Visual artist, photographer, filmmaker and poet in Saint-Brieuc
 seo_title: "Visual artist in Brittany, France — Saint-Brieuc, Côtes-d’Armor"
 hero_image: /images/home-hero.avif
-hero_caption: "Flying carpet, Villa Dar Ben Jelloun, Institut français de Tétouan, Morocco."
+hero_caption: "Flying carpet, Villa Dar Ben Jelloun, Institut français de Tétouan, Morocco."
 hero_credit: "Stéphanie Pommeret"
 lang: en
 translation_key: home

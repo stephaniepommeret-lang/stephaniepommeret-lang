@@ -574,6 +574,8 @@ main {
 
 .hero-caption {
     text-align: center;
+    max-width: none;
+    text-wrap: balance;
 }
 
 /* Fondu discret à l'apparition, ajouté par assets/js/enhance.js. */

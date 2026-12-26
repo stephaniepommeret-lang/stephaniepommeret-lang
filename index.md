@@ -3,7 +3,7 @@ layout: page
 title: Artiste plasticienne, photographe, réalisatrice et poétesse à Saint-Brieuc
 seo_title: "Artiste plasticienne en Bretagne — Saint-Brieuc, Côtes-d’Armor"
 hero_image: /images/home-hero.avif
-hero_caption: "Flying carpet, Villa Dar Ben Jelloun, Institut français de Tétouan, Maroc."
+hero_caption: "Flying carpet, Villa Dar Ben Jelloun, Institut français de Tétouan, Maroc."
 hero_credit: "Stéphanie Pommeret"
 lang: fr
 translation_key: home
