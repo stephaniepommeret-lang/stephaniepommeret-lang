@@ -6,6 +6,8 @@ subtitle: "The Blue Tapestry — Short film, cinematic essay, drama"
 permalink: /courtmetrage/latapisseriebleue-en
 category: film
 main_image: /images/tapisseriebleue_titre.avif
+main_image_caption: "Film still"
+photo_credit: "Stéphanie Pommeret"
 lang: en
 translation_key: latapisseriebleue
 description: "La Tapisserie Bleue (The Blue Tapestry), a short film by Stéphanie Pommeret (cinematic essay, drama, 10:30): the invisible trace of trauma, without showing violence."
@@ -43,10 +45,10 @@ schema:
 <video src="/videos/latapisseriebleue_bande_annonce.mp4" poster="/images/tapisseriebleue_titre.jpg" controls playsinline preload="none" width="848" height="464" style="width:100%;height:auto;" aria-label="Trailer of La Tapisserie Bleue"></video>
 </div>
 <div class="project-image-full">
-{% include image.html path="/images/tapisseriebleue_fil.avif" alt="Two hands, one a child’s, linked by a black thread stitched into a sheet" %}
+{% include image.html path="/images/tapisseriebleue_fil.avif" alt="Two hands, one a child’s, linked by a black thread stitched into a sheet" caption="Film still" %}
 </div>
 <div class="project-image-full">
-{% include image.html path="/images/tapisseriebleue_visage.avif" alt="A little girl’s face superimposed on that of a young girl covering her eye with her hand" %}
+{% include image.html path="/images/tapisseriebleue_visage.avif" alt="A little girl’s face superimposed on that of a young girl covering her eye with her hand" caption="Film still" %}
 </div>
 <div class="text-block spaced">
     <p><em>This film is a work of fiction inspired by real situations.</em></p>

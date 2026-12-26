@@ -5,6 +5,8 @@ subtitle: "Court-métrage — essai cinématographique, drame"
 permalink: /courtmetrage/latapisseriebleue
 category: film
 main_image: /images/tapisseriebleue_titre.avif
+main_image_caption: "Photogramme"
+photo_credit: "Stéphanie Pommeret"
 lang: fr
 translation_key: latapisseriebleue
 description: "La Tapisserie Bleue, court-métrage de Stéphanie Pommeret (essai cinématographique, drame, 10 min 30) : la trace invisible du traumatisme, sans exposer la violence."
@@ -43,10 +45,10 @@ schema:
 <video src="/videos/latapisseriebleue_bande_annonce.mp4" poster="/images/tapisseriebleue_titre.jpg" controls playsinline preload="none" width="848" height="464" style="width:100%;height:auto;" aria-label="Bande-annonce de La Tapisserie Bleue"></video>
 </div>
 <div class="project-image-full">
-{% include image.html path="/images/tapisseriebleue_fil.avif" alt="Deux mains, l’une d’enfant, reliées par un fil noir cousu dans un drap" %}
+{% include image.html path="/images/tapisseriebleue_fil.avif" alt="Deux mains, l’une d’enfant, reliées par un fil noir cousu dans un drap" caption="Photogramme" %}
 </div>
 <div class="project-image-full">
-{% include image.html path="/images/tapisseriebleue_visage.avif" alt="Visage d’une fillette se superposant à celui d’une jeune fille qui se couvre l’œil de la main" %}
+{% include image.html path="/images/tapisseriebleue_visage.avif" alt="Visage d’une fillette se superposant à celui d’une jeune fille qui se couvre l’œil de la main" caption="Photogramme" %}
 </div>
 <div class="text-block spaced">
 <p><em>Ce film est une œuvre de fiction inspirée de situations réelles.</em></p>
