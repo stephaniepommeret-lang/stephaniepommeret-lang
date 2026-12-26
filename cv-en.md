@@ -129,6 +129,7 @@ image:
         <ul class="cv-list">
             <li><strong>2019</strong> Academy of Fine Arts of Olsztyn (Poland)</li>
             <li><strong>2019</strong> <span><a class="highlight-link" href="https://www.lkouniv.ac.in/en/page/faculty-of-fine-arts" target="_blank" rel="noopener noreferrer">College of Arts and Crafts</a>, Faculty of Fine Arts, University of Lucknow (India)</span></li>
+            <li><strong>2018</strong> Saint-Brieuc Prison</li>
         </ul>
     </div>
 
