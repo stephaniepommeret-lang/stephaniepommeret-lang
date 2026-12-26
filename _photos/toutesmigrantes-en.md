@@ -3,6 +3,7 @@ layout: project
 title: "Tout.e.s migrant.e.s (All Migrants)"
 subtitle: "Photographic series — ecopoetry"
 main_image: /images/toutesmigrantes_ali1.avif
+main_image_caption: "Photograph from the series <em>Tout.e.s migrant.e.s</em>."
 lang: en
 translation_key: toutesmigrantes
 description: "Tout.e.s migrant.e.s combines photography, human migration and migrating birds, with the Saint-Brieuc Bay Nature Reserve."
