@@ -2,8 +2,8 @@
 
 # Informations du site
 title: Stéphanie Pommeret
-tagline: "Artiste plasticienne, photographe et poétesse à Saint-Brieuc"
-description: "Stéphanie Pommeret, artiste plasticienne, photographe et poétesse à Saint-Brieuc, développe un travail poétique construit autour de questions sociales."
+tagline: "Artiste plasticienne, photographe, réalisatrice et poétesse à Saint-Brieuc"
+description: "Stéphanie Pommeret, artiste plasticienne, photographe, réalisatrice et poétesse à Saint-Brieuc, développe un travail poétique construit autour de questions sociales."
 languages: ["fr", "en"]
 lang: fr
 locale: fr_FR
@@ -22,10 +22,10 @@ author:
     - "Stephanie Pommeret"
   # Portrait publié sur la page CV (données structurées de la personne).
   image: /images/portrait-stephanie-pommeret.jpg
-  job_title_fr: "Artiste plasticienne, photographe et poétesse"
-  job_title_en: "Visual artist, photographer and poet"
-  description_fr: "Stéphanie Pommeret est une artiste plasticienne, photographe et poétesse basée à Saint-Brieuc, en Bretagne."
-  description_en: "Stéphanie Pommeret is a visual artist, photographer and poet based in Saint-Brieuc, Brittany."
+  job_title_fr: "Artiste plasticienne, photographe, réalisatrice et poétesse"
+  job_title_en: "Visual artist, photographer, filmmaker and poet"
+  description_fr: "Stéphanie Pommeret est une artiste plasticienne, photographe, réalisatrice et poétesse basée à Saint-Brieuc, en Bretagne."
+  description_en: "Stéphanie Pommeret is a visual artist, photographer, filmmaker and poet based in Saint-Brieuc, Brittany."
   knows_about_fr:
     - "Photographie plasticienne"
     - "Écoféminisme"

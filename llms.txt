@@ -5,11 +5,11 @@ sitemap: false
 ---
 # Stéphanie Pommeret
 
-> Stéphanie Pommeret est une artiste plasticienne, photographe et poétesse basée à Saint-Brieuc, dans les Côtes-d'Armor, en Bretagne. Son travail, issu d'une démarche poétique, se construit autour de questions sociales : le corps des femmes, le vivant, les migrations, la maternité. Elle emploie la photographie, l'installation, la broderie, la cartographie textile et la poésie.
+> Stéphanie Pommeret est une artiste plasticienne, photographe, réalisatrice et poétesse basée à Saint-Brieuc, dans les Côtes-d'Armor, en Bretagne. Son travail, issu d'une démarche poétique, se construit autour de questions sociales : le corps des femmes, le vivant, les migrations, la maternité. Elle emploie la photographie, l'installation, la broderie, la cartographie textile et la poésie.
 
 - Nom canonique : Stéphanie Pommeret
 - Variante sans accent : Stephanie Pommeret
-- Profession : artiste plasticienne, photographe et poétesse
+- Profession : artiste plasticienne, photographe, réalisatrice et poétesse
 - Localisation professionnelle : Saint-Brieuc, Côtes-d'Armor, Bretagne, France
 - Langues du site : français et anglais
 - Site officiel : {{ '/' | absolute_url }}

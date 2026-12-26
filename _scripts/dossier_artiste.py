@@ -25,7 +25,7 @@ URL = "https://stephaniepommeret.com"
 LABELS = {
     "fr": {
         "doc": "Dossier d'artiste",
-        "job": "Artiste plasticienne, photographe et poétesse — Saint-Brieuc, Bretagne",
+        "job": "Artiste plasticienne, photographe, réalisatrice et poétesse — Saint-Brieuc, Bretagne",
         "sections": {"Expositions": "Exposition", "Résidences": "Résidence",
                      "Séries photographiques": "Série photographique", "Court-métrage": "Court-métrage"},
         "more": "Voir la page en ligne",
@@ -37,7 +37,7 @@ LABELS = {
     },
     "en": {
         "doc": "Artist portfolio",
-        "job": "Visual artist, photographer and poet — Saint-Brieuc, Brittany",
+        "job": "Visual artist, photographer, filmmaker and poet — Saint-Brieuc, Brittany",
         "sections": {"Expositions": "Exhibition", "Résidences": "Residency",
                      "Séries photographiques": "Photography series", "Court-métrage": "Short film"},
         "more": "See the page online",
