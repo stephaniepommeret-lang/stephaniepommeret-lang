@@ -3,6 +3,7 @@ layout: project
 title: "« The Paradise to be regained »"
 subtitle: "Thoreau"
 main_image: /images/paradise.avif
+main_image_caption: "Site-specific installation."
 lang: en
 translation_key: paradise
 description: "The Paradise to be regained is Stéphanie Pommeret's research in Côtes-d'Armor with organic producers on our relationship with the living world."
@@ -48,8 +49,8 @@ schema:
 </div>
 
 <div class="gallery">
-    {% include image.html path="/images/paradise_2.avif" alt="Two hands holding shells" %}
-    {% include image.html path="/images/paradise_3.avif" alt="Forearm and palm covered with small seeds" %}
+    {% include image.html path="/images/paradise_2.avif" alt="Two hands holding shells" caption="Oreille d’arbre (Tree Ear)." %}
+    {% include image.html path="/images/paradise_3.avif" alt="Forearm and palm covered with small seeds" caption="Épine (Thorn) series." %}
 </div>
 
 <div class="text-block">

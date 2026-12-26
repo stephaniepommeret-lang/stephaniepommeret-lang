@@ -3,6 +3,7 @@ layout: project
 title: "« The Paradise to be regained* »"
 subtitle: "* Le paradis à reconquérir"
 main_image: /images/paradise.avif
+main_image_caption: "Installation in situ."
 lang: fr
 translation_key: paradise
 description: "The Paradise to be regained, recherche de Stéphanie Pommeret en Côtes-d'Armor avec des producteurs bio, interroge notre rapport au vivant."
@@ -48,8 +49,8 @@ schema:
                 </p>
 </div>
 <div class="gallery">
-{% include image.html path="/images/paradise_2.avif" alt="Deux mains tiennent des coquillages" %}
-{% include image.html path="/images/paradise_3.avif" alt="Avant-bras et paume couverts de petites graines" %}
+{% include image.html path="/images/paradise_2.avif" alt="Deux mains tiennent des coquillages" caption="Oreille d’arbre." %}
+{% include image.html path="/images/paradise_3.avif" alt="Avant-bras et paume couverts de petites graines" caption="Série Épine." %}
 </div>
 <div class="text-block">
 <p><strong>Projet soutenu par la DRAC</strong></p>
