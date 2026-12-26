@@ -3,6 +3,7 @@ layout: project
 title: "« The Paradise to be regained* »"
 subtitle: "* Le paradis à reconquérir"
 main_image: /images/paradise.avif
+photo_credit: "Stéphanie Pommeret"
 main_image_caption: "Installation in situ."
 lang: fr
 translation_key: paradise

@@ -3,6 +3,7 @@ layout: project
 title: "Morocco"
 subtitle: "Residency"
 main_image: /images/maroc_main.avif
+photo_credit: "Stéphanie Pommeret"
 main_image_caption: "Artist residency at the French Institute, Tetouan, Villa Dar Ben Jelloun"
 lang: en
 translation_key: maroc

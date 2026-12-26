@@ -3,6 +3,7 @@ layout: project
 title: "« The Paradise to be regained »"
 subtitle: "Thoreau"
 main_image: /images/paradise.avif
+photo_credit: "Stéphanie Pommeret"
 main_image_caption: "Site-specific installation."
 lang: en
 translation_key: paradise
