@@ -27,7 +27,7 @@ schema:
 <p><em>« pas de nom pas de surnom<br>
 Je ne t’appelais pas, tu ne parlais pas »</em></p>
 <p>Ce film part d’un manque : celui d’un nom, d’un surnom, d’une parole partagée. Il adopte un dispositif volontairement dépouillé, une voix off seule, sans musique ni bruitage ajouté, appuyée sur des fragments visuels resserrés, où l’épluchage des pommes de terre installe une mythologie domestique : un geste humble, répétitif, presque archaïque, comme un rite de survie.</p>
-<p>À travers ce montage serré, je cherche à faire sentir la violence d’un basculement historique, intime et mythologique. D’un côté, la figure tutélaire de l’arrière-grand-père, lumière publique et collective tenue à bout de bras, une petite épopée ; de l’autre, l’enfermement et l’électrochoc subis par ma grand-mère : le moment où la foudre cesse d’être un mythe ou un éclairage pour traverser les corps et briser les voix.</p>
+<p>À travers ce montage serré, je cherche à faire sentir la violence d’un basculement historique et intime. D’un côté, la figure tutélaire de l’arrière-grand-père, lumière publique et collective tenue à bout de bras, une petite épopée ; de l’autre, l’enfermement et l’électrochoc subis par ma grand-mère : le moment où la foudre cesse d’éclairer pour traverser les corps et briser les voix.</p>
 <p>Le film ne prétend pas réparer le passé ni tout expliquer ; il cherche simplement à rendre un nom et une clarté à celle qui a été réduite au silence.</p>
 <p><strong>Durée :</strong> 5 min 52 s</p>
 </div>
