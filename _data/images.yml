@@ -50,6 +50,22 @@
   width: 1280
   height: 720
   srcset: /images/collection_zico_carte-480.avif 480w, /images/collection_zico_carte.avif 1280w
+/images/grandmere_titre.avif:
+  width: 1280
+  height: 720
+  srcset: /images/grandmere_titre-480.avif 480w, /images/grandmere_titre-800.avif 800w, /images/grandmere_titre.avif 1280w
+/images/grandmere_poupees.avif:
+  width: 1280
+  height: 720
+  srcset: /images/grandmere_poupees-480.avif 480w, /images/grandmere_poupees-800.avif 800w, /images/grandmere_poupees.avif 1280w
+/images/grandmere_bougie.avif:
+  width: 1280
+  height: 720
+  srcset: /images/grandmere_bougie-480.avif 480w, /images/grandmere_bougie-800.avif 800w, /images/grandmere_bougie.avif 1280w
+/images/grandmere_assiettes.avif:
+  width: 1280
+  height: 720
+  srcset: /images/grandmere_assiettes-480.avif 480w, /images/grandmere_assiettes-800.avif 800w, /images/grandmere_assiettes.avif 1280w
 /images/tapisseriebleue_titre.avif:
   width: 1280
   height: 719
