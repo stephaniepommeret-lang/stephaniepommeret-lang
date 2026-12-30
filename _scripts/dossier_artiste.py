@@ -81,6 +81,7 @@ def excerpt(page_html):
 
 
 def main_image(page_html):
+    page_html = page_html.split("<footer")[0]  # pas les logos du pied de page
     m = re.search(r'<figure class="project-image-full">.*?<img[^>]*?src="([^"]+)"[^>]*?alt="([^"]*)"', page_html, re.S)
     if not m:
         m = re.search(r'<img[^>]*?src="(/images/[^"]+)"[^>]*?alt="([^"]*)"', page_html, re.S)
@@ -140,7 +141,7 @@ def build(lang):
 <section class="page project{' long' if sum(len(t) + 60 * t.count(chr(10)) for t in p['paras']) > 1300 else ''}">
   <p class="kind">{p['kind']}</p>
   <h2>{html.escape(p['title'])}</h2>
-  <div class="pimg">{img}</div>
+  {f'<div class="pimg">{img}</div>' if img else ''}
   <div class="ptext">{paras}</div>
   <p class="more">{L['more']} : <a href="{p['href']}">{p['href'].replace('https://', '')}</a></p>
 </section>""")
