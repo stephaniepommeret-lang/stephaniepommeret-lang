@@ -5,14 +5,14 @@ seo_title: "Grand-Mère (Grandmother) — Short film"
 subtitle: "Grandmother — Short film"
 permalink: /courtmetrage/grandmere-en
 category: film
-main_image: /images/grandmere_levres.avif
+main_image: /images/grandmere_poupee_mains.avif
 main_image_caption: "Film still"
-main_image_alt: "Title “Grand-Mère” over a close-up of lips in dim light, still from the short film"
+main_image_alt: "Two hands around a wooden nesting doll with an orange headscarf, still from the short film Grand-Mère"
 image:
-  path: /images/grandmere_levres.jpg
+  path: /images/grandmere_poupee_mains.jpg
   width: 1280
   height: 720
-  alt: "Title “Grand-Mère” over a close-up of lips in dim light, still from the short film"
+  alt: "Two hands around a wooden nesting doll with an orange headscarf, still from the short film Grand-Mère"
 lang: en
 translation_key: grandmere
 description: "Grand-Mère (Grandmother), a short film by Stéphanie Pommeret (5 min 52 s): giving a name and a light back to a woman who was silenced."

@@ -4,14 +4,14 @@ title: "Grand-Mère"
 subtitle: "Court-métrage"
 permalink: /courtmetrage/grandmere
 category: film
-main_image: /images/grandmere_levres.avif
+main_image: /images/grandmere_poupee_mains.avif
 main_image_caption: "Photogramme"
-main_image_alt: "Titre « Grand-Mère » sur des lèvres en gros plan dans la pénombre, image du court-métrage"
+main_image_alt: "Deux mains entourent une poupée gigogne en bois au foulard orange, image du court-métrage Grand-Mère"
 image:
-  path: /images/grandmere_levres.jpg
+  path: /images/grandmere_poupee_mains.jpg
   width: 1280
   height: 720
-  alt: "Titre « Grand-Mère » sur des lèvres en gros plan dans la pénombre, image du court-métrage"
+  alt: "Deux mains entourent une poupée gigogne en bois au foulard orange, image du court-métrage Grand-Mère"
 lang: fr
 translation_key: grandmere
 description: "Grand-Mère, court-métrage de Stéphanie Pommeret (5 min 52 s) : rendre un nom et une clarté à celle qui a été réduite au silence."
