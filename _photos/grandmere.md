@@ -1,7 +1,7 @@
 ---
 layout: project
 title: "Grand-Mère"
-subtitle: "Court-métrage"
+subtitle: "Court-métrage expérimental"
 permalink: /courtmetrage/grandmere
 category: film
 main_image: /images/grandmere_poupee_mains.avif
@@ -14,7 +14,7 @@ image:
   alt: "Deux mains entourent une poupée gigogne en bois au foulard orange, image du court-métrage Grand-Mère"
 lang: fr
 translation_key: grandmere
-description: "Grand-Mère, court-métrage de Stéphanie Pommeret (5 min 52 s) : rendre un nom et une clarté à celle qui a été réduite au silence."
+description: "Grand-Mère, court-métrage expérimental de Stéphanie Pommeret (5 min 52 s) : le souvenir d’une grand-mère soumise aux électrochocs dans les années 1950."
 locale: fr_FR
 schema:
   type: Movie
@@ -22,12 +22,10 @@ schema:
 ---
 
 <div class="text-block spaced">
+<p>Une voix off et des mains qui épluchent des pommes de terre ravivent le souvenir d’une grand-mère soumise aux électrochocs dans les années 1950 à l’asile psychiatrique de Saint-Méen, à Rennes, face à l’image lointaine d’un arrière-grand-père allumeur de réverbères.</p>
 <h2>Note d’intention</h2>
-<p><em>« pas de nom pas de surnom<br>
-je ne t’appelais pas tu ne parlais pas »</em></p>
-<p>Ce film part d’un manque : celui d’un nom, d’un surnom, d’une parole partagée.</p>
-<p>Le court métrage adopte un dispositif volontairement dépouillé : une voix off seule, sans musique ni bruitage ajouté, appuyée sur des fragments visuels resserrés. Les mains qui épluchent les pommes de terre ancrent le film dans un geste humble, répétitif, archaïque.</p>
-<p>À travers ce montage serré, je cherche à faire sentir la violence d’un basculement historique et intime. D’un côté, l’image lointaine d’un arrière-grand-père qui allumait les réverbères : une lumière publique, collective, tenue à bout de bras. De l’autre, l’enfermement et l’électrochoc subis par ma grand-mère — ce moment où l’électricité cesse d’éclairer pour traverser les corps et briser les voix.</p>
+<p>Ce film part d’un manque : celui d’un nom, d’un surnom, d’une parole partagée. Il adopte un dispositif volontairement dépouillé — une voix off seule, sans musique ni bruitage ajouté, appuyée sur des fragments visuels resserrés — où l’épluchage des pommes de terre installe une mythologie domestique : un geste humble, répétitif, presque archaïque, comme un rite de survie.</p>
+<p>À travers ce montage serré, je cherche à faire sentir la violence d’un basculement historique, intime et mythologique. D’un côté, la figure tutélaire de l’arrière-grand-père, lumière publique et collective tenue à bout de bras, une petite épopée ; de l’autre, l’enfermement et l’électrochoc subis par ma grand-mère : le moment où la foudre cesse d’être un mythe ou un éclairage pour traverser les corps et briser les voix.</p>
 <p>Le film ne prétend pas réparer le passé ni tout expliquer ; il cherche simplement à rendre un nom et une clarté à celle qui a été réduite au silence.</p>
 <p><strong>Durée :</strong> 5 min 52 s</p>
 </div>
