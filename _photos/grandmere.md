@@ -13,7 +13,7 @@ schema:
   artform: "Court-métrage"
 ---
 
-<div class="text-block spaced">
+<div class="text-block spaced" style="margin-top: 2.5rem;">
 <h2>Note d’intention</h2>
 <p><em>« pas de nom pas de surnom<br>
 je ne t’appelais pas tu ne parlais pas »</em></p>

@@ -14,7 +14,7 @@ schema:
   artform: "Short film"
 ---
 
-<div class="text-block spaced">
+<div class="text-block spaced" style="margin-top: 2.5rem;">
 <h2>Director’s statement</h2>
 <p><em>“no name no nickname<br>
 I did not call you you did not speak”</em></p>
