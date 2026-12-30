@@ -195,6 +195,9 @@ navigation:
       - title: La Tapisserie Bleue
         title_en: La Tapisserie Bleue (The Blue Tapestry)
         url: /courtmetrage/latapisseriebleue
+      - title: Grand-Mère
+        title_en: Grand-Mère (Grandmother)
+        url: /courtmetrage/grandmere
 
 # SEO et réseaux sociaux
 # Le compte SoundCloud renvoie une 404 : il a été retiré du footer et des sameAs.
