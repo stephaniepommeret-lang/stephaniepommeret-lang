@@ -50,10 +50,10 @@
   width: 1280
   height: 720
   srcset: /images/collection_zico_carte-480.avif 480w, /images/collection_zico_carte.avif 1280w
-/images/grandmere_titre.avif:
+/images/grandmere_levres.avif:
   width: 1280
   height: 720
-  srcset: /images/grandmere_titre-480.avif 480w, /images/grandmere_titre-800.avif 800w, /images/grandmere_titre.avif 1280w
+  srcset: /images/grandmere_levres-480.avif 480w, /images/grandmere_levres-800.avif 800w, /images/grandmere_levres.avif 1280w
 /images/grandmere_poupees.avif:
   width: 1280
   height: 720
