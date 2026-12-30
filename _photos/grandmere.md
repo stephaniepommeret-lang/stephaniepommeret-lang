@@ -32,11 +32,11 @@ je ne t’appelais pas tu ne parlais pas »</em></p>
 <p><strong>Durée :</strong> 5 min 52 s</p>
 </div>
 <div class="project-image-full">
-{% include image.html path="/images/grandmere_poupees.avif" alt="Des mains sortent les poupées gigognes en bois les unes des autres" caption="Photogramme" %}
+{% include image.html path="/images/grandmere_assiettes.avif" alt="Une main pose une assiette à motif bleu sur une nappe à carreaux roses" caption="Photogramme" %}
 </div>
 <div class="project-image-full">
 {% include image.html path="/images/grandmere_bougie.avif" alt="Une main allume une bougie blanche avec une allumette dans le noir" caption="Photogramme" %}
 </div>
 <div class="project-image-full">
-{% include image.html path="/images/grandmere_assiettes.avif" alt="Une main pose une assiette à motif bleu sur une nappe à carreaux roses" caption="Photogramme" %}
+{% include image.html path="/images/grandmere_poupees.avif" alt="Des mains sortent les poupées gigognes en bois les unes des autres" caption="Photogramme" %}
 </div>

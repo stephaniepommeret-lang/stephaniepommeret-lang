@@ -33,11 +33,11 @@ I did not call you you did not speak”</em></p>
 <p><strong>Running time:</strong> 5 min 52 s</p>
 </div>
 <div class="project-image-full">
-{% include image.html path="/images/grandmere_poupees.avif" alt="Hands taking wooden nesting dolls out of one another" caption="Film still" %}
+{% include image.html path="/images/grandmere_assiettes.avif" alt="A hand setting down a blue-patterned plate on a pink checked tablecloth" caption="Film still" %}
 </div>
 <div class="project-image-full">
 {% include image.html path="/images/grandmere_bougie.avif" alt="A hand lighting a white candle with a match in the dark" caption="Film still" %}
 </div>
 <div class="project-image-full">
-{% include image.html path="/images/grandmere_assiettes.avif" alt="A hand setting down a blue-patterned plate on a pink checked tablecloth" caption="Film still" %}
+{% include image.html path="/images/grandmere_poupees.avif" alt="Hands taking wooden nesting dolls out of one another" caption="Film still" %}
 </div>
