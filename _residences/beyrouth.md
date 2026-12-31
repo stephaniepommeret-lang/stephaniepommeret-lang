@@ -1,7 +1,7 @@
 ---
 layout: project
 title: "Beyrouth"
-subtitle: "Résidence"
+subtitle: "Résidence et exposition"
 main_image: /images/beyrouth_lefil_salle.avif
 main_image_caption: "Exposition <em>Le Fil</em>, Zico House, Beyrouth, 2026.<br>"
 photo_credit: "Stéphanie Pommeret"

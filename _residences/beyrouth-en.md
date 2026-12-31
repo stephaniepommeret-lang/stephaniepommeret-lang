@@ -2,7 +2,7 @@
 layout: project
 title: "Beirut"
 seo_title: "Beirut residency — Le Fil"
-subtitle: "Residency"
+subtitle: "Residency and exhibition"
 main_image: /images/beyrouth_lefil_salle.avif
 main_image_caption: "<em>Le Fil</em> exhibition, Zico House, Beirut, 2026.<br>"
 photo_credit: "Stéphanie Pommeret"
