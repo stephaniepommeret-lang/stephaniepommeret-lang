@@ -415,6 +415,7 @@ main {
 }
 
 .intro>:is(h1, h2)+p {
+    align-self: center;
     text-align: center;
     margin-top: var(--space-xs);
     color: var(--muted-color);
